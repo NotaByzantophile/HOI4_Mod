@@ -134,7 +134,7 @@ cwc_treaty_of_lausanne = {
 }
 # Lausanne's other articles (after the peace is made): the Tonnage Clause, reparations in kind, and each partner's own event
 cwc_terms_of_lausanne = {
-	ROC = { add_ideas = ROC_the_tonnage_clause add_timed_idea = { idea = ROC_reparations days = 730 } add_timed_idea = { idea = ROC_the_moratorium days = 3650 } }
+	ROC = { add_ideas = ROC_the_tonnage_clause add_ideas = ROC_reparations add_timed_idea = { idea = ROC_the_moratorium days = 3650 } }
 	ROC = { if = { limit = { ENG = { exists = yes OR = { tag = ENG is_in_faction_with = ENG } } } transfer_ship = { type = battleship target = ENG } transfer_ship = { type = battleship target = ENG } transfer_ship = { type = battleship target = ENG } transfer_ship = { type = carrier target = ENG } transfer_ship = { type = carrier target = ENG } ENG = { add_timed_idea = { idea = cwc_chinese_prizes days = 1825 } } } }
 	ROC = { if = { limit = { FRA = { exists = yes OR = { tag = ENG is_in_faction_with = ENG } } } transfer_ship = { type = battleship target = FRA } transfer_ship = { type = battleship target = FRA } transfer_ship = { type = battleship target = FRA } transfer_ship = { type = carrier target = FRA } FRA = { add_timed_idea = { idea = cwc_chinese_prizes days = 1825 } } } }
 	ROC = { if = { limit = { AST = { exists = yes OR = { tag = ENG is_in_faction_with = ENG } } } transfer_ship = { type = battleship target = AST } transfer_ship = { type = battleship target = AST } transfer_ship = { type = carrier target = AST } AST = { add_timed_idea = { idea = cwc_chinese_prizes days = 1825 } } } }
@@ -142,6 +142,7 @@ cwc_terms_of_lausanne = {
 	ROC = { destroy_ships = { type = ship_hull_heavy count = all } destroy_ships = { type = ship_hull_carrier count = all } }
 	every_country = { limit = { has_idea = cwc_balances_frozen } remove_ideas = cwc_balances_frozen }
 	every_country = { limit = { OR = { tag = ENG is_in_faction_with = ENG } } add_timed_idea = { idea = cwc_the_moratorium days = 3650 } }
+	every_country = { limit = { OR = { tag = ENG is_in_faction_with = ENG } } add_ideas = cwc_chinese_reparations }
 	every_country = { limit = { OR = { tag = ENG is_in_faction_with = ENG } OR = { tag = AUS tag = PRE tag = CAN } } add_timed_idea = { idea = cwc_reparations_in_kind days = 730 } }
 	every_country = { limit = { OR = { tag = ENG is_in_faction_with = ENG } OR = { tag = SOV tag = TUR } } set_country_flag = cwc_reserved_articles }
 	TUR = { if = { limit = { exists = yes } country_event = { id = cwc_tur.960 days = 2 } } }
@@ -213,6 +214,9 @@ cwc_the_clauses_lapse = {
 	ROC = { if = { limit = { has_idea = ROC_the_tonnage_clause } remove_ideas = ROC_the_tonnage_clause } }
 	ROC = { if = { limit = { has_idea = ROC_the_moratorium } remove_ideas = ROC_the_moratorium } }
 	every_country = { limit = { has_idea = cwc_the_moratorium } remove_ideas = cwc_the_moratorium }
+	ROC = { if = { limit = { has_idea = ROC_reparations } remove_ideas = ROC_reparations } }
+	every_country = { limit = { has_idea = cwc_chinese_reparations } remove_ideas = cwc_chinese_reparations }
+	every_country = { limit = { has_idea = cwc_reparations_in_kind } remove_ideas = cwc_reparations_in_kind }
 }
 # peace between every pair at war across the two sides; India's own war (the republic against the Raj) is not ended by it
 cwc_first_peace_common = {

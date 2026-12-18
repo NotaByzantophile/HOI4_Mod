@@ -391,7 +391,7 @@ focus_tree = {
 		prerequisite = { focus = ROC_halve_firepower_above_all focus = ROC_retire_the_nanjing_standard }
 		mutually_exclusive = { focus = ROC_quantity }
 		available = {
-			custom_trigger_tooltip = { tooltip = ROC_total_war_or_defeat_tt OR = { has_idea = tot_economic_mobilisation has_country_flag = ROC_woken_by_defeat } }
+			custom_trigger_tooltip = { tooltip = ROC_total_war_tt has_idea = tot_economic_mobilisation }
 		}
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		ai_will_do = { base = 1 }
@@ -411,7 +411,7 @@ focus_tree = {
 		prerequisite = { focus = ROC_halve_firepower_above_all focus = ROC_retire_the_nanjing_standard }
 		mutually_exclusive = { focus = ROC_quality }
 		available = {
-			custom_trigger_tooltip = { tooltip = ROC_total_war_or_defeat_tt OR = { has_idea = tot_economic_mobilisation has_country_flag = ROC_woken_by_defeat } }
+			custom_trigger_tooltip = { tooltip = ROC_total_war_tt has_idea = tot_economic_mobilisation }
 		}
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		ai_will_do = { base = 1 }

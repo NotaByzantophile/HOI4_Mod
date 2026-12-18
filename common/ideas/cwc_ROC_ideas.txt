@@ -2608,7 +2608,15 @@ ideas = {
 			picture = SPR_relocate_the_gold_reserves
 			allowed = { always = no }
 			modifier = {
-				consumer_goods_factor = 0.03
+				consumer_goods_expected_value = 0.15
+			}
+		}
+		cwc_chinese_reparations = {
+			picture = ARG_economic_reactivation
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.6
+				industrial_capacity_factory = 0.4
 			}
 		}
 		cwc_reparations_in_kind = {
