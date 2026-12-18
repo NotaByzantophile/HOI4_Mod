@@ -24,6 +24,7 @@ FRA_gn_category = {
 		custom_cost_text = FRA_gn_cost_text
 		on_map_mode = map_only
 		complete_effect = {
+			FRA_gn_rng_stir = yes
 			FROM = { FRA_gn_launch_bold = yes }
 		}
 		ai_will_do = { base = 0 }
@@ -52,6 +53,7 @@ FRA_gn_category = {
 		custom_cost_text = FRA_gn_cost_text
 		on_map_mode = map_only
 		complete_effect = {
+			FRA_gn_rng_stir = yes
 			FROM = { FRA_gn_launch_cautious = yes }
 		}
 		ai_will_do = { base = 0 }
@@ -67,6 +69,7 @@ FRA_gn_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			FRA_gn_rng_stir = yes
 			FRA_gn_autoplay = yes
 		}
 		ai_will_do = { base = 0 }
@@ -82,6 +85,7 @@ FRA_gn_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			FRA_gn_rng_stir = yes
 			set_country_flag = FRA_gn_autoplay
 			FRA_gn_autoplay = yes
 		}
@@ -98,6 +102,7 @@ FRA_gn_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			FRA_gn_rng_stir = yes
 			clr_country_flag = FRA_gn_autoplay
 		}
 		ai_will_do = { base = 0 }

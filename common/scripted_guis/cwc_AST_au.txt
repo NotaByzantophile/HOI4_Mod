@@ -6,9 +6,11 @@ scripted_gui = {
 		visible = { original_tag = AST }
 		effects = {
 			AST_au_rules_open_click = {
+				AST_au_rng_stir = yes
 				set_country_flag = AST_au_rules
 			}
 			AST_au_rules_close_click = {
+				AST_au_rng_stir = yes
 				clr_country_flag = AST_au_rules
 			}
 		}

@@ -6,36 +6,47 @@ scripted_gui = {
 		visible = { original_tag = ENG }
 		effects = {
 			ENG_cb_rules_open_click = {
+				ENG_cb_rng_stir = yes
 				set_country_flag = ENG_cb_rules
 			}
 			ENG_cb_p1_click = {
+				ENG_cb_rng_stir = yes
 				ENG_cb_pick_1 = yes
 			}
 			ENG_cb_p2_click = {
+				ENG_cb_rng_stir = yes
 				ENG_cb_pick_2 = yes
 			}
 			ENG_cb_p3_click = {
+				ENG_cb_rng_stir = yes
 				ENG_cb_pick_3 = yes
 			}
 			ENG_cb_p4_click = {
+				ENG_cb_rng_stir = yes
 				ENG_cb_pick_4 = yes
 			}
 			ENG_cb_p5_click = {
+				ENG_cb_rng_stir = yes
 				ENG_cb_pick_5 = yes
 			}
 			ENG_cb_p6_click = {
+				ENG_cb_rng_stir = yes
 				ENG_cb_pick_6 = yes
 			}
 			ENG_cb_p7_click = {
+				ENG_cb_rng_stir = yes
 				ENG_cb_pick_7 = yes
 			}
 			ENG_cb_p8_click = {
+				ENG_cb_rng_stir = yes
 				ENG_cb_pick_8 = yes
 			}
 			ENG_cb_p9_click = {
+				ENG_cb_rng_stir = yes
 				ENG_cb_pick_9 = yes
 			}
 			ENG_cb_rules_close_click = {
+				ENG_cb_rng_stir = yes
 				clr_country_flag = ENG_cb_rules
 			}
 		}

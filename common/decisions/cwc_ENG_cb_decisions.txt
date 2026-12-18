@@ -18,7 +18,8 @@ ENG_cb_category = {
 		visible = { has_country_flag = ENG_coalition_minigame NOT = { has_country_flag = ENG_cb_done } check_variable = { ENG_cb_sel > 0 } check_variable = { ENG_cb_sel_lo < 2 } check_variable = { ENG_cb_sel_hi > 0 } }
 		available = { custom_trigger_tooltip = { tooltip = cwc_w_597596b0de check_variable = { ENG_cb_envoys > 0 } } }
 		fire_only_once = no
-		complete_effect = { if = { limit = { check_variable = { ENG_cb_sel = 1 } } ENG_cb_offer1_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 2 } } ENG_cb_offer2_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 3 } } ENG_cb_offer3_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 4 } } ENG_cb_offer4_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 5 } } ENG_cb_offer5_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 6 } } ENG_cb_offer6_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 7 } } ENG_cb_offer7_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 8 } } ENG_cb_offer8_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 9 } } ENG_cb_offer9_1 = yes } }
+		complete_effect = {
+			ENG_cb_rng_stir = yes if = { limit = { check_variable = { ENG_cb_sel = 1 } } ENG_cb_offer1_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 2 } } ENG_cb_offer2_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 3 } } ENG_cb_offer3_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 4 } } ENG_cb_offer4_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 5 } } ENG_cb_offer5_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 6 } } ENG_cb_offer6_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 7 } } ENG_cb_offer7_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 8 } } ENG_cb_offer8_1 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 9 } } ENG_cb_offer9_1 = yes } }
 		ai_will_do = { base = 0 }
 	}
 	ENG_cb_offer2 = {
@@ -27,7 +28,8 @@ ENG_cb_category = {
 		visible = { has_country_flag = ENG_coalition_minigame NOT = { has_country_flag = ENG_cb_done } check_variable = { ENG_cb_sel > 0 } check_variable = { ENG_cb_sel_lo < 3 } check_variable = { ENG_cb_sel_hi > 1 } }
 		available = { custom_trigger_tooltip = { tooltip = cwc_w_597596b0de check_variable = { ENG_cb_envoys > 0 } } }
 		fire_only_once = no
-		complete_effect = { if = { limit = { check_variable = { ENG_cb_sel = 1 } } ENG_cb_offer1_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 2 } } ENG_cb_offer2_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 3 } } ENG_cb_offer3_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 4 } } ENG_cb_offer4_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 5 } } ENG_cb_offer5_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 6 } } ENG_cb_offer6_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 7 } } ENG_cb_offer7_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 8 } } ENG_cb_offer8_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 9 } } ENG_cb_offer9_2 = yes } }
+		complete_effect = {
+			ENG_cb_rng_stir = yes if = { limit = { check_variable = { ENG_cb_sel = 1 } } ENG_cb_offer1_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 2 } } ENG_cb_offer2_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 3 } } ENG_cb_offer3_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 4 } } ENG_cb_offer4_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 5 } } ENG_cb_offer5_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 6 } } ENG_cb_offer6_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 7 } } ENG_cb_offer7_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 8 } } ENG_cb_offer8_2 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 9 } } ENG_cb_offer9_2 = yes } }
 		ai_will_do = { base = 0 }
 	}
 	ENG_cb_offer3 = {
@@ -36,7 +38,8 @@ ENG_cb_category = {
 		visible = { has_country_flag = ENG_coalition_minigame NOT = { has_country_flag = ENG_cb_done } check_variable = { ENG_cb_sel > 0 } check_variable = { ENG_cb_sel_lo < 4 } check_variable = { ENG_cb_sel_hi > 2 } }
 		available = { custom_trigger_tooltip = { tooltip = cwc_w_597596b0de check_variable = { ENG_cb_envoys > 0 } } }
 		fire_only_once = no
-		complete_effect = { if = { limit = { check_variable = { ENG_cb_sel = 1 } } ENG_cb_offer1_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 2 } } ENG_cb_offer2_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 3 } } ENG_cb_offer3_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 4 } } ENG_cb_offer4_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 5 } } ENG_cb_offer5_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 6 } } ENG_cb_offer6_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 7 } } ENG_cb_offer7_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 8 } } ENG_cb_offer8_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 9 } } ENG_cb_offer9_3 = yes } }
+		complete_effect = {
+			ENG_cb_rng_stir = yes if = { limit = { check_variable = { ENG_cb_sel = 1 } } ENG_cb_offer1_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 2 } } ENG_cb_offer2_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 3 } } ENG_cb_offer3_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 4 } } ENG_cb_offer4_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 5 } } ENG_cb_offer5_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 6 } } ENG_cb_offer6_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 7 } } ENG_cb_offer7_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 8 } } ENG_cb_offer8_3 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 9 } } ENG_cb_offer9_3 = yes } }
 		ai_will_do = { base = 0 }
 	}
 	ENG_cb_offer4 = {
@@ -45,7 +48,8 @@ ENG_cb_category = {
 		visible = { has_country_flag = ENG_coalition_minigame NOT = { has_country_flag = ENG_cb_done } check_variable = { ENG_cb_sel > 0 } check_variable = { ENG_cb_sel_lo < 5 } check_variable = { ENG_cb_sel_hi > 3 } }
 		available = { custom_trigger_tooltip = { tooltip = cwc_w_597596b0de check_variable = { ENG_cb_envoys > 0 } } }
 		fire_only_once = no
-		complete_effect = { if = { limit = { check_variable = { ENG_cb_sel = 1 } } ENG_cb_offer1_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 2 } } ENG_cb_offer2_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 3 } } ENG_cb_offer3_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 4 } } ENG_cb_offer4_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 5 } } ENG_cb_offer5_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 6 } } ENG_cb_offer6_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 7 } } ENG_cb_offer7_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 8 } } ENG_cb_offer8_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 9 } } ENG_cb_offer9_4 = yes } }
+		complete_effect = {
+			ENG_cb_rng_stir = yes if = { limit = { check_variable = { ENG_cb_sel = 1 } } ENG_cb_offer1_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 2 } } ENG_cb_offer2_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 3 } } ENG_cb_offer3_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 4 } } ENG_cb_offer4_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 5 } } ENG_cb_offer5_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 6 } } ENG_cb_offer6_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 7 } } ENG_cb_offer7_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 8 } } ENG_cb_offer8_4 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 9 } } ENG_cb_offer9_4 = yes } }
 		ai_will_do = { base = 0 }
 	}
 	ENG_cb_offer5 = {
@@ -54,7 +58,8 @@ ENG_cb_category = {
 		visible = { has_country_flag = ENG_coalition_minigame NOT = { has_country_flag = ENG_cb_done } check_variable = { ENG_cb_sel > 0 } check_variable = { ENG_cb_sel_lo < 6 } check_variable = { ENG_cb_sel_hi > 4 } }
 		available = { custom_trigger_tooltip = { tooltip = cwc_w_597596b0de check_variable = { ENG_cb_envoys > 0 } } }
 		fire_only_once = no
-		complete_effect = { if = { limit = { check_variable = { ENG_cb_sel = 1 } } ENG_cb_offer1_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 2 } } ENG_cb_offer2_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 3 } } ENG_cb_offer3_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 4 } } ENG_cb_offer4_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 5 } } ENG_cb_offer5_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 6 } } ENG_cb_offer6_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 7 } } ENG_cb_offer7_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 8 } } ENG_cb_offer8_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 9 } } ENG_cb_offer9_5 = yes } }
+		complete_effect = {
+			ENG_cb_rng_stir = yes if = { limit = { check_variable = { ENG_cb_sel = 1 } } ENG_cb_offer1_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 2 } } ENG_cb_offer2_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 3 } } ENG_cb_offer3_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 4 } } ENG_cb_offer4_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 5 } } ENG_cb_offer5_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 6 } } ENG_cb_offer6_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 7 } } ENG_cb_offer7_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 8 } } ENG_cb_offer8_5 = yes } else_if = { limit = { check_variable = { ENG_cb_sel = 9 } } ENG_cb_offer9_5 = yes } }
 		ai_will_do = { base = 0 }
 	}
 	ENG_cb_send_for_me = {
@@ -63,7 +68,8 @@ ENG_cb_category = {
 		visible = { has_country_flag = ENG_coalition_minigame NOT = { has_country_flag = ENG_cb_done } NOT = { has_country_flag = ENG_cb_autoplay } }
 		available = { custom_trigger_tooltip = { tooltip = cwc_w_597596b0de check_variable = { ENG_cb_envoys > 0 } } }
 		fire_only_once = no
-		complete_effect = { ENG_cb_autoplay = yes }
+		complete_effect = {
+			ENG_cb_rng_stir = yes ENG_cb_autoplay = yes }
 		ai_will_do = { base = 0 }
 	}
 	ENG_cb_autoplay_on = {
@@ -71,7 +77,8 @@ ENG_cb_category = {
 		allowed = { original_tag = ENG }
 		visible = { has_country_flag = ENG_coalition_minigame NOT = { has_country_flag = ENG_cb_done } NOT = { has_country_flag = ENG_cb_autoplay } }
 		fire_only_once = no
-		complete_effect = { set_country_flag = ENG_cb_autoplay ENG_cb_autoplay = yes }
+		complete_effect = {
+			ENG_cb_rng_stir = yes set_country_flag = ENG_cb_autoplay ENG_cb_autoplay = yes }
 		ai_will_do = { base = 0 }
 	}
 	ENG_cb_autoplay_off = {
@@ -79,7 +86,8 @@ ENG_cb_category = {
 		allowed = { original_tag = ENG }
 		visible = { has_country_flag = ENG_coalition_minigame NOT = { has_country_flag = ENG_cb_done } has_country_flag = ENG_cb_autoplay }
 		fire_only_once = no
-		complete_effect = { clr_country_flag = ENG_cb_autoplay }
+		complete_effect = {
+			ENG_cb_rng_stir = yes clr_country_flag = ENG_cb_autoplay }
 		ai_will_do = { base = 0 }
 	}
 }

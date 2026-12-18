@@ -6,49 +6,61 @@ scripted_gui = {
 		visible = { original_tag = USA }
 		effects = {
 			USA_fz_rules_open_click = {
+				USA_fz_rng_stir = yes
 				set_country_flag = USA_fz_rules
 			}
 			USA_fz_g1_click = {
+				USA_fz_rng_stir = yes
 				set_variable = { USA_fz_sel = 1 }
 				USA_fz_refresh = yes
 			}
 			USA_fz_g2_click = {
+				USA_fz_rng_stir = yes
 				set_variable = { USA_fz_sel = 2 }
 				USA_fz_refresh = yes
 			}
 			USA_fz_g3_click = {
+				USA_fz_rng_stir = yes
 				set_variable = { USA_fz_sel = 3 }
 				USA_fz_refresh = yes
 			}
 			USA_fz_g4_click = {
+				USA_fz_rng_stir = yes
 				set_variable = { USA_fz_sel = 4 }
 				USA_fz_refresh = yes
 			}
 			USA_fz_g5_click = {
+				USA_fz_rng_stir = yes
 				set_variable = { USA_fz_sel = 5 }
 				USA_fz_refresh = yes
 			}
 			USA_fz_g6_click = {
+				USA_fz_rng_stir = yes
 				set_variable = { USA_fz_sel = 6 }
 				USA_fz_refresh = yes
 			}
 			USA_fz_g7_click = {
+				USA_fz_rng_stir = yes
 				set_variable = { USA_fz_sel = 7 }
 				USA_fz_refresh = yes
 			}
 			USA_fz_g8_click = {
+				USA_fz_rng_stir = yes
 				set_variable = { USA_fz_sel = 8 }
 				USA_fz_refresh = yes
 			}
 			USA_fz_g9_click = {
+				USA_fz_rng_stir = yes
 				set_variable = { USA_fz_sel = 9 }
 				USA_fz_refresh = yes
 			}
 			USA_fz_g10_click = {
+				USA_fz_rng_stir = yes
 				set_variable = { USA_fz_sel = 10 }
 				USA_fz_refresh = yes
 			}
 			USA_fz_vp_relief_click = {
+				USA_fz_rng_stir = yes
 				if = { limit = { check_variable = { USA_fz_sel = 1 } }
 				USA_fz_relief1 = yes
 				}
@@ -81,6 +93,7 @@ scripted_gui = {
 				}
 			}
 			USA_fz_vp_reroute_click = {
+				USA_fz_rng_stir = yes
 				if = { limit = { check_variable = { USA_fz_sel = 1 } }
 				USA_fz_reroute1 = yes
 				}
@@ -113,6 +126,7 @@ scripted_gui = {
 				}
 			}
 			USA_fz_vp_buy_china_click = {
+				USA_fz_rng_stir = yes
 				if = { limit = { check_variable = { USA_fz_sel = 1 } }
 				USA_fz_buy1_china = yes
 				}
@@ -145,6 +159,7 @@ scripted_gui = {
 				}
 			}
 			USA_fz_vp_buy_coal_click = {
+				USA_fz_rng_stir = yes
 				if = { limit = { check_variable = { USA_fz_sel = 1 } }
 				USA_fz_buy1_coal = yes
 				}
@@ -177,6 +192,7 @@ scripted_gui = {
 				}
 			}
 			USA_fz_vp_broker_click = {
+				USA_fz_rng_stir = yes
 				if = { limit = { check_variable = { USA_fz_sel = 1 } }
 				USA_fz_broker1 = yes
 				}
@@ -209,6 +225,7 @@ scripted_gui = {
 				}
 			}
 			USA_fz_rules_close_click = {
+				USA_fz_rng_stir = yes
 				clr_country_flag = USA_fz_rules
 			}
 		}

@@ -6,174 +6,231 @@ scripted_gui = {
 		visible = { original_tag = TUR }
 		effects = {
 			TUR_of_rules_open_click = {
+				TUR_of_rng_stir = yes
 				set_country_flag = TUR_of_rules
 			}
 			TUR_of_f6_pump_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_pump6 = yes
 			}
 			TUR_of_f6_fort_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_fort6 = yes
 			}
 			TUR_of_f6_rig_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_rig6 = yes
 			}
 			TUR_of_f6_guard_click = {
+				TUR_of_rng_stir = yes
 				set_variable = { TUR_of_guard6 = 1 }
 			}
 			TUR_of_f6_blow_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_blow6 = yes
 			}
 			TUR_of_f7_pump_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_pump7 = yes
 			}
 			TUR_of_f7_fort_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_fort7 = yes
 			}
 			TUR_of_f7_rig_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_rig7 = yes
 			}
 			TUR_of_f7_guard_click = {
+				TUR_of_rng_stir = yes
 				set_variable = { TUR_of_guard7 = 1 }
 			}
 			TUR_of_f7_blow_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_blow7 = yes
 			}
 			TUR_of_f11_pump_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_pump11 = yes
 			}
 			TUR_of_f11_fort_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_fort11 = yes
 			}
 			TUR_of_f11_rig_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_rig11 = yes
 			}
 			TUR_of_f11_guard_click = {
+				TUR_of_rng_stir = yes
 				set_variable = { TUR_of_guard11 = 1 }
 			}
 			TUR_of_f11_blow_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_blow11 = yes
 			}
 			TUR_of_f3_pump_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_pump3 = yes
 			}
 			TUR_of_f3_fort_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_fort3 = yes
 			}
 			TUR_of_f3_rig_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_rig3 = yes
 			}
 			TUR_of_f3_guard_click = {
+				TUR_of_rng_stir = yes
 				set_variable = { TUR_of_guard3 = 1 }
 			}
 			TUR_of_f3_blow_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_blow3 = yes
 			}
 			TUR_of_f1_pump_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_pump1 = yes
 			}
 			TUR_of_f1_fort_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_fort1 = yes
 			}
 			TUR_of_f1_rig_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_rig1 = yes
 			}
 			TUR_of_f1_guard_click = {
+				TUR_of_rng_stir = yes
 				set_variable = { TUR_of_guard1 = 1 }
 			}
 			TUR_of_f1_blow_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_blow1 = yes
 			}
 			TUR_of_f4_pump_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_pump4 = yes
 			}
 			TUR_of_f4_fort_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_fort4 = yes
 			}
 			TUR_of_f4_rig_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_rig4 = yes
 			}
 			TUR_of_f4_guard_click = {
+				TUR_of_rng_stir = yes
 				set_variable = { TUR_of_guard4 = 1 }
 			}
 			TUR_of_f4_blow_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_blow4 = yes
 			}
 			TUR_of_f2_pump_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_pump2 = yes
 			}
 			TUR_of_f2_fort_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_fort2 = yes
 			}
 			TUR_of_f2_rig_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_rig2 = yes
 			}
 			TUR_of_f2_guard_click = {
+				TUR_of_rng_stir = yes
 				set_variable = { TUR_of_guard2 = 1 }
 			}
 			TUR_of_f2_blow_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_blow2 = yes
 			}
 			TUR_of_f5_pump_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_pump5 = yes
 			}
 			TUR_of_f5_fort_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_fort5 = yes
 			}
 			TUR_of_f5_rig_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_rig5 = yes
 			}
 			TUR_of_f5_guard_click = {
+				TUR_of_rng_stir = yes
 				set_variable = { TUR_of_guard5 = 1 }
 			}
 			TUR_of_f5_blow_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_blow5 = yes
 			}
 			TUR_of_f8_pump_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_pump8 = yes
 			}
 			TUR_of_f8_fort_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_fort8 = yes
 			}
 			TUR_of_f8_rig_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_rig8 = yes
 			}
 			TUR_of_f8_guard_click = {
+				TUR_of_rng_stir = yes
 				set_variable = { TUR_of_guard8 = 1 }
 			}
 			TUR_of_f8_blow_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_blow8 = yes
 			}
 			TUR_of_f9_pump_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_pump9 = yes
 			}
 			TUR_of_f9_fort_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_fort9 = yes
 			}
 			TUR_of_f9_rig_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_rig9 = yes
 			}
 			TUR_of_f9_guard_click = {
+				TUR_of_rng_stir = yes
 				set_variable = { TUR_of_guard9 = 1 }
 			}
 			TUR_of_f9_blow_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_blow9 = yes
 			}
 			TUR_of_f10_pump_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_pump10 = yes
 			}
 			TUR_of_f10_fort_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_fort10 = yes
 			}
 			TUR_of_f10_rig_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_rig10 = yes
 			}
 			TUR_of_f10_guard_click = {
+				TUR_of_rng_stir = yes
 				set_variable = { TUR_of_guard10 = 1 }
 			}
 			TUR_of_f10_blow_click = {
+				TUR_of_rng_stir = yes
 				TUR_of_blow10 = yes
 			}
 			TUR_of_rules_close_click = {
+				TUR_of_rng_stir = yes
 				clr_country_flag = TUR_of_rules
 			}
 		}

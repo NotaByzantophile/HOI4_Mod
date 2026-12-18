@@ -17,7 +17,8 @@ ROC_cw_category = {
 		allowed = { original_tag = ROC }
 		visible = { check_variable = { ROC_cw_phase = 0 } }
 		fire_only_once = no
-		complete_effect = { set_temp_variable = { n = 0 } ROC_cw_promise_n = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes set_temp_variable = { n = 0 } ROC_cw_promise_n = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_promise1 = {
@@ -26,7 +27,8 @@ ROC_cw_category = {
 		visible = { check_variable = { ROC_cw_phase = 0 } }
 		available = { custom_trigger_tooltip = { tooltip = cwc_w_370df7407b check_variable = { ROC_cw_nsh > 0 } } }
 		fire_only_once = no
-		complete_effect = { set_temp_variable = { n = 1 } ROC_cw_promise_n = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes set_temp_variable = { n = 1 } ROC_cw_promise_n = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_promise2 = {
@@ -35,7 +37,8 @@ ROC_cw_category = {
 		visible = { check_variable = { ROC_cw_phase = 0 } }
 		available = { custom_trigger_tooltip = { tooltip = cwc_w_eb21afbcc4 check_variable = { ROC_cw_nsh > 1 } } }
 		fire_only_once = no
-		complete_effect = { set_temp_variable = { n = 2 } ROC_cw_promise_n = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes set_temp_variable = { n = 2 } ROC_cw_promise_n = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_promise3 = {
@@ -44,7 +47,8 @@ ROC_cw_category = {
 		visible = { check_variable = { ROC_cw_phase = 0 } }
 		available = { custom_trigger_tooltip = { tooltip = cwc_w_5b021387e9 check_variable = { ROC_cw_nsh > 2 } } }
 		fire_only_once = no
-		complete_effect = { set_temp_variable = { n = 3 } ROC_cw_promise_n = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes set_temp_variable = { n = 3 } ROC_cw_promise_n = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_take1 = {
@@ -55,7 +59,8 @@ ROC_cw_category = {
 custom_trigger_tooltip = { tooltip = ROC_cw_take_three_tt check_variable = { ROC_cw_picks < 3 } }
 custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable = { ROC_cw_picks < 2 } check_variable = { ROC_crisis_treasury > 0 } } } }
 		fire_only_once = no
-		complete_effect = { ROC_cw_pick_1 = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes ROC_cw_pick_1 = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_take2 = {
@@ -66,7 +71,8 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 custom_trigger_tooltip = { tooltip = ROC_cw_take_three_tt check_variable = { ROC_cw_picks < 3 } }
 custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable = { ROC_cw_picks < 2 } check_variable = { ROC_crisis_treasury > 0 } } } }
 		fire_only_once = no
-		complete_effect = { ROC_cw_pick_2 = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes ROC_cw_pick_2 = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_take3 = {
@@ -77,7 +83,8 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 custom_trigger_tooltip = { tooltip = ROC_cw_take_three_tt check_variable = { ROC_cw_picks < 3 } }
 custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable = { ROC_cw_picks < 2 } check_variable = { ROC_crisis_treasury > 0 } } } }
 		fire_only_once = no
-		complete_effect = { ROC_cw_pick_3 = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes ROC_cw_pick_3 = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_take4 = {
@@ -88,7 +95,8 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 custom_trigger_tooltip = { tooltip = ROC_cw_take_three_tt check_variable = { ROC_cw_picks < 3 } }
 custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable = { ROC_cw_picks < 2 } check_variable = { ROC_crisis_treasury > 0 } } } }
 		fire_only_once = no
-		complete_effect = { ROC_cw_pick_4 = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes ROC_cw_pick_4 = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_close_the_table = {
@@ -96,7 +104,8 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		allowed = { original_tag = ROC }
 		visible = { check_variable = { ROC_cw_phase = 1 } }
 		fire_only_once = no
-		complete_effect = { ROC_cw_close_table = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes ROC_cw_close_table = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_turn1 = {
@@ -104,7 +113,8 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		allowed = { original_tag = ROC }
 		visible = { check_variable = { ROC_cw_phase = 2 } check_variable = { ROC_cw_nsh > 0 } check_variable = { ROC_cw_res1 = 0 } NOT = { check_variable = { ROC_cw_cur = 1 } } }
 		fire_only_once = no
-		complete_effect = { ROC_cw_turn_1 = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes ROC_cw_turn_1 = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_turn2 = {
@@ -112,7 +122,8 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		allowed = { original_tag = ROC }
 		visible = { check_variable = { ROC_cw_phase = 2 } check_variable = { ROC_cw_nsh > 1 } check_variable = { ROC_cw_res2 = 0 } NOT = { check_variable = { ROC_cw_cur = 2 } } }
 		fire_only_once = no
-		complete_effect = { ROC_cw_turn_2 = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes ROC_cw_turn_2 = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_turn3 = {
@@ -120,7 +131,8 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		allowed = { original_tag = ROC }
 		visible = { check_variable = { ROC_cw_phase = 2 } check_variable = { ROC_cw_nsh > 2 } check_variable = { ROC_cw_res3 = 0 } NOT = { check_variable = { ROC_cw_cur = 3 } } }
 		fire_only_once = no
-		complete_effect = { ROC_cw_turn_3 = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes ROC_cw_turn_3 = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_play1 = {
@@ -137,6 +149,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		custom_cost_text = ROC_cw_cost2
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 1 }
 			ROC_cw_discard_c = yes
@@ -163,6 +176,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		custom_cost_text = ROC_cw_cost2
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 2 }
 			ROC_cw_discard_c = yes
@@ -189,6 +203,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		custom_cost_text = ROC_cw_cost1
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 3 }
 			ROC_cw_discard_c = yes
@@ -213,6 +228,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 4 }
 			ROC_cw_discard_c = yes
@@ -237,6 +253,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 5 }
 			ROC_cw_discard_c = yes
@@ -263,6 +280,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		custom_cost_text = ROC_cw_cost1
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 6 }
 			ROC_cw_discard_c = yes
@@ -287,6 +305,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 7 }
 			ROC_cw_discard_c = yes
@@ -311,6 +330,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 8 }
 			ROC_cw_discard_c = yes
@@ -335,6 +355,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 9 }
 			ROC_cw_discard_c = yes
@@ -361,6 +382,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		custom_cost_text = ROC_cw_cost2
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 10 }
 			ROC_cw_discard_c = yes
@@ -387,6 +409,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		custom_cost_text = ROC_cw_cost2
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 11 }
 			ROC_cw_discard_c = yes
@@ -411,6 +434,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 12 }
 			ROC_cw_discard_c = yes
@@ -435,6 +459,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 13 }
 			ROC_cw_discard_c = yes
@@ -459,6 +484,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 14 }
 			ROC_cw_discard_c = yes
@@ -483,6 +509,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 15 }
 			ROC_cw_discard_c = yes
@@ -507,6 +534,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 16 }
 			ROC_cw_discard_c = yes
@@ -531,6 +559,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 17 }
 			ROC_cw_discard_c = yes
@@ -556,6 +585,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 18 }
 			ROC_cw_discard_c = yes
@@ -583,6 +613,7 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		custom_cost_text = ROC_cw_cost1
 		fire_only_once = no
 		complete_effect = {
+			ROC_cw_rng_stir = yes
 			if = { limit = { check_variable = { ROC_cw_phase = 1.5 } }
 			set_temp_variable = { c = 19 }
 			ROC_cw_discard_c = yes
@@ -601,7 +632,8 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 		allowed = { original_tag = ROC }
 		visible = { check_variable = { ROC_cw_phase = 2 } }
 		fire_only_once = no
-		complete_effect = { ROC_cw_pass = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes ROC_cw_pass = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_play_week = {
@@ -611,7 +643,8 @@ custom_trigger_tooltip = { tooltip = ROC_cw_take_price_tt OR = { check_variable 
 check_variable = { ROC_cw_phase < 3 }
 NOT = { has_country_flag = ROC_cw_autoplay } }
 		fire_only_once = no
-		complete_effect = { ROC_cw_autoplay_week = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes ROC_cw_autoplay_week = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_autoplay_on = {
@@ -619,7 +652,8 @@ NOT = { has_country_flag = ROC_cw_autoplay } }
 		allowed = { original_tag = ROC }
 		visible = { has_country_flag = ROC_crisis_running NOT = { has_country_flag = ROC_cw_autoplay } }
 		fire_only_once = no
-		complete_effect = { set_country_flag = ROC_cw_autoplay ROC_cw_autoplay_week = yes }
+		complete_effect = {
+			ROC_cw_rng_stir = yes set_country_flag = ROC_cw_autoplay ROC_cw_autoplay_week = yes }
 		ai_will_do = { base = 0 }
 	}
 	ROC_cw_autoplay_off = {
@@ -627,7 +661,8 @@ NOT = { has_country_flag = ROC_cw_autoplay } }
 		allowed = { original_tag = ROC }
 		visible = { has_country_flag = ROC_crisis_running has_country_flag = ROC_cw_autoplay }
 		fire_only_once = no
-		complete_effect = { clr_country_flag = ROC_cw_autoplay }
+		complete_effect = {
+			ROC_cw_rng_stir = yes clr_country_flag = ROC_cw_autoplay }
 		ai_will_do = { base = 0 }
 	}
 }

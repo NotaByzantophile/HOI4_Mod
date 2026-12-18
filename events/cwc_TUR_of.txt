@@ -17,6 +17,7 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = cwc_tur_of_2_o1
+		TUR_of_rng_stir = yes
 		custom_effect_tooltip = TUR_of_burn_tt
 	}
 }

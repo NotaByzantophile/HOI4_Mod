@@ -25,6 +25,7 @@ AST_au_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			AST_au_rng_stir = yes
 			AST_au_buy1 = yes
 		}
 		ai_will_do = { base = 0 }
@@ -42,6 +43,7 @@ AST_au_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			AST_au_rng_stir = yes
 			AST_au_buy2 = yes
 		}
 		ai_will_do = { base = 0 }
@@ -59,6 +61,7 @@ AST_au_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			AST_au_rng_stir = yes
 			AST_au_buy3 = yes
 		}
 		ai_will_do = { base = 0 }
@@ -76,6 +79,7 @@ AST_au_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			AST_au_rng_stir = yes
 			AST_au_buy4 = yes
 		}
 		ai_will_do = { base = 0 }
@@ -91,6 +95,7 @@ AST_au_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			AST_au_rng_stir = yes
 			AST_au_answer_card = yes
 		}
 		ai_will_do = { base = 0 }
@@ -106,6 +111,7 @@ AST_au_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			AST_au_rng_stir = yes
 			AST_au_answer_capital = yes
 		}
 		ai_will_do = { base = 0 }
@@ -122,6 +128,7 @@ AST_au_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			AST_au_rng_stir = yes
 			AST_au_claim_pac = yes
 		}
 		ai_will_do = { base = 0 }
@@ -138,6 +145,7 @@ AST_au_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			AST_au_rng_stir = yes
 			AST_au_claim_ind = yes
 		}
 		ai_will_do = { base = 0 }
@@ -154,6 +162,7 @@ AST_au_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			AST_au_rng_stir = yes
 			AST_au_claim_co = yes
 		}
 		ai_will_do = { base = 0 }
@@ -170,6 +179,7 @@ AST_au_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			AST_au_rng_stir = yes
 			AST_au_claim_se = yes
 		}
 		ai_will_do = { base = 0 }
@@ -185,6 +195,7 @@ AST_au_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			AST_au_rng_stir = yes
 			AST_au_autoplay = yes
 		}
 		ai_will_do = { base = 0 }
@@ -200,6 +211,7 @@ AST_au_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			AST_au_rng_stir = yes
 			set_country_flag = AST_au_autoplay
 			AST_au_autoplay = yes
 		}
@@ -216,6 +228,7 @@ AST_au_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			AST_au_rng_stir = yes
 			clr_country_flag = AST_au_autoplay
 		}
 		ai_will_do = { base = 0 }

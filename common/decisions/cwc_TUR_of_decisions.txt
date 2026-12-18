@@ -11,6 +11,7 @@ TUR_of_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			TUR_of_rng_stir = yes
 			TUR_of_autoplay = yes
 			TUR_of_refresh = yes
 		}
@@ -27,6 +28,7 @@ TUR_of_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			TUR_of_rng_stir = yes
 			set_country_flag = TUR_of_autoplay
 			TUR_of_autoplay = yes
 			TUR_of_refresh = yes
@@ -44,6 +46,7 @@ TUR_of_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			TUR_of_rng_stir = yes
 			clr_country_flag = TUR_of_autoplay
 		}
 		ai_will_do = { base = 0 }

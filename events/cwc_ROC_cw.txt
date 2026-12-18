@@ -26,6 +26,7 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = cwc_roc_cw_4_o1
+		ROC_cw_rng_stir = yes
 		custom_effect_tooltip = ROC_cw_close_tt
 	}
 }

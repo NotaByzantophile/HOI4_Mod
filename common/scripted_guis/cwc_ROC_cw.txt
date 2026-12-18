@@ -6,18 +6,23 @@ scripted_gui = {
 		visible = { original_tag = ROC }
 		effects = {
 			ROC_cw_rules_open_click = {
+				ROC_cw_rng_stir = yes
 				set_country_flag = ROC_cw_rules
 			}
 			ROC_cw_turn1_click = {
+				ROC_cw_rng_stir = yes
 				ROC_cw_turn_1 = yes
 			}
 			ROC_cw_turn2_click = {
+				ROC_cw_rng_stir = yes
 				ROC_cw_turn_2 = yes
 			}
 			ROC_cw_turn3_click = {
+				ROC_cw_rng_stir = yes
 				ROC_cw_turn_3 = yes
 			}
 			ROC_cw_rules_close_click = {
+				ROC_cw_rng_stir = yes
 				clr_country_flag = ROC_cw_rules
 			}
 		}

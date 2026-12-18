@@ -6,45 +6,59 @@ scripted_gui = {
 		visible = { original_tag = ITA }
 		effects = {
 			ITA_ba_rules_open_click = {
+				ITA_ba_rng_stir = yes
 				set_country_flag = ITA_ba_rules
 			}
 			ITA_ba_firm1_prev_click = {
+				ITA_ba_rng_stir = yes
 				ITA_ba_firm1_prev = yes
 			}
 			ITA_ba_firm1_next_click = {
+				ITA_ba_rng_stir = yes
 				ITA_ba_firm1_next = yes
 			}
 			ITA_ba_firm2_prev_click = {
+				ITA_ba_rng_stir = yes
 				ITA_ba_firm2_prev = yes
 			}
 			ITA_ba_firm2_next_click = {
+				ITA_ba_rng_stir = yes
 				ITA_ba_firm2_next = yes
 			}
 			ITA_ba_firm3_prev_click = {
+				ITA_ba_rng_stir = yes
 				ITA_ba_firm3_prev = yes
 			}
 			ITA_ba_firm3_next_click = {
+				ITA_ba_rng_stir = yes
 				ITA_ba_firm3_next = yes
 			}
 			ITA_ba_firm4_prev_click = {
+				ITA_ba_rng_stir = yes
 				ITA_ba_firm4_prev = yes
 			}
 			ITA_ba_firm4_next_click = {
+				ITA_ba_rng_stir = yes
 				ITA_ba_firm4_next = yes
 			}
 			ITA_ba_firm5_prev_click = {
+				ITA_ba_rng_stir = yes
 				ITA_ba_firm5_prev = yes
 			}
 			ITA_ba_firm5_next_click = {
+				ITA_ba_rng_stir = yes
 				ITA_ba_firm5_next = yes
 			}
 			ITA_ba_firm6_prev_click = {
+				ITA_ba_rng_stir = yes
 				ITA_ba_firm6_prev = yes
 			}
 			ITA_ba_firm6_next_click = {
+				ITA_ba_rng_stir = yes
 				ITA_ba_firm6_next = yes
 			}
 			ITA_ba_rules_close_click = {
+				ITA_ba_rng_stir = yes
 				clr_country_flag = ITA_ba_rules
 			}
 		}

@@ -6,9 +6,11 @@ scripted_gui = {
 		visible = { original_tag = FRA }
 		effects = {
 			FRA_gn_rules_open_click = {
+				FRA_gn_rng_stir = yes
 				set_country_flag = FRA_gn_rules
 			}
 			FRA_gn_rules_close_click = {
+				FRA_gn_rng_stir = yes
 				clr_country_flag = FRA_gn_rules
 			}
 		}

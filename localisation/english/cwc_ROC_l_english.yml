@@ -3235,6 +3235,7 @@
  ROC_fire_out_tt:0 "The fire on the river is out"
  ROC_mass_army_tt:0 "The army is raised by §YExtensive Conscription§! or a wider law"
  ROC_total_war_tt:0 "The economy is on §YTotal Mobilisation§!"
+ ROC_total_war_or_defeat_tt:0 "The economy is on §YTotal Mobilisation§!, or China has lost the Basra War"
  ROC_election_due_tt:0 "Four years have passed since the election of 1939, and the Assembly's term is ending"
  ROC_decrees_year_tt:0 "A year has passed under the Emergency Decree"
  cwc_strike_first_tt_1:0 "§RStriking first will have dire consequences for our war effort and mobilisation.§!"

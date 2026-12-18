@@ -197,7 +197,8 @@ ROC_mj_draw_wall = {
 	}
 	set_temp_variable = { k = 0 }
 	if = { limit = { check_variable = { ROC_mj_wall > 0 } }
-	set_temp_variable_to_random = { var = rnd min = 0 max = 1 }
+	ROC_mj_rng = yes
+	set_temp_variable = { rnd = rng_r }
 	multiply_temp_variable = { rnd = ROC_mj_wall }
 	set_temp_variable = { acc = 0 }
 	if = { limit = { check_variable = { k = 0 } }
@@ -426,7 +427,8 @@ ROC_mj_draw_wall_weighted = {
 	add_to_temp_variable = { tot = x }
 	set_temp_variable = { k = 0 }
 	if = { limit = { check_variable = { tot > 0 } }
-	set_temp_variable_to_random = { var = rnd min = 0 max = 1 }
+	ROC_mj_rng = yes
+	set_temp_variable = { rnd = rng_r }
 	multiply_temp_variable = { rnd = tot }
 	set_temp_variable = { acc = 0 }
 	if = { limit = { check_variable = { k = 0 } }
@@ -987,7 +989,8 @@ ROC_mj_rival_turn_1 = {
 	add_to_temp_variable = { jn = ROC_mj_r1_18 }
 	set_temp_variable = { k = 0 }
 	if = { limit = { check_variable = { jn > 0 } }
-	set_temp_variable_to_random = { var = rnd min = 0 max = 1 }
+	ROC_mj_rng = yes
+	set_temp_variable = { rnd = rng_r }
 	multiply_temp_variable = { rnd = jn }
 	set_temp_variable = { acc = 0 }
 	if = { limit = { check_variable = { k = 0 } }
@@ -1267,7 +1270,8 @@ ROC_mj_rival_turn_2 = {
 	add_to_temp_variable = { jn = ROC_mj_r2_18 }
 	set_temp_variable = { k = 0 }
 	if = { limit = { check_variable = { jn > 0 } }
-	set_temp_variable_to_random = { var = rnd min = 0 max = 1 }
+	ROC_mj_rng = yes
+	set_temp_variable = { rnd = rng_r }
 	multiply_temp_variable = { rnd = jn }
 	set_temp_variable = { acc = 0 }
 	if = { limit = { check_variable = { k = 0 } }
@@ -1543,7 +1547,8 @@ ROC_mj_rival_turn_3 = {
 	add_to_temp_variable = { jn = ROC_mj_r3_18 }
 	set_temp_variable = { k = 0 }
 	if = { limit = { check_variable = { jn > 0 } }
-	set_temp_variable_to_random = { var = rnd min = 0 max = 1 }
+	ROC_mj_rng = yes
+	set_temp_variable = { rnd = rng_r }
 	multiply_temp_variable = { rnd = jn }
 	set_temp_variable = { acc = 0 }
 	if = { limit = { check_variable = { k = 0 } }
@@ -1823,7 +1828,8 @@ ROC_mj_rival_turn_4 = {
 	add_to_temp_variable = { jn = ROC_mj_r4_18 }
 	set_temp_variable = { k = 0 }
 	if = { limit = { check_variable = { jn > 0 } }
-	set_temp_variable_to_random = { var = rnd min = 0 max = 1 }
+	ROC_mj_rng = yes
+	set_temp_variable = { rnd = rng_r }
 	multiply_temp_variable = { rnd = jn }
 	set_temp_variable = { acc = 0 }
 	if = { limit = { check_variable = { k = 0 } }
@@ -2112,7 +2118,8 @@ ROC_mj_rival_turn_5 = {
 	add_to_temp_variable = { jn = ROC_mj_r5_15 }
 	set_temp_variable = { k = 0 }
 	if = { limit = { check_variable = { jn > 0 } }
-	set_temp_variable_to_random = { var = rnd min = 0 max = 1 }
+	ROC_mj_rng = yes
+	set_temp_variable = { rnd = rng_r }
 	multiply_temp_variable = { rnd = jn }
 	set_temp_variable = { acc = 0 }
 	if = { limit = { check_variable = { k = 0 } }
@@ -10961,4 +10968,267 @@ ROC_mj_setup = {
 	ROC_mj_refresh = yes
 	country_event = { id = cwc_roc_mj.1 days = 12 }
 	set_country_flag = ROC_mj_rules
+}
+ROC_mj_rng_stir = {
+	set_temp_variable = { rng_x = global.num_days }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	set_temp_variable_to_random = { var = rng_y min = 0 max = 1000 integer = yes }
+	add_to_temp_variable = { rng_x = rng_y }
+	if = { limit = { country_exists = ROC } ROC = {
+	set_temp_variable = { rng_y = political_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	} }
+	if = { limit = { country_exists = ENG } ENG = {
+	set_temp_variable = { rng_y = political_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	} }
+	if = { limit = { country_exists = USA } USA = {
+	set_temp_variable = { rng_y = political_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	} }
+	if = { limit = { country_exists = SOV } SOV = {
+	set_temp_variable = { rng_y = political_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	} }
+	if = { limit = { country_exists = TUR } TUR = {
+	set_temp_variable = { rng_y = political_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	} }
+	if = { limit = { country_exists = FRA } FRA = {
+	set_temp_variable = { rng_y = political_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	} }
+	if = { limit = { country_exists = JAP } JAP = {
+	set_temp_variable = { rng_y = political_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	} }
+	if = { limit = { country_exists = PRE } PRE = {
+	set_temp_variable = { rng_y = political_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	} }
+	if = { limit = { country_exists = RAJ } RAJ = {
+	set_temp_variable = { rng_y = political_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	} }
+	if = { limit = { country_exists = ITA } ITA = {
+	set_temp_variable = { rng_y = political_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	} }
+	if = { limit = { country_exists = AST } AST = {
+	set_temp_variable = { rng_y = political_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	} }
+	if = { limit = { country_exists = CAN } CAN = {
+	set_temp_variable = { rng_y = political_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	} }
+	if = { limit = { country_exists = AUS } AUS = {
+	set_temp_variable = { rng_y = political_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	} }
+	every_country = {
+	 limit = { is_ai = no }
+	set_temp_variable = { rng_y = political_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	set_temp_variable = { rng_y = command_power }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	set_temp_variable = { rng_y = army_experience }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	set_temp_variable = { rng_y = navy_experience }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	set_temp_variable = { rng_y = air_experience }
+	multiply_temp_variable = { rng_y = 100 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	set_temp_variable = { rng_y = num_divisions }
+	multiply_temp_variable = { rng_y = 7 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	set_temp_variable = { rng_y = num_of_factories }
+	multiply_temp_variable = { rng_y = 11 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	set_temp_variable = { rng_y = num_researched_technologies }
+	multiply_temp_variable = { rng_y = 13 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	set_temp_variable = { rng_y = manpower_k }
+	multiply_temp_variable = { rng_y = 3 }
+	round_temp_variable = rng_y
+	if = { limit = { check_variable = { rng_y < 0 } }
+	multiply_temp_variable = { rng_y = -1 }
+	}
+	modulo_temp_variable = { var = rng_y value = 9973 }
+	add_to_temp_variable = { rng_x = rng_y }
+	modulo_temp_variable = { var = rng_x value = 9973 }
+	}
+	random_list = { seed = random 10 = { add_to_temp_variable = { rng_x = 0 } } 10 = { add_to_temp_variable = { rng_x = 997 } } 10 = { add_to_temp_variable = { rng_x = 1994 } } 10 = { add_to_temp_variable = { rng_x = 2991 } } 10 = { add_to_temp_variable = { rng_x = 3988 } } 10 = { add_to_temp_variable = { rng_x = 4985 } } 10 = { add_to_temp_variable = { rng_x = 5982 } } 10 = { add_to_temp_variable = { rng_x = 6979 } } 10 = { add_to_temp_variable = { rng_x = 7976 } } 10 = { add_to_temp_variable = { rng_x = 8973 } } }
+	set_temp_variable = { rng_s = global.ROC_mj_rng_seed }
+	multiply_temp_variable = { rng_s = 31 }
+	add_to_temp_variable = { rng_s = rng_x }
+	modulo_temp_variable = { var = rng_s value = 9973 }
+	round_temp_variable = rng_s
+	if = { limit = { check_variable = { rng_s < 1 } }
+	set_temp_variable = { rng_s = 1 }
+	}
+	set_variable = { global.ROC_mj_rng_seed = rng_s }
+}
+ROC_mj_rng = {
+	set_temp_variable = { rng_d = global.num_days }
+	if = { limit = { NOT = { check_variable = { global.ROC_mj_rng_day = rng_d } } }
+	ROC_mj_rng_stir = yes
+	set_variable = { global.ROC_mj_rng_day = rng_d }
+	}
+	set_temp_variable = { rng_s = global.ROC_mj_rng_seed }
+	if = { limit = { check_variable = { rng_s < 1 } }
+	set_temp_variable = { rng_s = 1 }
+	}
+	multiply_temp_variable = { rng_s = 131 }
+	modulo_temp_variable = { var = rng_s value = 9973 }
+	round_temp_variable = rng_s
+	if = { limit = { check_variable = { rng_s < 1 } }
+	set_temp_variable = { rng_s = 1 }
+	}
+	set_variable = { global.ROC_mj_rng_seed = rng_s }
+	set_temp_variable = { rng_r = rng_s }
+	divide_temp_variable = { rng_r = 9973 }
 }

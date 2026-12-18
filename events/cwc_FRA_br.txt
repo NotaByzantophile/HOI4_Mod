@@ -18,6 +18,7 @@ country_event = {
 	option = {
 		name = cwc_fra_br_21_o1
 		ai_chance = { factor = 10 }
+		FRA_br_rng_stir = yes
 		set_variable = { FRA_br_spec1 = 1 }
 		add_ideas = FRA_br_spec1_1
 		FRA_br_refresh = yes
@@ -25,6 +26,7 @@ country_event = {
 	option = {
 		name = cwc_fra_br_21_o2
 		ai_chance = { factor = 1 }
+		FRA_br_rng_stir = yes
 		set_variable = { FRA_br_spec1 = 2 }
 		add_ideas = FRA_br_spec1_2
 		FRA_br_refresh = yes
@@ -39,6 +41,7 @@ country_event = {
 	option = {
 		name = cwc_fra_br_22_o1
 		ai_chance = { factor = 10 }
+		FRA_br_rng_stir = yes
 		set_variable = { FRA_br_spec2 = 1 }
 		add_ideas = FRA_br_spec2_1
 		FRA_br_refresh = yes
@@ -46,6 +49,7 @@ country_event = {
 	option = {
 		name = cwc_fra_br_22_o2
 		ai_chance = { factor = 1 }
+		FRA_br_rng_stir = yes
 		set_variable = { FRA_br_spec2 = 2 }
 		add_ideas = FRA_br_spec2_2
 		FRA_br_refresh = yes
@@ -60,6 +64,7 @@ country_event = {
 	option = {
 		name = cwc_fra_br_23_o1
 		ai_chance = { factor = 10 }
+		FRA_br_rng_stir = yes
 		set_variable = { FRA_br_spec3 = 1 }
 		add_ideas = FRA_br_spec3_1
 		FRA_br_refresh = yes
@@ -67,6 +72,7 @@ country_event = {
 	option = {
 		name = cwc_fra_br_23_o2
 		ai_chance = { factor = 1 }
+		FRA_br_rng_stir = yes
 		set_variable = { FRA_br_spec3 = 2 }
 		add_ideas = FRA_br_spec3_2
 		FRA_br_refresh = yes
@@ -81,12 +87,14 @@ country_event = {
 	option = {
 		name = cwc_fra_br_24_o1
 		ai_chance = { factor = 10 }
+		FRA_br_rng_stir = yes
 		set_variable = { FRA_br_spec4 = 1 }
 		FRA_br_refresh = yes
 	}
 	option = {
 		name = cwc_fra_br_24_o2
 		ai_chance = { factor = 1 }
+		FRA_br_rng_stir = yes
 		set_variable = { FRA_br_spec4 = 2 }
 		FRA_br_refresh = yes
 	}

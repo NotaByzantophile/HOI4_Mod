@@ -6,97 +6,119 @@ scripted_gui = {
 		visible = { original_tag = ROC }
 		effects = {
 			ROC_mj_rules_open_click = {
+				ROC_mj_rng_stir = yes
 				set_country_flag = ROC_mj_rules
 			}
 			ROC_mj_face1_click = {
+				ROC_mj_rng_stir = yes
 				ROC_mj_take_1 = yes
 			}
 			ROC_mj_face2_click = {
+				ROC_mj_rng_stir = yes
 				ROC_mj_take_2 = yes
 			}
 			ROC_mj_break1_click = {
+				ROC_mj_rng_stir = yes
 				ROC_mj_break_1 = yes
 			}
 			ROC_mj_break2_click = {
+				ROC_mj_rng_stir = yes
 				ROC_mj_break_2 = yes
 			}
 			ROC_mj_break3_click = {
+				ROC_mj_rng_stir = yes
 				ROC_mj_break_3 = yes
 			}
 			ROC_mj_break4_click = {
+				ROC_mj_rng_stir = yes
 				ROC_mj_break_4 = yes
 			}
 			ROC_mj_hand1_click = {
+				ROC_mj_rng_stir = yes
 				set_temp_variable = { k = ROC_mj_s1 }
 				ROC_mj_discard_k = yes
 				ROC_mj_end_turn = yes
 			}
 			ROC_mj_hand2_click = {
+				ROC_mj_rng_stir = yes
 				set_temp_variable = { k = ROC_mj_s2 }
 				ROC_mj_discard_k = yes
 				ROC_mj_end_turn = yes
 			}
 			ROC_mj_hand3_click = {
+				ROC_mj_rng_stir = yes
 				set_temp_variable = { k = ROC_mj_s3 }
 				ROC_mj_discard_k = yes
 				ROC_mj_end_turn = yes
 			}
 			ROC_mj_hand4_click = {
+				ROC_mj_rng_stir = yes
 				set_temp_variable = { k = ROC_mj_s4 }
 				ROC_mj_discard_k = yes
 				ROC_mj_end_turn = yes
 			}
 			ROC_mj_hand5_click = {
+				ROC_mj_rng_stir = yes
 				set_temp_variable = { k = ROC_mj_s5 }
 				ROC_mj_discard_k = yes
 				ROC_mj_end_turn = yes
 			}
 			ROC_mj_hand6_click = {
+				ROC_mj_rng_stir = yes
 				set_temp_variable = { k = ROC_mj_s6 }
 				ROC_mj_discard_k = yes
 				ROC_mj_end_turn = yes
 			}
 			ROC_mj_hand7_click = {
+				ROC_mj_rng_stir = yes
 				set_temp_variable = { k = ROC_mj_s7 }
 				ROC_mj_discard_k = yes
 				ROC_mj_end_turn = yes
 			}
 			ROC_mj_hand8_click = {
+				ROC_mj_rng_stir = yes
 				set_temp_variable = { k = ROC_mj_s8 }
 				ROC_mj_discard_k = yes
 				ROC_mj_end_turn = yes
 			}
 			ROC_mj_hand9_click = {
+				ROC_mj_rng_stir = yes
 				set_temp_variable = { k = ROC_mj_s9 }
 				ROC_mj_discard_k = yes
 				ROC_mj_end_turn = yes
 			}
 			ROC_mj_hand10_click = {
+				ROC_mj_rng_stir = yes
 				set_temp_variable = { k = ROC_mj_s10 }
 				ROC_mj_discard_k = yes
 				ROC_mj_end_turn = yes
 			}
 			ROC_mj_hand11_click = {
+				ROC_mj_rng_stir = yes
 				set_temp_variable = { k = ROC_mj_s11 }
 				ROC_mj_discard_k = yes
 				ROC_mj_end_turn = yes
 			}
 			ROC_mj_hand12_click = {
+				ROC_mj_rng_stir = yes
 				set_temp_variable = { k = ROC_mj_s12 }
 				ROC_mj_discard_k = yes
 				ROC_mj_end_turn = yes
 			}
 			ROC_mj_hand13_click = {
+				ROC_mj_rng_stir = yes
 				set_temp_variable = { k = ROC_mj_s13 }
 				ROC_mj_discard_k = yes
 				ROC_mj_end_turn = yes
 			}
 			ROC_mj_hand14_click = {
+				ROC_mj_rng_stir = yes
 				set_temp_variable = { k = ROC_mj_s14 }
 				ROC_mj_discard_k = yes
 				ROC_mj_end_turn = yes
 			}
 			ROC_mj_rules_close_click = {
+				ROC_mj_rng_stir = yes
 				clr_country_flag = ROC_mj_rules
 			}
 		}

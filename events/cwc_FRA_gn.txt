@@ -20,6 +20,7 @@ country_event = {
 		trigger = {
 			check_variable = { FRA_gn_cmd > ENG_gn_cmd }
 		}
+		FRA_gn_rng_stir = yes
 		set_variable = { FRA_gn_hold = 2 }
 		if = { limit = { NOT = { has_idea = FRA_gn_generalissimo } } add_ideas = FRA_gn_generalissimo }
 		set_country_flag = FRA_leads_the_coalition
@@ -31,6 +32,7 @@ country_event = {
 		trigger = {
 			NOT = { check_variable = { FRA_gn_cmd > ENG_gn_cmd } }
 		}
+		FRA_gn_rng_stir = yes
 		set_variable = { FRA_gn_hold = 3 }
 		if = { limit = { has_idea = FRA_gn_generalissimo } remove_ideas = FRA_gn_generalissimo }
 		clr_country_flag = FRA_leads_the_coalition

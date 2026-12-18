@@ -24,6 +24,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_player_draw = yes
 		}
 		ai_will_do = { base = 0 }
@@ -41,6 +42,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_end_turn = yes
 		}
 		ai_will_do = { base = 0 }
@@ -62,6 +64,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t1 = yes
 			ROC_mj_refresh = yes
 		}
@@ -84,6 +87,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t2 = yes
 			ROC_mj_refresh = yes
 		}
@@ -106,6 +110,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t3 = yes
 			ROC_mj_refresh = yes
 		}
@@ -128,6 +133,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t4 = yes
 			ROC_mj_refresh = yes
 		}
@@ -150,6 +156,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t5 = yes
 			ROC_mj_refresh = yes
 		}
@@ -172,6 +179,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t6 = yes
 			ROC_mj_refresh = yes
 		}
@@ -194,6 +202,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t7 = yes
 			ROC_mj_refresh = yes
 		}
@@ -216,6 +225,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t8 = yes
 			ROC_mj_refresh = yes
 		}
@@ -238,6 +248,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t9 = yes
 			ROC_mj_refresh = yes
 		}
@@ -260,6 +271,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t10 = yes
 			ROC_mj_refresh = yes
 		}
@@ -282,6 +294,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t11 = yes
 			ROC_mj_refresh = yes
 		}
@@ -304,6 +317,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t12 = yes
 			ROC_mj_refresh = yes
 		}
@@ -326,6 +340,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t13 = yes
 			ROC_mj_refresh = yes
 		}
@@ -348,6 +363,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t14 = yes
 			ROC_mj_refresh = yes
 		}
@@ -370,6 +386,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t15 = yes
 			ROC_mj_refresh = yes
 		}
@@ -392,6 +409,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t16 = yes
 			ROC_mj_refresh = yes
 		}
@@ -414,6 +432,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t17 = yes
 			ROC_mj_refresh = yes
 		}
@@ -436,6 +455,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_t18 = yes
 			ROC_mj_refresh = yes
 		}
@@ -457,6 +477,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_r0 = yes
 			ROC_mj_refresh = yes
 		}
@@ -478,6 +499,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_r1 = yes
 			ROC_mj_refresh = yes
 		}
@@ -499,6 +521,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_r2 = yes
 			ROC_mj_refresh = yes
 		}
@@ -520,6 +543,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_r3 = yes
 			ROC_mj_refresh = yes
 		}
@@ -541,6 +565,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_r4 = yes
 			ROC_mj_refresh = yes
 		}
@@ -562,6 +587,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_declare_r5 = yes
 			ROC_mj_refresh = yes
 		}
@@ -579,6 +605,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_mahjong = yes
 		}
 		ai_will_do = { base = 0 }
@@ -594,6 +621,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_orphans = yes
 		}
 		ai_will_do = { base = 0 }
@@ -611,6 +639,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			ROC_mj_autoplay_turn = yes
 		}
 		ai_will_do = { base = 0 }
@@ -627,6 +656,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			set_country_flag = ROC_mj_autoplay
 			ROC_mj_autoplay_turn = yes
 		}
@@ -643,6 +673,7 @@ ROC_mj_category = {
 		}
 		fire_only_once = no
 		complete_effect = {
+			ROC_mj_rng_stir = yes
 			clr_country_flag = ROC_mj_autoplay
 		}
 		ai_will_do = { base = 0 }
