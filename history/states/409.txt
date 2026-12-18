@@ -1,0 +1,33 @@
+state = {
+	id = 409
+	name = "STATE_409"
+	manpower = 1656979
+
+	state_category = metropolis
+
+	history = {
+		owner = PRE
+		victory_points = {
+			6464 1
+		}
+		victory_points = {
+			9457 2
+		}
+		victory_points = {
+			9511 3
+		}
+		victory_points = {
+			11467 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = PRE
+	}
+
+	provinces = {
+		6464 6512 9457 9511 11467 13205 
+	}
+}

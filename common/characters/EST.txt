@@ -1,0 +1,267 @@
+characters = {
+	EST_1002 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = The_Council
+			portraits = {
+				civilian = {
+					large = GFX_portrait_unknown
+				}
+			}
+			country_leader = {
+				ideology = conservatism
+				traits = {  }
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = The_Council
+			portraits = {
+				civilian = {
+					large = GFX_portrait_SPR_anarchist_commune
+				}
+			}
+			country_leader = {
+				ideology = conservatism
+				traits = {  }
+			}
+		}
+	}
+	EST_16777442 = {
+		name = Aleksander_Angelus
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_nikke_parmi
+				small = GFX_portrait_FIN_nikke_parmi_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	EST_50333947 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Hendrik_Opik
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { genial_anti_revolutionary }
+				slot = political_advisor
+				idea_token = i_50333947
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Hendrik_Opik
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_13
+				}
+			}
+			advisor = {
+				traits = { genial_anti_revolutionary }
+				slot = political_advisor
+				idea_token = i_50333947
+				cost = 150
+			}
+		}
+	}
+	EST_50339059 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Hjalmar_Rahamagi
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_50339059
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Hjalmar_Rahamagi
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_50339059
+				cost = 150
+			}
+		}
+	}
+	EST_117447363 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Georg_Jaakson
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Georg_Jaakson
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+		}
+	}
+	EST_167775000 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Ludvig_Klumberg
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_167775000
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Ludvig_Klumberg
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_167775000
+				cost = 150
+			}
+		}
+	}
+	EST_167778064 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Georg_von_Schilling
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_167778064
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Georg_von_Schilling
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_167778064
+				cost = 150
+			}
+		}
+	}
+	EST_167779723 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Ragnar_Kupine
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_167779723
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Ragnar_Kupine
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_167779723
+				cost = 150
+			}
+		}
+	}
+	EST_184552215 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = August_Aavik
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = August_Aavik
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+		}
+	}
+	EST_184554609 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Joosep_von_Ditmar
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Joosep_von_Ditmar
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+		}
+	}
+}

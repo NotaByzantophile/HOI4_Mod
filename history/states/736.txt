@@ -1,0 +1,20 @@
+state = {
+	id = 736
+	name = "STATE_736"
+	manpower = 12938
+
+	state_category = metropolis
+
+	history = {
+		owner = CAN
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+		}
+	}
+
+	provinces = {
+		1712 3691 7813 
+	}
+}

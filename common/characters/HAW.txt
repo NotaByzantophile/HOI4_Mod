@@ -1,0 +1,228 @@
+characters = {
+	HAW_100663515 = {
+		name = Lunalilo_Palekaluhi
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Asia_Generic_3
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {  }
+		}
+	}
+	HAW_16777542 = {
+		name = Iosepa_Hakuole
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { economic_organizer }
+			slot = political_advisor
+			idea_token = i_16777542
+			cost = 150
+		}
+	}
+	HAW_50331862 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Seth_Taliaferro
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_50331862
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Seth_Taliaferro
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_50331862
+				cost = 150
+			}
+		}
+	}
+	HAW_100670503 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = James_ecchi_Dole
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_100670503
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = James_ecchi_Dole
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_100670503
+				cost = 150
+			}
+		}
+	}
+	HAW_117444906 = {
+		name = Hugo_Kaapana
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { fascist_demagogue }
+			slot = political_advisor
+			idea_token = i_117444906
+			cost = 150
+		}
+	}
+	HAW_134219917 = {
+		name = Nicholas_Upton
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_3
+				small = GFX_Portrait_France_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	HAW_150997303 = {
+		name = Kolomona_Hiwauli
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { genial_anti_revolutionary }
+			slot = political_advisor
+			idea_token = i_150997303
+			cost = 150
+		}
+	}
+	HAW_151000662 = {
+		name = Kaiakea_Leleiohoku
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { genial_anti_revolutionary }
+			slot = political_advisor
+			idea_token = i_151000662
+			cost = 150
+		}
+	}
+	HAW_167774951 = {
+		name = Toma_Napuaelua
+		portraits = {
+			army = {
+				large = GFX_portrait_asia_generic_land_12
+				small = GFX_portrait_asia_generic_land_12_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	HAW_167776141 = {
+		name = _Enoka_Kekuku
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { smooth_talking_charmer }
+			slot = political_advisor
+			idea_token = i_167776141
+			cost = 150
+		}
+	}
+	HAW_167777069 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Jeremy_Legh
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_167777069
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Jeremy_Legh
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_167777069
+				cost = 150
+			}
+		}
+	}
+	HAW_184555291 = {
+		name = Iosua_Piianaia
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { adventurous_daredevil }
+			slot = political_advisor
+			idea_token = i_184555291
+			cost = 150
+		}
+	}
+}

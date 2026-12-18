@@ -1,0 +1,42 @@
+state = {
+	id = 616
+	name = "STATE_616"
+	manpower = 316335
+	resources = {
+		steel = 1
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = SOV
+		victory_points = {
+			3122 3
+		}
+		victory_points = {
+			3172 1
+		}
+		victory_points = {
+			6138 1
+		}
+		victory_points = {
+			9038 1
+		}
+		victory_points = {
+			9156 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			3172 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = SOV
+	}
+
+	provinces = {
+		63 66 3119 3122 3172 6013 6138 6141 6198 9038 9156 9166 9219 11033 11065 11126 11144 
+	}
+}

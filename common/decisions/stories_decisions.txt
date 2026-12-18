@@ -1,0 +1,103 @@
+ITA_italian_ambitions = {
+
+
+	ITA_negotiate_with_italian_nations = {
+
+		icon = generic_form_nation
+
+		name = negotiate_with_italian_nations
+
+		target_trigger = {
+                    FROM = {
+                        exists = yes
+                        has_country_flag = ITA_italian_region_integration_started
+                    }
+                }
+
+		visible = {
+                    has_completed_focus = ITA_unite_north_italians
+                    FROM = {
+                        exists = yes
+                    }
+                    NOT = {
+                        has_country_flag = negotiation_in_progress
+                    }
+                }
+
+		days_remove = 60
+		days_re_enable = 120
+
+		complete_effect = {
+                    set_country_flag = {
+                        flag = negotiation_in_progress
+                        days = 7
+                        value = 1
+                    }
+                }
+
+		remove_effect = {
+                    FROM = { country_event = { id = unification_italy.10 hours = 12 } }
+                }
+
+		ai_will_do = {
+                    base = 100
+                    modifier = {
+                        check_variable = { From.integrate_willingness < 0 }
+                        factor = 0.001
+                    }
+                }
+	}
+
+	ITA_negotiate_with_non_italian_nations = {
+
+		icon = generic_form_nation
+
+		name = negotiate_with_non_italian_nations
+
+		target_trigger = {
+                    FROM = {
+                        exists = yes
+                        has_country_flag = ITA_italian_region_acquisition_started
+                        OR = {
+                            any_of_scopes = { array = global.north_italian_states_array is_owned_by = PREV }
+                            any_of_scopes = { array = global.south_italian_states_array is_owned_by = PREV }
+                        }
+                    }
+                }
+
+		visible = {
+                    has_completed_focus = ITA_expel_others_from_north_italian_states
+                    FROM = {
+                        exists = yes
+                    }
+                    NOT = {
+                        has_country_flag = negotiation_in_progress
+                    }
+                }
+
+		days_remove = 60
+		days_re_enable = 120
+
+		complete_effect = {
+                    set_country_flag = {
+                        flag = negotiation_in_progress
+                        days = 7
+                        value = 1
+                    }
+                }
+
+		remove_effect = {
+                    FROM = { country_event = { id = unification_italy.20 hours = 12 } }
+                }
+
+		ai_will_do = {
+                    base = 100
+                    modifier = {
+                        check_variable = { From.integrate_willingness < 0 }
+                        factor = 0.001
+                    }
+                }
+	}
+
+}
+

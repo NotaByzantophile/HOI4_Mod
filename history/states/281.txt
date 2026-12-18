@@ -1,0 +1,37 @@
+state = {
+	id = 281
+	name = "STATE_281"
+	manpower = 2253485
+	resources = {
+		coal = 18
+		oil = 132
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = USA
+		victory_points = {
+			3883 1
+		}
+		victory_points = {
+			4975 4
+		}
+		victory_points = {
+			5044 3
+		}
+		victory_points = {
+			10642 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 0
+		}
+		add_core_of = USA
+	}
+
+	provinces = {
+		1972 2102 3867 3883 4975 5044 8070 10642 10645 10867 10914 12552 12684 12720 12791 
+	}
+}

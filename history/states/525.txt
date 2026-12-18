@@ -1,0 +1,30 @@
+state = {
+	id = 525
+	name = "STATE_525"
+	manpower = 922149
+	resources = {
+		coal = 45
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = FRA
+		victory_points = {
+			620 5
+		}
+		victory_points = {
+			3771 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = FRA
+	}
+
+	provinces = {
+		590 620 625 769 3598 3621 3771 6618 6644 6648 6773 6789 9593 9607 9609 9732 9748 11576 
+	}
+}

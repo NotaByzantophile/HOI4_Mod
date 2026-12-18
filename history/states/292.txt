@@ -1,0 +1,40 @@
+state = {
+	id = 292
+	name = "STATE_292"
+	manpower = 1975996
+	resources = {
+		steel = 8
+		tungsten = 166
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = AST
+		victory_points = {
+			2183 3
+		}
+		victory_points = {
+			2189 4
+		}
+		victory_points = {
+			10665 2
+		}
+		victory_points = {
+			12645 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			10665 = {
+				naval_base = 9
+			}
+		}
+		add_core_of = AST
+	}
+
+	provinces = {
+		2183 2189 5181 5187 10665 12645 
+	}
+}

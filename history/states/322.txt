@@ -1,0 +1,39 @@
+state = {
+	id = 322
+	name = "STATE_322"
+	manpower = 1981294
+	resources = {
+		chromium = 106
+		coal = 48
+		oil = 19
+		tungsten = 4
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = USA
+		victory_points = {
+			1736 3
+		}
+		victory_points = {
+			4741 1
+		}
+		victory_points = {
+			4860 4
+		}
+		victory_points = {
+			6742 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+		add_core_of = USA
+	}
+
+	provinces = {
+		1736 1767 1851 1854 1857 4741 4838 4857 4860 4863 6742 7760 7779 7880 7883 10587 10593 10624 10706 11712 12572 12585 12676 
+	}
+}

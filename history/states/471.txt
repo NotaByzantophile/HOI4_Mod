@@ -1,0 +1,36 @@
+state = {
+	id = 471
+	name = "STATE_471"
+	manpower = 1506007
+
+	state_category = megalopolis
+
+	history = {
+		owner = FRA
+		victory_points = {
+			4139 4
+		}
+		victory_points = {
+			7069 1
+		}
+		victory_points = {
+			10107 2
+		}
+		victory_points = {
+			11943 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			dockyard = 1
+			7069 = {
+				naval_base = 4
+			}
+		}
+	}
+
+	provinces = {
+		1102 4084 4108 4139 7069 10023 10107 11943 
+	}
+}

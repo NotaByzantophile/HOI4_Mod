@@ -1,0 +1,233 @@
+characters = {
+	MEX_67114821 = {
+		name = Rudolf_ecchi_von_Habsburg_Lothringen
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ger_wilhelm_iii
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	MEX_33554618 = {
+		name = Melchor_Correa
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+	}
+	MEX_50336778 = {
+		name = Valentin_Garza
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_50336778
+			cost = 150
+		}
+	}
+	MEX_67113213 = {
+		name = Genovevo_Almonte
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_3
+				small = GFX_Portrait_South_America_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { commando }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	MEX_83890226 = {
+		name = Juan_de_Iturbide
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_83890226
+			cost = 150
+		}
+	}
+	MEX_100664726 = {
+		name = Joaquin_Carreon
+		portraits = {
+			army = {
+				large = GFX_portrait_south_america_generic_land_9
+				small = GFX_portrait_south_america_generic_land_9_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	MEX_117448017 = {
+		name = Ramon_de_Cos
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { resistance_banker }
+			slot = political_advisor
+			idea_token = i_117448017
+			cost = 150
+		}
+	}
+	MEX_134219559 = {
+		name = Salvador_Carracosa
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_2
+				small = GFX_Portrait_South_America_Generic_land_2_small
+			}
+		}
+		corps_commander = {
+			traits = { ranger }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	MEX_151001512 = {
+		name = Francisco_Preciado
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_151001512
+			cost = 150
+		}
+	}
+	MEX_167777563 = {
+		name = Sebastian_Lerdo_de_Tejada
+		portraits = {
+			army = {
+				large = GFX_portrait_south_america_generic_land_7
+				small = GFX_portrait_south_america_generic_land_7_small
+			}
+			civilian = {
+			}
+		}
+		field_marshal = {
+			traits = { harsh_leader old_guard }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			traits = { grand_fleet_proponent }
+			slot = political_advisor
+			idea_token = i_167777563
+			cost = 150
+		}
+	}
+	MEX_184552735 = {
+		name = Anastasio_de_Cos
+		portraits = {
+			navy = {
+				large = GFX_Portrait_South_America_Generic_navy_2
+				small = GFX_Portrait_South_America_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = { old_guard_navy }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	MEX_201328363 = {
+		name = Emiliano_Lerdo_de_Tejada
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_5
+				small = GFX_Portrait_South_America_Generic_land_5_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	MEX_201329975 = {
+		name = Andres_Muzquiz
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { conservative_grandee }
+			slot = political_advisor
+			idea_token = i_201329975
+			cost = 150
+		}
+	}
+	MEX_201330074 = {
+		name = Joaquin_Reyes
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { political_dancer }
+			slot = political_advisor
+			idea_token = i_201330074
+			cost = 150
+		}
+	}
+	MEX_251664376 = {
+		name = Ignacio_Reyes
+		portraits = {
+			navy = {
+				large = GFX_Portrait_South_America_Generic_navy_1
+				small = GFX_Portrait_South_America_Generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = { craven }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+}

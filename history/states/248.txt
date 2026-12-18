@@ -1,0 +1,37 @@
+state = {
+	id = 248
+	name = "STATE_248"
+	manpower = 6620161
+	resources = {
+		oil = 30
+		steel = 107
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = SOV
+		victory_points = {
+			1210 4
+		}
+		victory_points = {
+			3265 4
+		}
+		victory_points = {
+			9337 1
+		}
+		victory_points = {
+			11225 5
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 4
+			arms_factory = 1
+		}
+		add_core_of = SOV
+	}
+
+	provinces = {
+		227 298 338 339 365 393 410 452 497 1210 1350 3216 3265 3330 3357 3382 3385 3486 3551 4324 6275 6302 6339 6352 6379 6404 6424 6430 6473 6502 6515 6574 7343 9243 9271 9299 9337 9365 9391 9420 9473 10299 11225 11256 11273 11281 11319 11321 11348 11377 11433 11458 12128 12242 12270 
+	}
+}

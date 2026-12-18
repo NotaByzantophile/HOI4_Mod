@@ -1,0 +1,40 @@
+state = {
+	id = 519
+	name = "STATE_519"
+	manpower = 3118459
+	resources = {
+		steel = 1
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = MOR
+		victory_points = {
+			1194 2
+		}
+		victory_points = {
+			7100 10
+		}
+		victory_points = {
+			10013 3
+		}
+		victory_points = {
+			10070 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			10070 = {
+				naval_base = 1
+			}
+			air_base = 5
+		}
+		add_core_of = MOR
+	}
+
+	provinces = {
+		1079 1194 7100 10013 10070 11987 12042 
+	}
+}

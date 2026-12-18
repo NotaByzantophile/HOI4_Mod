@@ -1,0 +1,116 @@
+characters = {
+	HAI_201333734 = {
+		name = Monpoint_Rigaud
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Africa_Generic_2
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	HAI_100668552 = {
+		name = Linstant_Lys
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { socialite_connections }
+			slot = political_advisor
+			idea_token = i_100668552
+			cost = 150
+		}
+	}
+	HAI_134223702 = {
+		name = Charles_Martin
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Africa_Generic_navy_2
+				small = GFX_Portrait_Africa_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer gentlemanly }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	HAI_134224674 = {
+		name = Jean_Pierre_ThE_odore
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_Africa_Political_Leader_Generic_small
+			}
+		}
+		advisor = {
+			traits = { smooth_talking_charmer }
+			slot = political_advisor
+			idea_token = i_134224674
+			cost = 150
+		}
+	}
+	HAI_151000780 = {
+		name = Nissage_Lachenais
+		portraits = {
+			civilian = {
+				small = GFX_portrait_lib_edwin_barclay_small
+			}
+		}
+	}
+	HAI_151002339 = {
+		name = Leon_Lachenais
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_3_small
+			}
+		}
+	}
+	HAI_167779450 = {
+		name = Louis-Eugene_Rigaud
+		portraits = {
+			army = {
+				large = GFX_portrait_africa_generic_land_7
+				small = GFX_portrait_africa_generic_land_7_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			traits = { mastermind_code_cracker }
+			slot = political_advisor
+			idea_token = i_167779450
+			cost = 150
+		}
+	}
+	HAI_184554542 = {
+		name = Stenio_Laleau
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_2_small
+			}
+		}
+	}
+	HAI_201332065 = {
+		name = NoE_l_Delorme
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_Africa_Political_Leader_Generic_small
+			}
+		}
+	}
+}

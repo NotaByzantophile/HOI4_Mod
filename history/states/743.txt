@@ -1,0 +1,39 @@
+state = {
+	id = 743
+	name = "STATE_743"
+	manpower = 173435
+
+	state_category = metropolis
+
+	history = {
+		owner = COL
+		victory_points = {
+			5051 1
+		}
+		victory_points = {
+			8047 1
+		}
+		victory_points = {
+			8252 1
+		}
+		victory_points = {
+			11020 1
+		}
+		victory_points = {
+			12798 3
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			8047 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = COL
+	}
+
+	provinces = {
+		5051 5120 8047 8075 8252 10888 11020 12798 
+	}
+}

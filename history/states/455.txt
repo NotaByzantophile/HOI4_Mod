@@ -1,0 +1,40 @@
+state = {
+	id = 455
+	name = "STATE_455"
+	manpower = 2553089
+	resources = {
+		coal = 9
+		tungsten = 45
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = POR
+		victory_points = {
+			877 3
+		}
+		victory_points = {
+			3892 4
+		}
+		victory_points = {
+			9817 1
+		}
+		victory_points = {
+			11673 6
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			9817 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = POR
+	}
+
+	provinces = {
+		724 877 3892 6921 6941 9817 11673 
+	}
+}

@@ -1,0 +1,30 @@
+state = {
+	id = 311
+	name = "STATE_311"
+	manpower = 3801630
+	resources = {
+		coal = 17
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = PRE
+		victory_points = {
+			564 4
+		}
+		victory_points = {
+			6535 8
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 0
+		}
+		add_core_of = PRE
+	}
+
+	provinces = {
+		405 564 3355 3398 6535 9443 9509 9547 11431 
+	}
+}

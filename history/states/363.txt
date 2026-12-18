@@ -1,0 +1,44 @@
+state = {
+	id = 363
+	name = "STATE_363"
+	manpower = 3358487
+	resources = {
+		coal = 44
+		steel = 58
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = ENG
+		victory_points = {
+			253 3
+		}
+		victory_points = {
+			377 6
+		}
+		victory_points = {
+			407 1
+		}
+		victory_points = {
+			3274 4
+		}
+		victory_points = {
+			6363 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			dockyard = 1
+			407 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = ENG
+	}
+
+	provinces = {
+		253 311 377 407 3274 6363 9364 11361 
+	}
+}

@@ -1,0 +1,36 @@
+# Vic3ToHoI4: Road to 56's equipment and techs check these historical national spirits, which don't exist in a
+# converted world. Defining them (never obtainable) keeps those checks valid instead of logging errors.
+ideas = {
+	hidden_ideas = {
+		BUL_army_restrictions = {
+			allowed = { always = no }
+		}
+		GER_treaty_of_versailles = {
+			allowed = { always = no }
+		}
+		GER_treaty_of_versailles_2 = {
+			allowed = { always = no }
+		}
+		GER_treaty_of_versailles_3 = {
+			allowed = { always = no }
+		}
+		MPL_mandate = {
+			allowed = { always = no }
+		}
+		academy_scholarships_spirit = {
+			allowed = { always = no }
+		}
+		best_of_the_best_spirit = {
+			allowed = { always = no }
+		}
+		mass_assault_academy_spirit = {
+			allowed = { always = no }
+		}
+		mobile_warfare_academy_spirit = {
+			allowed = { always = no }
+		}
+		superior_firepower_academy_spirit = {
+			allowed = { always = no }
+		}
+	}
+}

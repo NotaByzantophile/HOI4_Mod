@@ -1,0 +1,33 @@
+state = {
+	id = 370
+	name = "STATE_370"
+	manpower = 3153504
+	resources = {
+		steel = 8
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = SWE
+		victory_points = {
+			408 3
+		}
+		victory_points = {
+			6258 5
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			408 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = SWE
+	}
+
+	provinces = {
+		408 6258 
+	}
+}

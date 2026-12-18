@@ -1,0 +1,42 @@
+state = {
+	id = 228
+	name = "STATE_228"
+	manpower = 7521113
+	resources = {
+		coal = 50
+		oil = 17
+		steel = 75
+	}
+
+	state_category = vic3_industrial_20
+
+	history = {
+		owner = CHL
+		victory_points = {
+			5121 3
+		}
+		victory_points = {
+			8229 3
+		}
+		victory_points = {
+			12920 2
+		}
+		victory_points = {
+			12984 7
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 5
+			arms_factory = 2
+			dockyard = 1
+			5121 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = CHL
+	}
+
+	provinces = {
+		5121 8229 8251 12920 12984 
+	}
+}

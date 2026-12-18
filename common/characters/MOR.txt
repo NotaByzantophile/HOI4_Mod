@@ -1,0 +1,165 @@
+characters = {
+	MOR_83891340 = {
+		name = Salim_al-Alawi
+		portraits = {
+			civilian = {
+				large = GFX_portrait_egy_faud_i
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {  }
+		}
+	}
+	MOR_83886459 = {
+		name = Fuad_ibn_Salim
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_2_small
+			}
+		}
+	}
+	MOR_83891324 = {
+		name = Halil_ibn_Uthman
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { genial_anti_revolutionary }
+			slot = political_advisor
+			idea_token = i_83891324
+			cost = 150
+		}
+	}
+	MOR_83893896 = {
+		name = Kamil_al-Susawi
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { anti_communist }
+			slot = political_advisor
+			idea_token = i_83893896
+			cost = 150
+		}
+	}
+	MOR_100667915 = {
+		name = Sa_d_al-Din_ben_Gana
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Arabia_Generic_navy_3
+				small = GFX_Portrait_Arabia_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = { craven }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	MOR_117448010 = {
+		name = Salim_al-Ribati
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_117448010
+			cost = 150
+		}
+	}
+	MOR_150997731 = {
+		name = Abd_Allah_Djellouli
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { smooth_talking_charmer }
+			slot = political_advisor
+			idea_token = i_150997731
+			cost = 150
+		}
+	}
+	MOR_150998493 = {
+		name = ecchi_Abd_ecchi_el-Krim
+		portraits = {
+			army = {
+				large = GFX_Portrait_Arabia_Generic_land_3
+				small = GFX_Portrait_Arabia_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { brilliant_strategist commando infantry_officer inflexible_strategist organizer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 4
+		}
+	}
+	MOR_167778137 = {
+		name = Uthman_al-Asfawi
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_3_small
+			}
+		}
+	}
+	MOR_184555172 = {
+		name = Abd_al-Rahman_Djellouli
+		portraits = {
+			army = {
+				large = GFX_Portrait_Arabia_Generic_land_2
+				small = GFX_Portrait_Arabia_Generic_land_2_small
+			}
+		}
+		corps_commander = {
+			traits = { trait_mountaineer trait_reckless }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	MOR_184556568 = {
+		name = Ahmed_Iftaten
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { great_war_hero }
+			slot = political_advisor
+			idea_token = i_184556568
+			cost = 150
+		}
+	}
+	MOR_201333808 = {
+		name = Khalid_al-Rifi
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { liberal_journalist }
+			slot = political_advisor
+			idea_token = i_201333808
+			cost = 150
+		}
+	}
+}

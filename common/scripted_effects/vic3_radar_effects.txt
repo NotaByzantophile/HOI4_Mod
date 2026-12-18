@@ -1,0 +1,36 @@
+############################################################################################################
+# Vic3ToHoI4: the AI builds radar on its front (user, 2026-12-13: "AI also needs to actually build radar on states
+# bordering enemy combatants"). Monthly, for AI countries at war that have radar (radio_detection, from the rushed
+# sp_air_radar): every state it controls that borders a state held by a country it is at war with, and has no radar
+# station yet, gets one level queued in the normal construction queue (paid by civilian factories, like the base game's
+# add_building_construction without instant_build). The base game's AI builds radar only through Germany's fixed-state
+# strategies; the converted map's state IDs come from the save, so a fixed list can't be written here.
+# The state flag stops a second level being queued while the first is still in the queue.
+############################################################################################################
+
+vic3_ai_border_radar = {
+	if = {
+		limit = {
+			has_war = yes
+			has_tech = radio_detection
+		}
+		every_controlled_state = {
+			limit = {
+				radar_station < 1
+				NOT = { has_state_flag = vic3_radar_queued }
+				free_building_slots = {
+					building = radar_station
+					size > 0
+				}
+				any_neighbor_state = {
+					controller = { has_war_with = ROOT }
+				}
+			}
+			add_building_construction = {
+				type = radar_station
+				level = 1
+			}
+			set_state_flag = { flag = vic3_radar_queued days = 180 value = 1 }
+		}
+	}
+}

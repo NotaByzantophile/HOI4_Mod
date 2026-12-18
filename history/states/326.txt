@@ -1,0 +1,32 @@
+state = {
+	id = 326
+	name = "STATE_326"
+	manpower = 2141638
+	resources = {
+		oil = 1
+		rubber = 5
+		steel = 5
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = POR
+		victory_points = {
+			1326 7
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			1326 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = POR
+	}
+
+	provinces = {
+		1326 12178 12190 13001 
+	}
+}

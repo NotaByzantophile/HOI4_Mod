@@ -1,0 +1,367 @@
+characters = {
+	CHL_134225103 = {
+		name = Bernardino_Lamas
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_South_America_Generic_2
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	CHL_33554781 = {
+		name = Alonso_Aldunate
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_3
+				small = GFX_Portrait_South_America_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	CHL_33554800 = {
+		name = Federico_Sanfuentes
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { anti_communist }
+			slot = political_advisor
+			idea_token = i_33554800
+			cost = 150
+		}
+	}
+	CHL_50336133 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Trial of Allegiance" } }
+			name = Carlos_Ibanez_del_Campo
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_South_America_Generic_2_small
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_50336133
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Trial of Allegiance" }
+			name = Carlos_Ibanez_del_Campo
+			portraits = {
+				civilian = {
+					small = GFX_portrait_CHL_carlos_ibanez_small
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_50336133
+				cost = 150
+			}
+		}
+	}
+	CHL_67108878 = {
+		name = Humberto_Sanfuentes
+		portraits = {
+			army = {
+				large = GFX_portrait_south_america_generic_land_9
+				small = GFX_portrait_south_america_generic_land_9_small
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer infantry_officer organizer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 4
+		}
+	}
+	CHL_83886204 = {
+		name = Emilio_Ovalle
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+	}
+	CHL_83886381 = {
+		name = JosE__Valledor
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_2
+				small = GFX_Portrait_South_America_Generic_land_2_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	CHL_83891466 = {
+		name = Jorge_OrtU_zar
+		portraits = {
+			army = {
+				large = GFX_portrait_south_america_generic_land_7
+				small = GFX_portrait_south_america_generic_land_7_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	CHL_83892504 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Trial of Allegiance" } }
+			name = Jorge_Gonzalez_von_Marees
+			portraits = {
+				civilian = {
+					small = GFX_idea_south_america_generic_land_5
+				}
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_83892504
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Trial of Allegiance" }
+			name = Jorge_Gonzalez_von_Marees
+			portraits = {
+				civilian = {
+					small = GFX_portrait_CHL_jorge_gonzalez_von_marees_small
+				}
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_83892504
+				cost = 150
+			}
+		}
+	}
+	CHL_117440565 = {
+		name = Casimiro_Sanfuentes
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+	}
+	CHL_117442906 = {
+		name = Elias_Lafertte
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_117442906
+			cost = 150
+		}
+	}
+	CHL_117443655 = {
+		name = Eugenio_Matte
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { editor }
+			slot = political_advisor
+			idea_token = i_117443655
+			cost = 150
+		}
+	}
+	CHL_117447959 = {
+		name = Alfredo_LarraI_n
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { backroom_windbag }
+			slot = political_advisor
+			idea_token = i_117447959
+			cost = 150
+		}
+	}
+	CHL_134217790 = {
+		name = Isidoro_Ledesma
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { permanent_revolutionary }
+			slot = political_advisor
+			idea_token = i_134217790
+			cost = 150
+		}
+	}
+	CHL_134218922 = {
+		name = Manuel_Concha
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_5
+				small = GFX_Portrait_South_America_Generic_land_5_small
+			}
+		}
+		field_marshal = {
+			traits = { harsh_leader infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+		}
+	}
+	CHL_134221361 = {
+		name = Filiberto_MarA_n
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_1
+				small = GFX_Portrait_South_America_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer organizer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+		}
+	}
+	CHL_150996197 = {
+		name = Tomas_Correa
+		portraits = {
+			army = {
+				large = GFX_portrait_south_america_generic_land_10
+				small = GFX_portrait_south_america_generic_land_10_small
+			}
+		}
+		field_marshal = {
+			traits = { brilliant_strategist infantry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	CHL_167776082 = {
+		name = Gregorio_Varas
+		portraits = {
+			army = {
+				large = GFX_portrait_south_america_generic_land_8
+				small = GFX_portrait_south_america_generic_land_8_small
+			}
+		}
+		corps_commander = {
+			traits = { commando infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+		}
+	}
+	CHL_167776805 = {
+		name = German_2_Dolarea
+		portraits = {
+			army = {
+				large = GFX_portrait_south_america_generic_land_6
+				small = GFX_portrait_south_america_generic_land_6_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	CHL_184549635 = {
+		name = Belisario_Cotapos
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+	}
+	CHL_201330213 = {
+		name = Tomas_Montt
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_4
+				small = GFX_Portrait_South_America_Generic_land_4_small
+			}
+		}
+		corps_commander = {
+			traits = { ranger }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	CHL_201331886 = {
+		name = Eliodoro_Codesido
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+	}
+	CHL_201333450 = {
+		name = Baltasar_Ferrerari_de_OlazA_bal
+		portraits = {
+			navy = {
+				large = GFX_Portrait_South_America_Generic_navy_2
+				small = GFX_Portrait_South_America_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+}

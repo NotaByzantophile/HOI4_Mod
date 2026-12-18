@@ -1,0 +1,35 @@
+# Naval non-MTG OOB
+units = {
+	fleet = {
+		name = "1. Battle Squadron"
+		naval_base = 9388
+		task_force = {
+			name = "1. Battle Squadron"
+			location = 9388
+			ship = { name = "Battleship 1" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = PRE  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 2" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = PRE  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 1" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = PRE  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 2" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = PRE  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 3" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = PRE  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 4" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = PRE  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 5" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = PRE  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 1" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = PRE  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 2" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = PRE  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 3" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = PRE  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 4" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = PRE  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 6" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = PRE  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 5" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = PRE  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 6" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = PRE  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "1. Escort Group"
+		naval_base = 9388
+		task_force = {
+			name = "1. Escort Group"
+			location = 9388
+			ship = { name = "Destroyer 7" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = PRE  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 8" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = PRE  version_name = "1936 Destroyer" } } }
+		}
+	}
+}

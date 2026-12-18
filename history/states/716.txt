@@ -1,0 +1,28 @@
+state = {
+	id = 716
+	name = "STATE_716"
+	manpower = 100046
+
+	state_category = metropolis
+
+	history = {
+		owner = POR
+		victory_points = {
+			1273 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			1273 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = POR
+		add_core_of = RAJ
+	}
+
+	provinces = {
+		1273 
+	}
+}

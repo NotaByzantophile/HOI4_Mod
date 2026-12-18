@@ -1,0 +1,1283 @@
+characters = {
+	FRA_16777366 = {
+		name = Leon_Blum
+		portraits = {
+			civilian = {
+				large = GFX_portrait_fra_leon_blum
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = {  }
+		}
+	}
+	FRA_33560174 = {
+		name = Marguerite_Durand
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_female_europe
+			}
+		}
+		advisor = {
+			traits = { ideological_crusader }
+			slot = political_advisor
+			idea_token = i_33560174
+			cost = 150
+		}
+	}
+	FRA_50331879 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Camille_Chautemps
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { propaganda_expert }
+				slot = political_advisor
+				idea_token = i_50331879
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Camille_Chautemps
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+			advisor = {
+				traits = { propaganda_expert }
+				slot = political_advisor
+				idea_token = i_50331879
+				cost = 150
+			}
+		}
+	}
+	FRA_50333883 = {
+		name = Adrien_de_SE_rent
+		portraits = {
+			navy = {
+				large = GFX_Portrait_France_Generic_navy_3
+				small = GFX_Portrait_France_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = { arctic_water_expert spotter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	FRA_67108919 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Paul_Nachet
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_5
+					small = GFX_Portrait_France_Generic_land_5_small
+				}
+			}
+			corps_commander = {
+				traits = { organizer }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Paul_Nachet
+			portraits = {
+				army = {
+					large = GFX_portrait_COG_frederic_vandewalle
+					small = GFX_portrait_COG_frederic_vandewalle_small
+				}
+			}
+			corps_commander = {
+				traits = { organizer }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 3
+			}
+		}
+	}
+	FRA_67112541 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Rene_Viviani
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { communist_revolutionary }
+				slot = political_advisor
+				idea_token = i_67112541
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Rene_Viviani
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+			advisor = {
+				traits = { communist_revolutionary }
+				slot = political_advisor
+				idea_token = i_67112541
+				cost = 150
+			}
+		}
+	}
+	FRA_67113326 = {
+		name = Andre_Maginot
+		portraits = {
+			civilian = {
+				small = GFX_portrait_luxembourg_joseph_bech_small
+			}
+		}
+		advisor = {
+			traits = { resistance_banker }
+			slot = political_advisor
+			idea_token = i_67113326
+			cost = 150
+		}
+	}
+	FRA_67114642 = {
+		name = Joseph_Caillaux
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_6
+			}
+		}
+		advisor = {
+			traits = { genial_anti_revolutionary }
+			slot = political_advisor
+			idea_token = i_67114642
+			cost = 150
+		}
+	}
+	FRA_83886124 = {
+		name = FranC_ois_Darlan
+		portraits = {
+			navy = {
+				large = GFX_portrait_FRA_francois_darlan
+				small = GFX_portrait_FRA_francois_darlan_small
+			}
+			civilian = {
+			}
+		}
+		navy_leader = {
+			traits = { aviation_enthusiast gentlemanly gunnery_expert }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 5
+		}
+		advisor = {
+			traits = { naval_theorist }
+			slot = political_advisor
+			idea_token = i_83886124
+			cost = 150
+		}
+	}
+	FRA_83889687 = {
+		name = Raymond_Poincare
+		portraits = {
+			civilian = {
+				small = GFX_idea_EST_jaan_tonisson
+			}
+		}
+		advisor = {
+			traits = { resistance_banker }
+			slot = political_advisor
+			idea_token = i_83889687
+			cost = 150
+		}
+	}
+	FRA_83890620 = {
+		name = Vincent_de_Beauharnais
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_9
+				small = GFX_Portrait_France_Generic_land_9_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer politically_connected }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	FRA_83890802 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Alfred_ecchi_Dreyfus
+			portraits = {
+				army = {
+					large = GFX_Portrait_Germany_Generic_land_2
+					small = GFX_Portrait_Germany_Generic_land_2_small
+				}
+			}
+			field_marshal = {
+				traits = { career_officer engineer_officer logistics_wizard organizer trait_cautious }
+				skill = 4
+				attack_skill = 4
+				defense_skill = 3
+				planning_skill = 4
+				logistics_skill = 4
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Alfred_ecchi_Dreyfus
+			portraits = {
+				army = {
+					large = GFX_portrait_BEL_fernand_verstraete
+					small = GFX_portrait_BEL_fernand_verstraete_small
+				}
+			}
+			field_marshal = {
+				traits = { career_officer engineer_officer logistics_wizard organizer trait_cautious }
+				skill = 4
+				attack_skill = 4
+				defense_skill = 3
+				planning_skill = 4
+				logistics_skill = 4
+			}
+		}
+	}
+	FRA_83893532 = {
+		name = Guy_Ricaux
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_1
+				small = GFX_Portrait_France_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { inflexible_strategist }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	FRA_83893724 = {
+		name = Paul_Chocheprat
+		portraits = {
+			navy = {
+				large = GFX_Portrait_France_Generic_navy_2
+				small = GFX_Portrait_France_Generic_navy_2_small
+			}
+			civilian = {
+			}
+		}
+		navy_leader = {
+			traits = { craven }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 1
+			coordination_skill = 4
+		}
+		advisor = {
+			traits = { agricultural_capitalist }
+			slot = political_advisor
+			idea_token = i_83893724
+			cost = 150
+		}
+	}
+	FRA_100668085 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Jules_Meline
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_100668085
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Jules_Meline
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_100668085
+				cost = 150
+			}
+		}
+	}
+	FRA_100669775 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Hercule_Davout
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_3
+					small = GFX_Portrait_France_Generic_land_3_small
+				}
+			}
+			corps_commander = {
+				traits = { harsh_leader organizer }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Hercule_Davout
+			portraits = {
+				army = {
+					large = GFX_portrait_COG_fredrik_olsen
+					small = GFX_portrait_COG_fredrik_olsen_small
+				}
+			}
+			corps_commander = {
+				traits = { harsh_leader organizer }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+	}
+	FRA_100670212 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Paul_Deschanel
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_100670212
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Paul_Deschanel
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_100670212
+				cost = 150
+			}
+		}
+	}
+	FRA_117443335 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Marie-Georges_Picquart
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_2
+					small = GFX_Portrait_France_Generic_land_2_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer commando organizer }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Marie-Georges_Picquart
+			portraits = {
+				army = {
+					large = GFX_portrait_COG_charles_tombeur
+					small = GFX_portrait_COG_charles_tombeur_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer commando organizer }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 2
+			}
+		}
+	}
+	FRA_117443699 = {
+		name = Alexandre_Millerand
+		portraits = {
+			civilian = {
+				small = GFX_portrait_costa_rica_ricardo_jiminez_oreamuno_small
+			}
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_117443699
+			cost = 150
+		}
+	}
+	FRA_117444207 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Henri_d_Essling
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_5
+					small = GFX_Portrait_France_Generic_land_5_small
+				}
+			}
+			corps_commander = {
+				traits = { career_officer organizer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Henri_d_Essling
+			portraits = {
+				army = {
+					large = GFX_portrait_BEL_maurice_keyaerts
+					small = GFX_portrait_BEL_maurice_keyaerts_small
+				}
+			}
+			corps_commander = {
+				traits = { career_officer organizer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 3
+			}
+		}
+	}
+	FRA_117444476 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Firmin_Lherbette
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Europe_Generic_navy_3
+					small = GFX_Portrait_Europe_Generic_navy_3_small
+				}
+			}
+			navy_leader = {
+				traits = { chief_engineer }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 2
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Firmin_Lherbette
+			portraits = {
+				navy = {
+					large = GFX_portrait_France_generic_navy_5
+					small = GFX_portrait_France_generic_navy_5_small
+				}
+			}
+			navy_leader = {
+				traits = { chief_engineer }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 2
+				coordination_skill = 1
+			}
+		}
+	}
+	FRA_117446705 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Robert_Nivelle
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_1
+					small = GFX_Portrait_France_Generic_land_1_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer engineer_officer inflexible_strategist }
+				skill = 5
+				attack_skill = 6
+				defense_skill = 3
+				planning_skill = 4
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Robert_Nivelle
+			portraits = {
+				army = {
+					large = GFX_portrait_BEL_lambert_chardome
+					small = GFX_portrait_BEL_lambert_chardome_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer engineer_officer inflexible_strategist }
+				skill = 5
+				attack_skill = 6
+				defense_skill = 3
+				planning_skill = 4
+				logistics_skill = 3
+			}
+		}
+	}
+	FRA_134217918 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Aristide_de_Rochebouet
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Europe_Generic_navy_2
+					small = GFX_Portrait_Europe_Generic_navy_2_small
+				}
+			}
+			navy_leader = {
+				traits = { arctic_water_expert caustic_personality }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Aristide_de_Rochebouet
+			portraits = {
+				navy = {
+					large = GFX_portrait_France_generic_navy_4
+					small = GFX_portrait_France_generic_navy_4_small
+				}
+			}
+			navy_leader = {
+				traits = { arctic_water_expert caustic_personality }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+	}
+	FRA_134218567 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Louis_Barthou
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_134218567
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Louis_Barthou
+			portraits = {
+				civilian = {
+					small = GFX_portrait_BEL_paul_emile_janson_small
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_134218567
+				cost = 150
+			}
+		}
+	}
+	FRA_134221583 = {
+		name = Philippe_Petain
+		portraits = {
+			army = {
+				large = GFX_portrait_FRA_philippe_petain
+				small = GFX_idea_FRA_philippe_petain
+			}
+			civilian = {
+			}
+		}
+		field_marshal = {
+			traits = { engineer_officer fortress_buster guerilla_fighter infantry_officer trait_cautious trickster }
+			skill = 7
+			attack_skill = 5
+			defense_skill = 8
+			planning_skill = 5
+			logistics_skill = 6
+		}
+		advisor = {
+			traits = { superior_firepower_expert }
+			slot = political_advisor
+			idea_token = i_134221583
+			cost = 150
+		}
+	}
+	FRA_134221706 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Pierre-Etienne_Flandin
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { silent_workhorse }
+				slot = political_advisor
+				idea_token = i_134221706
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Pierre-Etienne_Flandin
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_10
+				}
+			}
+			advisor = {
+				traits = { silent_workhorse }
+				slot = political_advisor
+				idea_token = i_134221706
+				cost = 150
+			}
+		}
+	}
+	FRA_134222414 = {
+		name = Thibaut_Bazaine
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_3
+				small = GFX_Portrait_France_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { inflexible_strategist }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	FRA_134222485 = {
+		name = Simon_Maret
+		portraits = {
+			navy = {
+				large = GFX_Portrait_France_Generic_navy_1
+				small = GFX_Portrait_France_Generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = { old_guard_navy }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	FRA_134222962 = {
+		name = Paul_Reynaud
+		portraits = {
+			civilian = {
+				small = GFX_portrait_FRA_paul_reynaud_small
+			}
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_134222962
+			cost = 150
+		}
+	}
+	FRA_134223282 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "By Blood Alone" } }
+			name = Jeremie_de_Talleyrand-PE_rigord
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_2
+					small = GFX_Portrait_France_Generic_land_2_small
+				}
+			}
+			corps_commander = {
+				traits = { infantry_officer }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "By Blood Alone" }
+			name = Jeremie_de_Talleyrand-PE_rigord
+			portraits = {
+				army = {
+					large = GFX_portrait_SWI_jakob_labhart
+					small = GFX_portrait_SWI_jakob_labhart_small
+				}
+			}
+			corps_commander = {
+				traits = { infantry_officer }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+	}
+	FRA_134223384 = {
+		name = Maxime_Weygand
+		portraits = {
+			army = {
+				large = GFX_portrait_FRA_maxime_weygand
+				small = GFX_idea_FRA_maxime_weygand
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	FRA_134225246 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Yves_Pardon
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_5
+					small = GFX_Portrait_France_Generic_land_5_small
+				}
+			}
+			corps_commander = {
+				traits = { old_guard }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Yves_Pardon
+			portraits = {
+				army = {
+					large = GFX_portrait_BEL_oscar_michiels
+					small = GFX_portrait_BEL_oscar_michiels_small
+				}
+			}
+			corps_commander = {
+				traits = { old_guard }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+	}
+	FRA_150995065 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Alexandre_Luneau
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_1
+					small = GFX_Portrait_France_Generic_land_1_small
+				}
+				civilian = {
+				}
+			}
+			corps_commander = {
+				traits = { trait_cautious }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 1
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_150995065
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Alexandre_Luneau
+			portraits = {
+				army = {
+					large = GFX_portrait_BEL_raoul_daufresne_de_la_chevalerie
+					small = GFX_portrait_BEL_raoul_daufresne_de_la_chevalerie_small
+				}
+				civilian = {
+				}
+			}
+			corps_commander = {
+				traits = { trait_cautious }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 1
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_150995065
+				cost = 150
+			}
+		}
+	}
+	FRA_150997068 = {
+		name = Paul_Painleve
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_1
+			}
+		}
+		advisor = {
+			traits = { editor }
+			slot = political_advisor
+			idea_token = i_150997068
+			cost = 150
+		}
+	}
+	FRA_151000536 = {
+		name = Edouard_Herriot
+		portraits = {
+			civilian = {
+				small = GFX_portrait_SPR_niceto_alcala_zamora_small
+			}
+		}
+		advisor = {
+			traits = { tenacious_negotiator }
+			slot = political_advisor
+			idea_token = i_151000536
+			cost = 150
+		}
+	}
+	FRA_151000807 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Aimable_JaurE_guiberry
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_3
+					small = GFX_Portrait_France_Generic_land_3_small
+				}
+			}
+			corps_commander = {
+				traits = { old_guard }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Aimable_JaurE_guiberry
+			portraits = {
+				army = {
+					large = GFX_portrait_COG_joseph_beernaert
+					small = GFX_portrait_COG_joseph_beernaert_small
+				}
+			}
+			corps_commander = {
+				traits = { old_guard }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+	}
+	FRA_167772207 = {
+		name = CE_lestin_de_Montmorency-Laval
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_4
+				small = GFX_Portrait_France_Generic_land_4_small
+			}
+		}
+		field_marshal = {
+			traits = { infantry_officer trait_cautious trait_mountaineer }
+			skill = 3
+			attack_skill = 1
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	FRA_167775938 = {
+		name = Charles_Mangin
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_6
+				small = GFX_Portrait_France_Generic_land_6_small
+			}
+		}
+		field_marshal = {
+			traits = { armor_officer cavalry_officer engineer_officer fortress_buster infantry_officer }
+			skill = 4
+			attack_skill = 6
+			defense_skill = 1
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	FRA_167777742 = {
+		name = Charles_de_Gaulle
+		portraits = {
+			army = {
+				large = GFX_portrait_FRA_charles_de_gaulle
+				small = GFX_idea_charles_de_gaulle
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { brilliant_strategist infantry_officer organizer politically_connected }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 4
+		}
+		advisor = {
+			traits = { education_reformer }
+			slot = political_advisor
+			idea_token = i_167777742
+			cost = 150
+		}
+	}
+	FRA_167778527 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Theophile_Bouillet
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_167778527
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Theophile_Bouillet
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_167778527
+				cost = 150
+			}
+		}
+	}
+	FRA_167779802 = {
+		name = Andre_Tardieu
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_ecuador_federico_paez_small
+			}
+		}
+		advisor = {
+			traits = { smooth_talking_charmer }
+			slot = political_advisor
+			idea_token = i_167779802
+			cost = 150
+		}
+	}
+	FRA_184555303 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Pierre_ecchi_laval
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_184555303
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Pierre_ecchi_laval
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_184555303
+				cost = 150
+			}
+		}
+	}
+	FRA_184555556 = {
+		name = JE_rO_me_de_Saint_Arnaud
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_4
+			}
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_184555556
+			cost = 150
+		}
+	}
+	FRA_184555624 = {
+		name = CE_lestin_Dhers
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Africa_Generic_navy_3
+				small = GFX_Portrait_Africa_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	FRA_184556404 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Victor_de_Gueydon
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Victor_de_Gueydon
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_13
+				}
+			}
+		}
+	}
+	FRA_201326738 = {
+		name = Victor_de_Morny
+		portraits = {
+			civilian = {
+				small = GFX_portrait_LUX_charles_marx_small
+			}
+		}
+		advisor = {
+			traits = { adventurous_daredevil }
+			slot = political_advisor
+			idea_token = i_201326738
+			cost = 150
+		}
+	}
+	FRA_201328917 = {
+		name = ecchi_fra_Maurice_ecchi_fra_Thorez
+		portraits = {
+			civilian = {
+				small = GFX_portrait_fra_maurice_thorez_small
+			}
+		}
+		advisor = {
+			traits = { fascist_demagogue }
+			slot = political_advisor
+			idea_token = i_201328917
+			cost = 150
+		}
+	}
+	FRA_201329961 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = ElzE_ar_Guillarme
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = ElzE_ar_Guillarme
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_5
+				}
+			}
+		}
+	}
+	FRA_201331728 = {
+		name = Alexis_Bonnin
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_2
+				small = GFX_Portrait_France_Generic_land_2_small
+			}
+		}
+		corps_commander = {
+			traits = { naval_invader }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	FRA_201332123 = {
+		name = Amedee_de_Montmorency-Laval
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_african_2
+			}
+		}
+	}
+	FRA_201332809 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Aristide_Ferrouillat
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_5
+					small = GFX_Portrait_France_Generic_land_5_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer harsh_leader }
+				skill = 2
+				attack_skill = 3
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Aristide_Ferrouillat
+			portraits = {
+				army = {
+					large = GFX_portrait_BEL_yvan_gerard
+					small = GFX_portrait_BEL_yvan_gerard_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer harsh_leader }
+				skill = 2
+				attack_skill = 3
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+	}
+	FRA_218109506 = {
+		name = Hugues_de_MacMahon
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_8
+				small = GFX_Portrait_France_Generic_land_8_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer inflexible_strategist naval_invader }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+}

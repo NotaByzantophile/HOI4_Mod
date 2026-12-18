@@ -1,0 +1,42 @@
+state = {
+	id = 599
+	name = "STATE_599"
+	manpower = 448280
+	resources = {
+		steel = 1
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = USA
+		victory_points = {
+			1282 1
+		}
+		victory_points = {
+			1338 2
+		}
+		victory_points = {
+			3732 1
+		}
+		victory_points = {
+			7462 4
+		}
+		victory_points = {
+			12459 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			3732 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = USA
+	}
+
+	provinces = {
+		1282 1338 1619 3732 4287 6719 7462 10247 10318 12202 12221 12459 
+	}
+}

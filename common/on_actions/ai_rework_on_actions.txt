@@ -1,0 +1,80 @@
+############################################################################################################
+# AI rework: when the country updates run (Vic3ToHoI4 blank mod, 2026-12-12).
+# Scopes (base game 00_on_actions.txt): on_declare_war ROOT = attacker, FROM = target; on_capitulation ROOT = the
+# country that capitulated, FROM = the winner; on_naval_invasion ROOT = invader, scope = the invaded state.
+# The one modifier: airw_ai_reassignment (common/dynamic_modifiers/ai_rework_dynamic_modifiers.txt), no reassignment
+# delay for AI generals, allowed by the user on 2026-12-12; enabled only while the country is AI-run.
+############################################################################################################
+
+on_actions = {
+	on_startup = {
+		effect = {
+			# the construction horizon: 1 January 1945, stored once (on_startup must not move it on a reload).
+			# 3288 = days from 1 January 1936 (the converted start date) to 1 January 1945; the converter writes
+			# the figure for its own start date.
+			if = {
+				limit = { NOT = { has_global_flag = airw_horizon_set } }
+				set_global_flag = airw_horizon_set
+				set_variable = { global.airw_horizon_days = global.num_days }
+				add_to_variable = { global.airw_horizon_days = 3288 }
+			}
+		}
+	}
+
+	on_weekly = {
+		effect = {
+			# no reassignment delay for AI generals (user, 2026-12-12); the modifier is enabled only while is_ai = yes
+			if = {
+				limit = { NOT = { has_dynamic_modifier = { modifier = airw_ai_reassignment } } }
+				add_dynamic_modifier = { modifier = airw_ai_reassignment }
+			}
+			if = {
+				limit = { is_ai = yes }
+				airw_weekly_update = yes
+				# the construction rule is monthly; the first time it runs in the first week, so that January's queue follows it too
+				if = { limit = { NOT = { has_country_flag = airw_construction_set } } airw_construction_update = yes }
+				if = { limit = { has_war = yes } airw_telemetry = yes }
+			}
+		}
+	}
+
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { is_ai = yes }
+				airw_construction_update = yes
+				vic3_ai_border_radar = yes	# radar on the front (common/scripted_effects/vic3_radar_effects.txt)
+			}
+		}
+	}
+
+	on_declare_war = {
+		effect = {
+			# a stronger aggressor (1.25x): the target holds for 60 days, then counterattacks on days 61-90
+			FROM = {
+				if = {
+					limit = { PREV = { strength_ratio = { tag = PREV ratio > 1.25 } } }
+					set_country_flag = { flag = airw_counter_@PREV value = 1 days = 90 }
+				}
+			}
+		}
+	}
+
+	on_capitulation = {
+		effect = {
+			# 45 days of momentum for everyone still fighting the country that capitulated
+			ROOT = {
+				every_enemy_country = {
+					limit = { has_capitulated = no }
+					set_country_flag = { flag = airw_momentum value = 1 days = 45 }
+				}
+			}
+		}
+	}
+
+	on_naval_invasion = {
+		effect = {
+			set_state_flag = { flag = airw_recent_invasion value = 1 days = 120 }
+		}
+	}
+}

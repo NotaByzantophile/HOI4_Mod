@@ -1,0 +1,1123 @@
+characters = {
+	RAJ_167774420 = {
+		name = HX053_HM0465
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MEN_jin_yongchang
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {  }
+		}
+	}
+	RAJ_33554705 = {
+		name = HX117_HM2095
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+	}
+	RAJ_33560481 = {
+		name = Amritlal_Thakkar
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_india_2
+			}
+		}
+		advisor = {
+			traits = { great_war_hero }
+			slot = political_advisor
+			idea_token = i_33560481
+			cost = 150
+		}
+	}
+	RAJ_50336268 = {
+		name = Sri_Pillai
+		portraits = {
+			navy = {
+				large = GFX_Portrait_The_Raj_Generic_navy_1
+				small = GFX_Portrait_The_Raj_Generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = { caustic_personality chief_engineer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	RAJ_50339310 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Graveyard of Empires" } }
+			name = Narendra_Bharti
+			portraits = {
+				army = {
+					large = GFX_portrait_india_generic_land_4
+					small = GFX_portrait_india_generic_land_4_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer harsh_leader inflexible_strategist }
+				skill = 3
+				attack_skill = 5
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Graveyard of Empires" }
+			name = Narendra_Bharti
+			portraits = {
+				army = {
+					large = GFX_portrait_RAJ_kodandera_subayya_thimayya
+					small = GFX_portrait_RAJ_kodandera_subayya_thimayya_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer harsh_leader inflexible_strategist }
+				skill = 3
+				attack_skill = 5
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 2
+			}
+		}
+	}
+	RAJ_67109126 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = HX022_HM1865
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_Asia_Generic_3_small
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = HX022_HM1865
+			portraits = {
+				civilian = {
+					small = GFX_portrait_PHI_jose_laurel_small
+				}
+			}
+		}
+	}
+	RAJ_67109231 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = HX057_HM2214
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_Asia_Generic_2_small
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = HX057_HM2214
+			portraits = {
+				civilian = {
+					small = GFX_portrait_PHI_emilio_aguinaldo_small
+				}
+			}
+		}
+	}
+	RAJ_67116437 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Gopal_Parasai
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Europe_Generic_navy_2
+					small = GFX_Portrait_Europe_Generic_navy_2_small
+				}
+			}
+			navy_leader = {
+				traits = { old_guard_navy superior_tactician }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 3
+				maneuvering_skill = 2
+				coordination_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Gopal_Parasai
+			portraits = {
+				navy = {
+					large = GFX_portrait_south_asia_generic_navy_1
+					small = GFX_portrait_south_asia_generic_navy_1_small
+				}
+			}
+			navy_leader = {
+				traits = { old_guard_navy superior_tactician }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 3
+				maneuvering_skill = 2
+				coordination_skill = 2
+			}
+		}
+	}
+	RAJ_83886261 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Graveyard of Empires" } }
+			name = Harekrushnadeva_Das
+			portraits = {
+				army = {
+					large = GFX_portrait_india_generic_land_3
+					small = GFX_portrait_india_generic_land_3_small
+				}
+			}
+			field_marshal = {
+				traits = { desert_fox trait_mountaineer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Graveyard of Empires" }
+			name = Harekrushnadeva_Das
+			portraits = {
+				army = {
+					large = GFX_portrait_RAJ_rajendrasinhji_jadeja
+					small = GFX_portrait_RAJ_rajendrasinhji_jadeja_small
+				}
+			}
+			field_marshal = {
+				traits = { desert_fox trait_mountaineer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 2
+			}
+		}
+	}
+	RAJ_83888792 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Graveyard of Empires" } }
+			name = Seshayya_Bahadur
+			portraits = {
+				army = {
+					large = GFX_portrait_india_generic_land_3
+					small = GFX_portrait_india_generic_land_3_small
+				}
+			}
+			corps_commander = {
+				traits = { naval_invader organizer }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 4
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Graveyard of Empires" }
+			name = Seshayya_Bahadur
+			portraits = {
+				army = {
+					large = GFX_portrait_RAJ_muhammad_musa
+					small = GFX_portrait_RAJ_muhammad_musa_small
+				}
+			}
+			corps_commander = {
+				traits = { naval_invader organizer }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 4
+			}
+		}
+	}
+	RAJ_83888818 = {
+		name = Gopale_Gokhale
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_The_Raj_Political_Leader_Generic_small
+			}
+		}
+		advisor = {
+			traits = { backroom_backstabber }
+			slot = political_advisor
+			idea_token = i_83888818
+			cost = 150
+		}
+	}
+	RAJ_83890179 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Mirza_Mohiuddin
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Europe_Generic_navy_3
+					small = GFX_Portrait_Europe_Generic_navy_3_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Mirza_Mohiuddin
+			portraits = {
+				navy = {
+					large = GFX_portrait_arabic_generic_navy_7
+					small = GFX_portrait_arabic_generic_navy_7_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 2
+			}
+		}
+	}
+	RAJ_83891118 = {
+		name = ecchi_Madan_Mohan_ecchi_malaviya
+		portraits = {
+			civilian = {
+				small = GFX_RAJ_pattabhi_sitaramayya_small
+			}
+		}
+		advisor = {
+			traits = { democratic_crusader }
+			slot = political_advisor
+			idea_token = i_83891118
+			cost = 150
+		}
+	}
+	RAJ_83891461 = {
+		name = Sher_Ali_Babajan
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_3
+				small = GFX_Portrait_Europe_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = { gentlemanly }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	RAJ_83892117 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Graveyard of Empires" } }
+			name = Muhammad_Ali_Jinnah
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+			advisor = {
+				traits = { tenacious_negotiator }
+				slot = political_advisor
+				idea_token = i_83892117
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Graveyard of Empires" }
+			name = Muhammad_Ali_Jinnah
+			portraits = {
+				civilian = {
+					small = GFX_portrait_RAJ_muhammad_ali_jinnah_small
+				}
+			}
+			advisor = {
+				traits = { tenacious_negotiator }
+				slot = political_advisor
+				idea_token = i_83892117
+				cost = 150
+			}
+		}
+	}
+	RAJ_83893124 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Auckland_Innes
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Britain_Generic_navy_2
+					small = GFX_Portrait_Britain_Generic_navy_2_small
+				}
+			}
+			navy_leader = {
+				traits = { chief_engineer }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 2
+				coordination_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Auckland_Innes
+			portraits = {
+				navy = {
+					large = GFX_portrait_caucasian_generic_navy_2
+					small = GFX_portrait_caucasian_generic_navy_2_small
+				}
+			}
+			navy_leader = {
+				traits = { chief_engineer }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 2
+				coordination_skill = 2
+			}
+		}
+	}
+	RAJ_100667155 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Graveyard of Empires" } }
+			name = Jawaharlal_Nehru
+			portraits = {
+				civilian = {
+					small = GFX_idea_generic_political_advisor_india_1
+				}
+			}
+			advisor = {
+				traits = { editor }
+				slot = political_advisor
+				idea_token = i_100667155
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Graveyard of Empires" }
+			name = Jawaharlal_Nehru
+			portraits = {
+				civilian = {
+					small = GFX_portrait_RAJ_jawaharlal_nehru_small
+				}
+			}
+			advisor = {
+				traits = { editor }
+				slot = political_advisor
+				idea_token = i_100667155
+				cost = 150
+			}
+		}
+	}
+	RAJ_100667902 = {
+		name = HX011_HM1892
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_100667902
+			cost = 150
+		}
+	}
+	RAJ_100667905 = {
+		name = Makhdoom_Sayeed
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_2
+				small = GFX_Portrait_Europe_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	RAJ_100669077 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Graveyard of Empires" } }
+			name = Quli_Qasim_Ali
+			portraits = {
+				army = {
+					large = GFX_Portrait_The_Raj_Army_Generic
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+			corps_commander = {
+				traits = { engineer_officer infantry_officer }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 4
+				planning_skill = 1
+				logistics_skill = 4
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Graveyard of Empires" }
+			name = Quli_Qasim_Ali
+			portraits = {
+				army = {
+					large = GFX_portrait_RAJ_mohammed_zaman_kiani
+					small = GFX_portrait_RAJ_mohammed_zaman_kiani_small
+				}
+			}
+			corps_commander = {
+				traits = { engineer_officer infantry_officer }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 4
+				planning_skill = 1
+				logistics_skill = 4
+			}
+		}
+	}
+	RAJ_100669090 = {
+		name = Dhekial_Dogoi
+		portraits = {
+			army = {
+				large = GFX_Portrait_The_Raj_Army_Generic_2
+				small = GFX_Portrait_The_Raj_Army_Generic_2_small
+			}
+		}
+		field_marshal = {
+			traits = { commando desert_fox infantry_officer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	RAJ_100669119 = {
+		name = Motilal_Nehru
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_The_Raj_Political_Leader_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { prince_of_terror }
+			slot = political_advisor
+			idea_token = i_100669119
+			cost = 150
+		}
+	}
+	RAJ_100669732 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Graveyard of Empires" } }
+			name = Charles_Gardener
+			portraits = {
+				army = {
+					large = GFX_Portrait_Britain_Generic_land_1
+					small = GFX_Portrait_Britain_Generic_land_1_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer trait_mountaineer }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 3
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Graveyard of Empires" }
+			name = Charles_Gardener
+			portraits = {
+				army = {
+					large = GFX_portrait_RAJ_francis_tuker
+					small = GFX_portrait_RAJ_francis_tuker_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer trait_mountaineer }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 3
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+	}
+	RAJ_117443092 = {
+		name = HX041_HM1290
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_asia_3
+			}
+		}
+		advisor = {
+			traits = { tenacious_negotiator }
+			slot = political_advisor
+			idea_token = i_117443092
+			cost = 150
+		}
+	}
+	RAJ_117443890 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Graveyard of Empires" } }
+			name = Dibvyasimhadeva_Mohaptra
+			portraits = {
+				army = {
+					large = GFX_portrait_india_generic_land_4
+					small = GFX_portrait_india_generic_land_4_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer organizer }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 4
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Graveyard of Empires" }
+			name = Dibvyasimhadeva_Mohaptra
+			portraits = {
+				army = {
+					large = GFX_portrait_RAJ_muhammad_ayub_khan
+					small = GFX_portrait_RAJ_muhammad_ayub_khan_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer organizer }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 4
+				logistics_skill = 3
+			}
+		}
+	}
+	RAJ_117445302 = {
+		name = Dheeran_Iyer
+		portraits = {
+			navy = {
+				large = GFX_Portrait_The_Raj_Generic_navy_2
+				small = GFX_Portrait_The_Raj_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	RAJ_117445348 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = HX103_HM1007
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_Asia_Generic_2_small
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = HX103_HM1007
+			portraits = {
+				civilian = {
+					small = GFX_portrait_CHI_song_zheyuan_small
+				}
+			}
+		}
+	}
+	RAJ_117445734 = {
+		name = Shivendra_Ali
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_3
+				small = GFX_Portrait_Europe_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	RAJ_117446070 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Veera_Rani
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Europe_Generic_navy_3
+					small = GFX_Portrait_Europe_Generic_navy_3_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				maneuvering_skill = 2
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Veera_Rani
+			portraits = {
+				navy = {
+					large = GFX_portrait_south_asia_generic_navy_2
+					small = GFX_portrait_south_asia_generic_navy_2_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				maneuvering_skill = 2
+				coordination_skill = 1
+			}
+		}
+	}
+	RAJ_117447706 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Joseph_Browne
+			portraits = {
+				navy = {
+					large = GFX_portrait_CAN_ht_bailliegrohman
+					small = GFX_portrait_CAN_ht_bailliegrohman_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				maneuvering_skill = 2
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Joseph_Browne
+			portraits = {
+				navy = {
+					large = GFX_portrait_Britain_generic_navy_4
+					small = GFX_portrait_Britain_generic_navy_4_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				maneuvering_skill = 2
+				coordination_skill = 1
+			}
+		}
+	}
+	RAJ_134217789 = {
+		name = HX074_HM0336
+		portraits = {
+			navy = {
+				large = GFX_portrait_asia_generic_navy_6
+				small = GFX_portrait_asia_generic_navy_6_small
+			}
+		}
+		navy_leader = {
+			traits = { craven }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	RAJ_134219647 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Graveyard of Empires" } }
+			name = Tanay_Rajapopalachari
+			portraits = {
+				army = {
+					large = GFX_portrait_india_generic_land_4
+					small = GFX_portrait_india_generic_land_4_small
+				}
+			}
+			corps_commander = {
+				traits = { old_guard organizer }
+				skill = 3
+				attack_skill = 1
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Graveyard of Empires" }
+			name = Tanay_Rajapopalachari
+			portraits = {
+				army = {
+					large = GFX_portrait_RAJ_arcot_doraiswamy_loganadan
+					small = GFX_portrait_RAJ_arcot_doraiswamy_loganadan_small
+				}
+			}
+			corps_commander = {
+				traits = { old_guard organizer }
+				skill = 3
+				attack_skill = 1
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+	}
+	RAJ_134221621 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Graveyard of Empires" } }
+			name = Ramiengar_Rajapopalachari
+			portraits = {
+				army = {
+					large = GFX_Portrait_The_Raj_Army_Generic
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+			corps_commander = {
+				traits = { cavalry_officer infantry_officer trickster }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Graveyard of Empires" }
+			name = Ramiengar_Rajapopalachari
+			portraits = {
+				army = {
+					large = GFX_portrait_RAJ_kodandera_cariappa
+					small = GFX_portrait_RAJ_kodandera_cariappa_small
+				}
+			}
+			corps_commander = {
+				traits = { cavalry_officer infantry_officer trickster }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 2
+			}
+		}
+	}
+	RAJ_134223128 = {
+		name = HX150_HM1807
+		portraits = {
+			navy = {
+				large = GFX_portrait_asia_generic_navy_10
+				small = GFX_portrait_asia_generic_navy_10_small
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	RAJ_134225138 = {
+		name = HX064_HM0888
+		portraits = {
+			navy = {
+				large = GFX_portrait_asia_generic_navy_7
+				small = GFX_portrait_asia_generic_navy_7_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	RAJ_150997487 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Wyndham_Ashton
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Britain_Generic_navy_3
+					small = GFX_Portrait_Britain_Generic_navy_3_small
+				}
+			}
+			navy_leader = {
+				traits = { chief_engineer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				maneuvering_skill = 3
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Wyndham_Ashton
+			portraits = {
+				navy = {
+					large = GFX_portrait_caucasian_generic_navy_1
+					small = GFX_portrait_caucasian_generic_navy_1_small
+				}
+			}
+			navy_leader = {
+				traits = { chief_engineer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				maneuvering_skill = 3
+				coordination_skill = 1
+			}
+		}
+	}
+	RAJ_151002031 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Graveyard of Empires" } }
+			name = Maurice_Wingfield-Baker
+			portraits = {
+				army = {
+					large = GFX_Portrait_Britain_Generic_land_5
+					small = GFX_Portrait_Britain_Generic_land_5_small
+				}
+			}
+			corps_commander = {
+				traits = { commando organizer }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 4
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Graveyard of Empires" }
+			name = Maurice_Wingfield-Baker
+			portraits = {
+				army = {
+					large = GFX_portrait_RAJ_frank_messervy
+					small = GFX_portrait_RAJ_frank_messervy_small
+				}
+			}
+			corps_commander = {
+				traits = { commando organizer }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 4
+			}
+		}
+	}
+	RAJ_167774723 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Graveyard of Empires" } }
+			name = Peter_Lessels
+			portraits = {
+				army = {
+					large = GFX_Portrait_Britain_Generic_land_4
+					small = GFX_Portrait_Britain_Generic_land_4_small
+				}
+			}
+			corps_commander = {
+				traits = { commando }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Graveyard of Empires" }
+			name = Peter_Lessels
+			portraits = {
+				army = {
+					large = GFX_portrait_RAJ_douglas_gracey
+					small = GFX_portrait_RAJ_douglas_gracey_small
+				}
+			}
+			corps_commander = {
+				traits = { commando }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+	}
+	RAJ_167774789 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Graveyard of Empires" } }
+			name = Mohandas_Gandhi
+			portraits = {
+				army = {
+					large = GFX_portrait_india_generic_land_3
+					small = GFX_portrait_india_generic_land_3_small
+				}
+			}
+			corps_commander = {
+				traits = { inflexible_strategist }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Graveyard of Empires" }
+			name = Mohandas_Gandhi
+			portraits = {
+				army = {
+					large = GFX_portrait_RAJ_mohandas_gandi
+					small = GFX_portrait_RAJ_mohandas_gandi_small
+				}
+			}
+			corps_commander = {
+				traits = { inflexible_strategist }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+	}
+	RAJ_167779002 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "By Blood Alone" } }
+			name = Lyon_Dalrymple-Hay
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+			advisor = {
+				traits = { propaganda_expert }
+				slot = political_advisor
+				idea_token = i_167779002
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "By Blood Alone" }
+			name = Lyon_Dalrymple-Hay
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SWI_johannes_baumann_small
+				}
+			}
+			advisor = {
+				traits = { propaganda_expert }
+				slot = political_advisor
+				idea_token = i_167779002
+				cost = 150
+			}
+		}
+	}
+	RAJ_184549409 = {
+		name = HX104_HM1646
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { adventurous_daredevil }
+			slot = political_advisor
+			idea_token = i_184549409
+			cost = 150
+		}
+	}
+	RAJ_201330901 = {
+		name = HX072_HM1682
+		portraits = {
+			navy = {
+				large = GFX_portrait_asia_generic_navy_8
+				small = GFX_portrait_asia_generic_navy_8_small
+			}
+		}
+		navy_leader = {
+			traits = { battleship_adherent chief_engineer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	RAJ_218109670 = {
+		name = HX076_HM1779
+		portraits = {
+			navy = {
+				large = GFX_portrait_asia_generic_navy_9
+				small = GFX_portrait_asia_generic_navy_9_small
+			}
+		}
+		navy_leader = {
+			traits = { caustic_personality }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	RAJ_218111352 = {
+		name = HX041_HM0604
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { prince_of_terror }
+			slot = political_advisor
+			idea_token = i_218111352
+			cost = 150
+		}
+	}
+}

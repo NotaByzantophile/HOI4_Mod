@@ -1,0 +1,35 @@
+state = {
+	id = 334
+	name = "STATE_334"
+	manpower = 2765450
+	resources = {
+		rubber = 52
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = FRA
+		victory_points = {
+			10919 4
+		}
+		victory_points = {
+			12762 1
+		}
+		victory_points = {
+			12874 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			10919 = {
+				naval_base = 5
+			}
+		}
+	}
+
+	provinces = {
+		10919 12762 12874 
+	}
+}

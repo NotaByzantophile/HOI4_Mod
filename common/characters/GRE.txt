@@ -1,0 +1,365 @@
+characters = {
+	GRE_151002363 = {
+		name = Adam_Palamas
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_romania_octavian_goga
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {  }
+		}
+	}
+	GRE_67110412 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Skarlatos_Bousbos
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_67110412
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Skarlatos_Bousbos
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_67110412
+				cost = 150
+			}
+		}
+	}
+	GRE_100669941 = {
+		name = Aristeidis_Chasapidis
+		portraits = {
+			army = {
+				large = GFX_Portrait_yugoslavia_vladimir_cukavac
+				small = GFX_Portrait_yugoslavia_vladimir_cukavac_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer inflexible_strategist trait_cautious }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	GRE_117447615 = {
+		name = Leon_Gaitanos
+		portraits = {
+			navy = {
+				large = GFX_portrait_POL_jozef_unrug
+				small = GFX_portrait_POL_jozef_unrug_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	GRE_134221823 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Militiadis_Landos
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_134221823
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Militiadis_Landos
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_134221823
+				cost = 150
+			}
+		}
+	}
+	GRE_134222154 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Angelos_Vourakis
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Angelos_Vourakis
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+		}
+	}
+	GRE_134223595 = {
+		name = Dionysios_Matis
+		portraits = {
+			navy = {
+				large = GFX_portrait_POL_jozef_unrug
+				small = GFX_portrait_POL_jozef_unrug_small
+			}
+		}
+		navy_leader = {
+			traits = { battleship_adherent }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	GRE_134223943 = {
+		name = Ioannis_Metaxas
+		portraits = {
+			army = {
+				large = GFX_Portrait_yugoslavia_ivan_gosnjak
+				small = GFX_Portrait_yugoslavia_ivan_gosnjak_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer old_guard }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	GRE_134225349 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Christoforos_Baltatzis
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Christoforos_Baltatzis
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+		}
+	}
+	GRE_167772247 = {
+		name = Merkourios_Rallis
+		portraits = {
+			navy = {
+				large = GFX_portrait_POL_jozef_unrug
+				small = GFX_portrait_POL_jozef_unrug_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	GRE_167776735 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Panagiotis_Psychas
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_167776735
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Panagiotis_Psychas
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_167776735
+				cost = 150
+			}
+		}
+	}
+	GRE_184551561 = {
+		name = Stylianos_Kourkoulas
+		portraits = {
+			army = {
+				large = GFX_Portrait_yugoslavia_petar_kosic
+				small = GFX_Portrait_yugoslavia_petar_kosic_small
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	GRE_184555488 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Dionysios_Papasymeon
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_184555488
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Dionysios_Papasymeon
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_184555488
+				cost = 150
+			}
+		}
+	}
+	GRE_201329344 = {
+		name = Dionysios_Boufis
+		portraits = {
+			navy = {
+				large = GFX_portrait_POL_jozef_unrug
+				small = GFX_portrait_POL_jozef_unrug_small
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	GRE_201332542 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Pantelis_Soutsos
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { backroom_windbag }
+				slot = political_advisor
+				idea_token = i_201332542
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Pantelis_Soutsos
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+			advisor = {
+				traits = { backroom_windbag }
+				slot = political_advisor
+				idea_token = i_201332542
+				cost = 150
+			}
+		}
+	}
+	GRE_201333263 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Dimitrios_Vavis
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_201333263
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Dimitrios_Vavis
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_201333263
+				cost = 150
+			}
+		}
+	}
+}

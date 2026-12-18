@@ -1,0 +1,30 @@
+state = {
+	id = 680
+	name = "STATE_680"
+	manpower = 399619
+
+	state_category = megalopolis
+
+	history = {
+		owner = LIT
+		victory_points = {
+			3320 1
+		}
+		victory_points = {
+			9274 2
+		}
+		victory_points = {
+			9295 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 0
+		}
+		add_core_of = LIT
+	}
+
+	provinces = {
+		3320 9274 9295 11342 
+	}
+}

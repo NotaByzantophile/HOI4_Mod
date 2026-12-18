@@ -1,0 +1,373 @@
+characters = {
+	POR_100666693 = {
+		name = Antonio_de_Oliveira_Salazar
+		portraits = {
+			civilian = {
+				large = GFX_portrait_POR_antonio_de_oliveira_salazar
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = {  }
+		}
+	}
+	POR_16777562 = {
+		name = Eugenio_Dias
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_10
+				small = GFX_portrait_europe_generic_land_10_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	POR_50337519 = {
+		name = Artur_Keil
+		portraits = {
+			civilian = {
+				small = GFX_portrait_europe_generic_4_small
+			}
+		}
+		advisor = {
+			traits = { genial_anti_revolutionary }
+			slot = political_advisor
+			idea_token = i_50337519
+			cost = 150
+		}
+	}
+	POR_67109007 = {
+		name = Joaquim_Mouzinho_de_Albuquerque
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_18
+				small = GFX_portrait_europe_generic_land_18_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer infantry_officer }
+			skill = 3
+			attack_skill = 5
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			traits = { reluctant_interventionist }
+			slot = political_advisor
+			idea_token = i_67109007
+			cost = 150
+		}
+	}
+	POR_67110960 = {
+		name = Damiao_da_Silva_Pereira
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_2
+				small = GFX_Portrait_Europe_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	POR_67111732 = {
+		name = Bruno_Figueira
+		portraits = {
+			civilian = {
+				small = GFX_portrait_europe_generic_5_small
+			}
+		}
+		advisor = {
+			traits = { conservative_grandee }
+			slot = political_advisor
+			idea_token = i_67111732
+			cost = 150
+		}
+	}
+	POR_67112826 = {
+		name = Filipe_Ferreira
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_12
+				small = GFX_portrait_europe_generic_land_12_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	POR_83887049 = {
+		name = Afonso_Costa
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { editor }
+			slot = political_advisor
+			idea_token = i_83887049
+			cost = 150
+		}
+	}
+	POR_83889109 = {
+		name = Paulo_dos_Reis
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_3
+				small = GFX_Portrait_Europe_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	POR_83889759 = {
+		name = AntO_nio_JosE__de_Almeida
+		portraits = {
+			civilian = {
+				small = GFX_portrait_europe_generic_4_small
+			}
+		}
+		advisor = {
+			traits = { editor }
+			slot = political_advisor
+			idea_token = i_83889759
+			cost = 150
+		}
+	}
+	POR_83890011 = {
+		name = Gago_Coutinho
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_2
+				small = GFX_Portrait_Europe_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = { arctic_water_expert gentlemanly }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 3
+		}
+	}
+	POR_83892477 = {
+		name = ecchi_manuel_ii_Braganca_Sachsen_Coburg_Gotha
+		portraits = {
+			civilian = {
+				small = GFX_portrait_europe_generic_5_small
+			}
+		}
+		advisor = {
+			traits = { popular_figurehead }
+			slot = political_advisor
+			idea_token = i_83892477
+			cost = 150
+		}
+	}
+	POR_100663976 = {
+		name = Manuel_de_Sousa_Coutinho
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_2_small
+			}
+		}
+	}
+	POR_100669837 = {
+		name = Duarte_Vieira
+		portraits = {
+			civilian = {
+				small = GFX_portrait_europe_generic_4_small
+			}
+		}
+		advisor = {
+			traits = { adventurous_daredevil }
+			slot = political_advisor
+			idea_token = i_100669837
+			cost = 150
+		}
+	}
+	POR_100670908 = {
+		name = Alfredo_da_Silva
+		portraits = {
+			civilian = {
+				small = GFX_portrait_europe_generic_5_small
+			}
+		}
+		advisor = {
+			traits = { silent_workhorse }
+			slot = political_advisor
+			idea_token = i_100670908
+			cost = 150
+		}
+	}
+	POR_117443203 = {
+		name = Alfonso_XIII_de_Borbon
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_16
+				small = GFX_portrait_europe_generic_land_16_small
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	POR_117443256 = {
+		name = Antonio_2_Figueira
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { prince_of_terror }
+			slot = political_advisor
+			idea_token = i_117443256
+			cost = 150
+		}
+	}
+	POR_117444166 = {
+		name = Manuel_Correia_de_Sa
+		portraits = {
+			civilian = {
+				small = GFX_portrait_europe_generic_4_small
+			}
+		}
+		advisor = {
+			traits = { great_war_hero }
+			slot = political_advisor
+			idea_token = i_117444166
+			cost = 150
+		}
+	}
+	POR_117445281 = {
+		name = SidO_nio_Pais
+		portraits = {
+			civilian = {
+				small = GFX_portrait_europe_generic_5_small
+			}
+		}
+		advisor = {
+			traits = { conservative_grandee }
+			slot = political_advisor
+			idea_token = i_117445281
+			cost = 150
+		}
+	}
+	POR_117447061 = {
+		name = Guilherme_Ivens_Ferraz
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_3
+				small = GFX_Portrait_Europe_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = { gentlemanly }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 4
+		}
+	}
+	POR_134224731 = {
+		name = Ignacio_2_Teixeira
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_2_small
+			}
+		}
+	}
+	POR_134225339 = {
+		name = ecchi_manuel_ii_Braganca_Sachsen_Coburg_Gotha
+		portraits = {
+			civilian = {
+				small = GFX_portrait_europe_generic_4_small
+			}
+		}
+		advisor = {
+			traits = { genial_anti_revolutionary }
+			slot = political_advisor
+			idea_token = i_134225339
+			cost = 150
+		}
+	}
+	POR_150997376 = {
+		name = Vicente_de_Caula
+		portraits = {
+			civilian = {
+				small = GFX_portrait_europe_generic_5_small
+			}
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_150997376
+			cost = 150
+		}
+	}
+	POR_184550245 = {
+		name = Andre_de_Braganca
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_2
+				small = GFX_Portrait_Europe_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = { media_personality superior_tactician }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			maneuvering_skill = 1
+			coordination_skill = 3
+		}
+	}
+	POR_184551074 = {
+		name = Jeronimo_Bleck
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_184551074
+			cost = 150
+		}
+	}
+}

@@ -1,0 +1,37 @@
+state = {
+	id = 394
+	name = "STATE_394"
+	manpower = 2458862
+	resources = {
+		coal = 5
+		steel = 15
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = ITA
+		victory_points = {
+			9856 1
+		}
+		victory_points = {
+			9990 2
+		}
+		victory_points = {
+			12098 5
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			9990 = {
+				naval_base = 5
+			}
+		}
+		add_core_of = ITA
+	}
+
+	provinces = {
+		3901 3968 9856 9990 10027 12066 12098 
+	}
+}

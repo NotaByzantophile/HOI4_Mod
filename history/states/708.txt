@@ -1,0 +1,32 @@
+state = {
+	id = 708
+	name = "STATE_708"
+	manpower = 149023
+	resources = {
+		rubber = 1
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = HOL
+		victory_points = {
+			2075 1
+		}
+		victory_points = {
+			10728 1
+		}
+		victory_points = {
+			12738 3
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 0
+		}
+	}
+
+	provinces = {
+		1988 2075 10728 12738 
+	}
+}

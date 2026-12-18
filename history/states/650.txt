@@ -1,0 +1,27 @@
+state = {
+	id = 650
+	name = "STATE_650"
+	manpower = 84500
+
+	state_category = metropolis
+
+	history = {
+		owner = AST
+		victory_points = {
+			13039 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			4387 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = AST
+	}
+
+	provinces = {
+		4387 7393 13020 13021 13022 13039 13040 13042 13044 13045 13046 
+	}
+}

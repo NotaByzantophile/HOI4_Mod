@@ -1,0 +1,37 @@
+state = {
+	id = 445
+	name = "STATE_445"
+	manpower = 1846560
+	resources = {
+		coal = 69
+		tungsten = 9
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = PRE
+		victory_points = {
+			573 5
+		}
+		victory_points = {
+			3535 3
+		}
+		victory_points = {
+			9471 1
+		}
+		victory_points = {
+			13116 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+		add_core_of = PRE
+	}
+
+	provinces = {
+		482 514 573 3474 3514 3535 6421 6559 9441 9471 9497 11481 13116 
+	}
+}

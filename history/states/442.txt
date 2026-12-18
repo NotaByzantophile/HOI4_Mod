@@ -1,0 +1,33 @@
+state = {
+	id = 442
+	name = "STATE_442"
+	manpower = 1824877
+	resources = {
+		steel = 3
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = BRA
+		victory_points = {
+			2111 3
+		}
+		victory_points = {
+			2142 1
+		}
+		victory_points = {
+			12951 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 0
+		}
+		add_core_of = BRA
+	}
+
+	provinces = {
+		2111 2142 2181 2204 5148 5200 8175 8189 8224 10959 11010 12939 12951 13283 13284 
+	}
+}

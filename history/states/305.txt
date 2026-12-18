@@ -1,0 +1,32 @@
+state = {
+	id = 305
+	name = "STATE_305"
+	manpower = 1917076
+	resources = {
+		oil = 1
+		rubber = 36
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = USA
+		victory_points = {
+			1440 5
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 0
+			dockyard = 1
+			1440 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = USA
+	}
+
+	provinces = {
+		1440 
+	}
+}

@@ -1,0 +1,273 @@
+characters = {
+	ROM_134217876 = {
+		name = ecchi_Carol_II_ecchi_von_Hohenzollern-Sigmaringen
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_romania_Carol_II
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {  }
+		}
+	}
+	ROM_16777556 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Simion_Cuteanu
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Simion_Cuteanu
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+		}
+	}
+	ROM_33554709 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Tarquiniu_Callimachi
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Tarquiniu_Callimachi
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+		}
+	}
+	ROM_83889993 = {
+		name = Grigore_Murgulet
+		portraits = {
+			army = {
+				large = GFX_Portrait_czechoslovakia_richard_tesarik
+				small = GFX_Portrait_czechoslovakia_richard_tesarik_small
+			}
+		}
+		corps_commander = {
+			traits = { engineer_officer }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	ROM_100668082 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Ilie_Iliescu
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_100668082
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Ilie_Iliescu
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_100668082
+				cost = 150
+			}
+		}
+	}
+	ROM_134223055 = {
+		name = Ion_Emanuel_Iatropol
+		portraits = {
+			army = {
+				large = GFX_Portrait_hungary_lajos_veress
+				small = GFX_Portrait_hungary_lajos_veress_small
+			}
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	ROM_134224065 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Simion_Sturdza
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_134224065
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Simion_Sturdza
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_134224065
+				cost = 150
+			}
+		}
+	}
+	ROM_134224833 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Ilie_Borlovan
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Ilie_Borlovan
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+		}
+	}
+	ROM_134225203 = {
+		name = Iuliu_Iliescu
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_3
+				small = GFX_Portrait_Europe_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	ROM_150998979 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Eremia_Yarka
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_150998979
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Eremia_Yarka
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_150998979
+				cost = 150
+			}
+		}
+	}
+	ROM_151002311 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Vintila_Bogdan
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Vintila_Bogdan
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+		}
+	}
+	ROM_184554332 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Virgil_Gane
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_184554332
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Virgil_Gane
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_184554332
+				cost = 150
+			}
+		}
+	}
+}

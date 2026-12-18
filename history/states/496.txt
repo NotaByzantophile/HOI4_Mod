@@ -1,0 +1,30 @@
+state = {
+	id = 496
+	name = "STATE_496"
+	manpower = 1151661
+	resources = {
+		steel = 25
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = GRE
+		victory_points = {
+			3401 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			3401 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = GRE
+	}
+
+	provinces = {
+		3401 
+	}
+}

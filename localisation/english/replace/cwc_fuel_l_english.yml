@@ -1,0 +1,3 @@
+﻿l_english:
+ # The game's country modifier fuel_cost takes fuel every hour. The scenario uses it for civilian fuel use (China's A Nation on Wheels), so it is named for that.
+ MODIFIER_FUEL_COST:0 "Civilian Fuel Use (an hour)"

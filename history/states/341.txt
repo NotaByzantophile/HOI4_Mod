@@ -1,0 +1,43 @@
+state = {
+	id = 341
+	name = "STATE_341"
+	manpower = 2145135
+	resources = {
+		coal = 5
+		oil = 22
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = RAJ
+		victory_points = {
+			1147 2
+		}
+		victory_points = {
+			3456 2
+		}
+		victory_points = {
+			4003 4
+		}
+		victory_points = {
+			7084 4
+		}
+		victory_points = {
+			10735 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			3456 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = RAJ
+	}
+
+	provinces = {
+		1147 1971 1980 3456 4003 4110 4382 7049 7084 10108 10735 
+	}
+}

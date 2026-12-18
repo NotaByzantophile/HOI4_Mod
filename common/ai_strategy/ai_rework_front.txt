@@ -1,0 +1,474 @@
+############################################################################################################
+# AI rework: fronts (Vic3ToHoI4 blank mod, 2026-12-12). Design: drafts/ai_rework.md.
+# Several patterns follow Better Mechanics: Frontline AI (workshop 2984937408, v3.0, for 1.20), which tested them in game:
+# the posture ladder, the state-aimed pushes, the country-wide holds with ratio = 0.5, and the
+# "flag_@PREV" holds. No strategy here gives the AI anything: they only steer its decisions.
+# front_control scopes (common/ai_strategy/_documentation.md): country_trigger: scope = enemy, FROM = us;
+# state_trigger: scope = state, FROM = enemy, FROM.FROM = us. Higher priority overrides lower.
+#
+# How a front fights (third form, 2026-12-16, after two games of the user's):
+#   The line holds. A front's own order is not executed: its divisions stand, dig in, and strike only where the odds of a single
+#     attack are good (manual_attack). The user, of the form before this one, in which the game's own judgment sent whole fronts
+#     forward: "it now engages in cycle-charging with divisions that are ostensibly meant to be holding divisions. It's just
+#     battleplanning the entire front rather than trying to make localised breakthroughs with elite attacking divisions."
+#   The thrust attacks. Half of a front's spare divisions, chosen by the game for armour, breakthrough and speed (the AIFC unit
+#     scores), are massed on a path to a target and attack along it: a city, a supply hub, a port, and above all an enemy state that
+#     is empty, thinly held or the neck of a salient (the target weights below). Armour goes to the fronts at war
+#     (ASSIGN_TANKS_TO_WAR_FRONT) so that it is there to be chosen.
+#   A whole front goes forward only where the ground in front of it is open: a quarter of it faces empty states, two fifths thinly
+#     held ones, or the enemy is collapsing (over half way to surrender); and always to end a pocket or wipe out a beachhead.
+# What this rests on, not seen in the game: front_control is documented as overriding "execute or not decision of front", and the
+# thrust is a separate offensive order with its own gates (the AIFC_ACTIVATE_* defines), so holding the front should not hold the
+# thrust. The first form (2026-12-12) held fronts by a ladder of whole-army strength while the thrust was throttled (it ignored
+# every city worth under 10 victory points, which is nearly all of them on this map): nobody attacked. The second let the game
+# judge each front: everybody attacked everywhere.
+#
+# Front orders, top down:
+#   10000 end pockets            9000 a quarter of the front faces empty states: rush       8500 wipe out beachheads
+#    6500 two fifths of it faces thinly held states: attack      2500 crisis holds      2000 operational pause
+#    1500 the enemy is collapsing: pursue                          500 the line holds
+############################################################################################################
+
+# ---------------------------------------------------------------- 500: the line holds, the thrust attacks
+airw_the_line_holds = {
+	enable = {
+		has_war = yes
+		has_capitulated = no
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {	# the front's own order is not executed: the line stands, and pokes only at good odds
+		type = front_control
+		country_trigger = { has_war_with = FROM }
+		ratio = 0.0
+		priority = 500
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = yes
+	}
+	ai_strategy = {	# the thrust: 25% (NAI.AIFC_UNIT_RATIO_BASE) + 25 = half of a front's spare divisions; a crisis takes 40 off
+		type = force_concentration_factor
+		value = 25
+	}
+}
+
+# ---------------------------------------------------------------- 1500: pursue an enemy that is collapsing
+airw_pursuit = {
+	enable = {
+		has_war = yes
+		has_capitulated = no
+		any_enemy_country = { surrender_progress > 0.5 }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		country_trigger = { has_war_with = FROM surrender_progress > 0.5 }
+		ratio = 0.5
+		priority = 1500
+		ordertype = front
+		execution_type = balanced
+		execute_order = yes
+		manual_attack = yes
+	}
+}
+
+# ---------------------------------------------------------------- 2000: operational pause (attack, then rest and plan)
+# 10-14 days of holding in every 60-90 (flags from airw_weekly_update): organisation comes back in 2-3 days
+# (tools/org_movement.py) and the planning bonus needs about 11 days to reach the 75% gate (PLAN_AVG_PREPARATION_TO_EXECUTE).
+airw_operational_pause = {
+	enable = {
+		has_capitulated = no
+		has_country_flag = airw_pause
+		NOT = { has_country_flag = airw_momentum }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		ordertype = front
+		ratio = 0.5
+		priority = 2000
+		execution_type = careful
+		execute_order = no
+		manual_attack = yes
+	}
+}
+
+# ---------------------------------------------------------------- 2500: crisis holds
+airw_crisis_hold = {
+	enable = {
+		has_capitulated = no
+		OR = {
+			has_country_flag = airw_eq_crisis
+			has_country_flag = airw_manpower_crisis
+			has_country_flag = airw_surrender_crisis
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		ordertype = front
+		ratio = 0.5
+		priority = 2500
+		execution_type = careful
+		execute_order = no
+		manual_attack = yes
+	}
+	ai_strategy = {
+		type = force_concentration_factor
+		value = -40
+	}
+}
+
+# ---------------------------------------------------------------- 5000 / 1300: hold against a stronger aggressor, then counterattack
+
+airw_counter_window = {
+	enable = {
+		has_war = yes
+		has_capitulated = no
+		NOT = { has_country_flag = airw_eq_crisis }
+		NOT = { has_country_flag = airw_manpower_crisis }
+		any_enemy_country = { PREV = { has_country_flag = { flag = airw_counter_@PREV value = 1 days > 60 } } }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = force_concentration_target_weight
+		country_trigger = { FROM = { has_country_flag = { flag = airw_counter_@PREV value = 1 days > 60 } } }
+		value = 25
+	}
+}
+
+# ---------------------------------------------------------------- 1400: momentum after an enemy capitulates (45 days)
+airw_momentum = {
+	enable = {
+		has_war = yes
+		has_capitulated = no
+		has_country_flag = airw_momentum
+		NOT = { has_country_flag = airw_eq_crisis }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = force_concentration_factor
+		value = 10
+	}
+}
+
+# ---------------------------------------------------------------- 10000: end pockets
+# An enemy-held (or contested) state whose neighbours are all held by countries not at war with us.
+airw_end_pocket = {
+	enable = {
+		has_war = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		state_trigger = {
+			OR = {
+				controller = { has_war_with = FROM.FROM }
+				AND = { is_controlled_by = FROM.FROM NOT = { is_fully_controlled_by = FROM.FROM } }
+			}
+			all_neighbor_state = { controller = { NOT = { has_war_with = FROM.FROM } } }
+		}
+		ratio = 0.0
+		priority = 10000
+		ordertype = front
+		execution_type = rush
+		execute_order = yes
+		manual_attack = yes
+	}
+	ai_strategy = {
+		type = front_unit_request
+		state_trigger = {
+			OR = {
+				controller = { has_war_with = FROM.FROM }
+				AND = { is_controlled_by = FROM.FROM NOT = { is_fully_controlled_by = FROM.FROM } }
+			}
+			all_neighbor_state = { controller = { NOT = { has_war_with = FROM.FROM } } }
+		}
+		value = 40
+	}
+}
+
+# ---------------------------------------------------------------- 9000: empty enemy states next to us
+airw_empty_state_rush = {
+	enable = {
+		has_war = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_unit_request
+		state_trigger = {
+			is_controlled_by = FROM
+			any_neighbor_state = { is_controlled_by = FROM.FROM }
+			controller = { divisions_in_state = { state = PREV size < 1 } }
+		}
+		value = 100
+	}
+	ai_strategy = {	# the thrust is aimed at the open door
+		type = force_concentration_target_weight
+		state_trigger = {
+			is_controlled_by = FROM
+			any_neighbor_state = { is_controlled_by = FROM.FROM }
+			controller = { divisions_in_state = { state = PREV size < 1 } }
+		}
+		value = 80
+	}
+	ai_strategy = {	# and a front a quarter of which faces empty states goes forward whole
+		type = front_control
+		state_trigger = {
+			is_controlled_by = FROM
+			any_neighbor_state = { is_controlled_by = FROM.FROM }
+			controller = { divisions_in_state = { state = PREV size < 1 } }
+		}
+		ratio = 0.25
+		priority = 9000
+		ordertype = front
+		execution_type = rush
+		execute_order = yes
+		manual_attack = yes
+	}
+}
+
+# ---------------------------------------------------------------- 8500: wipe out beachheads on our soil (flag set by on_naval_invasion)
+airw_beachhead = {
+	enable = {
+		has_war = yes
+		has_capitulated = no
+		any_owned_state = {
+			has_state_flag = airw_recent_invasion
+			OR = {
+				controller = { has_war_with = ROOT }
+				AND = { is_controlled_by = ROOT NOT = { is_fully_controlled_by = ROOT } }
+			}
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		state_trigger = {
+			is_owned_by = FROM.FROM
+			has_state_flag = airw_recent_invasion
+			OR = {
+				controller = { has_war_with = FROM.FROM }
+				AND = { is_controlled_by = FROM.FROM NOT = { is_fully_controlled_by = FROM.FROM } }
+			}
+		}
+		ratio = 0.0
+		priority = 8500
+		ordertype = front
+		execution_type = rush
+		execute_order = yes
+		manual_attack = yes
+	}
+	ai_strategy = {
+		type = front_unit_request
+		state_trigger = {
+			is_owned_by = FROM.FROM
+			has_state_flag = airw_recent_invasion
+			OR = {
+				controller = { has_war_with = FROM.FROM }
+				AND = { is_controlled_by = FROM.FROM NOT = { is_fully_controlled_by = FROM.FROM } }
+			}
+		}
+		value = 60
+	}
+}
+
+# ---------------------------------------------------------------- cut salients (the thrust's aim; no order of the front's)
+# An enemy state next to us that borders a second enemy state whose every neighbour is either outside the war
+# or an enemy state that also touches us: taking it cuts the second state off.
+airw_cut_salient = {
+	enable = {
+		has_war = yes
+		NOT = { has_country_flag = airw_eq_crisis }
+		NOT = { has_country_flag = airw_manpower_crisis }
+		NOT = { has_country_flag = airw_surrender_crisis }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_unit_request
+		state_trigger = {
+			is_controlled_by = FROM
+			any_neighbor_state = { is_controlled_by = FROM.FROM }
+			any_neighbor_state = {
+				is_controlled_by = FROM
+				all_neighbor_state = {
+					OR = {
+						controller = { NOT = { has_war_with = FROM.FROM } }
+						AND = { is_controlled_by = FROM any_neighbor_state = { is_controlled_by = FROM.FROM } }
+					}
+				}
+			}
+		}
+		value = 35
+	}
+	ai_strategy = {	# the thrust goes for the neck: this is how a pocket is made
+		type = force_concentration_target_weight
+		state_trigger = {
+			is_controlled_by = FROM
+			any_neighbor_state = { is_controlled_by = FROM.FROM }
+			any_neighbor_state = {
+				is_controlled_by = FROM
+				all_neighbor_state = {
+					OR = {
+						controller = { NOT = { has_war_with = FROM.FROM } }
+						AND = { is_controlled_by = FROM any_neighbor_state = { is_controlled_by = FROM.FROM } }
+					}
+				}
+			}
+		}
+		value = 60
+	}
+}
+
+# ---------------------------------------------------------------- 6500 / 6000: thin and weak enemy states
+airw_thin_gap = {
+	enable = {
+		has_war = yes
+		NOT = { has_country_flag = airw_eq_crisis }
+		NOT = { has_country_flag = airw_manpower_crisis }
+		NOT = { has_country_flag = airw_surrender_crisis }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_unit_request
+		state_trigger = {
+			is_controlled_by = FROM
+			any_neighbor_state = { is_controlled_by = FROM.FROM }
+			controller = { divisions_in_state = { state = PREV size < 2 } }
+		}
+		value = 40
+	}
+	ai_strategy = {
+		type = force_concentration_target_weight
+		state_trigger = {
+			is_controlled_by = FROM
+			any_neighbor_state = { is_controlled_by = FROM.FROM }
+			controller = { divisions_in_state = { state = PREV size < 2 } }
+		}
+		value = 50
+	}
+	ai_strategy = {	# a front two fifths of which faces a single division or none attacks
+		type = front_control
+		state_trigger = {
+			is_controlled_by = FROM
+			any_neighbor_state = { is_controlled_by = FROM.FROM }
+			controller = { divisions_in_state = { state = PREV size < 2 } }
+		}
+		ratio = 0.4
+		priority = 6500
+		ordertype = front
+		execution_type = balanced
+		execute_order = yes
+		manual_attack = yes
+	}
+}
+
+airw_weak_state = {
+	enable = {
+		has_war = yes
+		NOT = { alliance_strength_ratio < 1.0 }
+		NOT = { has_country_flag = airw_eq_crisis }
+		NOT = { has_country_flag = airw_manpower_crisis }
+		NOT = { has_country_flag = airw_surrender_crisis }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_unit_request
+		state_trigger = {
+			is_controlled_by = FROM
+			any_neighbor_state = { is_controlled_by = FROM.FROM }
+			controller = { divisions_in_state = { state = PREV size < 4 } }
+		}
+		value = 25
+	}
+}
+
+# ---------------------------------------------------------------- unit requests: don't feed pockets, thin out forts, rescue allies
+airw_unit_requests = {
+	enable = {
+		has_war = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {	# our state cut off on land and without a port: stop sending divisions into it (breakout: DESPERATE_AI_* defines)
+		type = front_unit_request
+		state_trigger = {
+			is_controlled_by = FROM.FROM
+			all_neighbor_state = { controller = { has_war_with = FROM.FROM } }
+			NOT = { any_province_building_level = { province = { all_provinces = yes } building = naval_base level > 0 } }
+		}
+		value = -100
+	}
+	ai_strategy = {	# our own fortified front states (bunker level 3+) need fewer divisions: frees them for thrusts
+		type = front_unit_request
+		state_trigger = {
+			is_controlled_by = FROM.FROM
+			any_province_building_level = { province = { all_provinces = yes limit_to_border = yes } building = bunker level > 2 }
+		}
+		value = -25
+	}
+	ai_strategy = {	# an ally fighting on our side going under (over 10% surrender, until under 5% for an AI ally): 25% more
+		type = front_unit_request	# divisions on its fronts; the generated airw_help_ally_TAG strategies put us on them
+		state_trigger = {
+			owner = {
+				NOT = { tag = FROM.FROM }
+				has_war_together_with = FROM.FROM
+				has_capitulated = no
+				OR = {
+					has_country_flag = airw_surrender_crisis
+					surrender_progress > 0.10
+				}
+			}
+		}
+		value = 25
+	}
+}
+
+# ---------------------------------------------------------------- manning an ally's front (Frontline AI's FAI_man_ally_borders)
+# The user, 2026-12-16: "AI not manning their allies' fronts properly". A front segment that runs along a faction-mate's land asks
+# for more divisions, and allied borders are defended, while we are not ourselves in a crisis or being overrun. An ally is a faction-mate or
+# a country at war beside us outside the faction (an Associated Power: America under MacArthur).
+airw_man_ally_borders = {
+	enable = {
+		has_war = yes
+		has_capitulated = no
+		surrender_progress < 0.05
+		NOT = { has_country_flag = airw_eq_crisis }
+		NOT = { has_country_flag = airw_manpower_crisis }
+		NOT = { has_country_flag = airw_surrender_crisis }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_unit_request
+		state_trigger = {
+			controller = { has_war_with = FROM.FROM }
+			any_neighbor_state = {
+				owner = {
+					NOT = { tag = FROM.FROM }
+					OR = {
+						is_in_faction_with = FROM.FROM
+						has_war_together_with = FROM.FROM	# a co-belligerent outside the faction
+					}
+				}
+			}
+		}
+		value = 30
+	}
+	ai_strategy = {
+		type = force_defend_ally_borders
+		value = 15
+	}
+}

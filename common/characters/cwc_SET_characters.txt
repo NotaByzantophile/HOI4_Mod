@@ -1,0 +1,11 @@
+# The leader of a country the scenario releases (drafts/trees/governments.md; traits from drafts/political_advisers). Written by hand.
+characters = {
+	SET_ouyang_mingzhao = {
+		name = SET_ouyang_mingzhao
+		portraits = { civilian = { large = GFX_portrait_unknown small = GFX_idea_unknown } army = { large = GFX_portrait_unknown small = GFX_idea_unknown } }
+		country_leader = {
+			ideology = oligarchism
+			traits = { RAJ_trait_settler_regiments RAJ_trait_good_news_only }
+		}
+	}
+}

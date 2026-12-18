@@ -1,0 +1,33 @@
+state = {
+	id = 618
+	name = "STATE_618"
+	manpower = 2020822
+
+	state_category = megalopolis
+
+	history = {
+		owner = SWI
+		victory_points = {
+			663 3
+		}
+		victory_points = {
+			3662 1
+		}
+		victory_points = {
+			11601 2
+		}
+		victory_points = {
+			11623 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+		add_core_of = SWI
+	}
+
+	provinces = {
+		658 661 663 3641 3660 3662 9600 11601 11604 11623 
+	}
+}

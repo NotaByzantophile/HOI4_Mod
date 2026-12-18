@@ -1,0 +1,36 @@
+state = {
+	id = 503
+	name = "STATE_503"
+	manpower = 830732
+	resources = {
+		coal = 6
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = TUR
+		victory_points = {
+			864 2
+		}
+		victory_points = {
+			9954 3
+		}
+		victory_points = {
+			10399 1
+		}
+		victory_points = {
+			11853 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = TUR
+	}
+
+	provinces = {
+		652 789 864 4583 6919 6935 6991 7470 9858 9868 9954 10399 11853 11880 12318 12376 
+	}
+}

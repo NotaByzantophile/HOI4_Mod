@@ -1,0 +1,37 @@
+state = {
+	id = 746
+	name = "STATE_746"
+	manpower = 175127
+
+	state_category = megalopolis
+
+	history = {
+		owner = EST
+		victory_points = {
+			83 1
+		}
+		victory_points = {
+			567 1
+		}
+		victory_points = {
+			3152 15
+		}
+		victory_points = {
+			4640 2
+		}
+		victory_points = {
+			9079 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 0
+			air_base = 5
+		}
+		add_core_of = EST
+	}
+
+	provinces = {
+		83 185 496 567 3074 3152 3174 4640 6201 9079 11057 11127 11426 11443 
+	}
+}

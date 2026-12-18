@@ -1,0 +1,36 @@
+state = {
+	id = 586
+	name = "STATE_586"
+	manpower = 419238
+	resources = {
+		coal = 23
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = SPR
+		victory_points = {
+			6749 1
+		}
+		victory_points = {
+			11707 3
+		}
+		victory_points = {
+			13218 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			11707 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = SPR
+	}
+
+	provinces = {
+		6749 9719 11707 13218 
+	}
+}

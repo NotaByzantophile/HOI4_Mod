@@ -1,0 +1,38 @@
+state = {
+	id = 354
+	name = "STATE_354"
+	manpower = 1689146
+	resources = {
+		oil = 101
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = FRA
+		victory_points = {
+			5139 3
+		}
+		victory_points = {
+			8207 3
+		}
+		victory_points = {
+			8244 4
+		}
+		victory_points = {
+			10948 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			5139 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		5139 8207 8244 10948 13210 
+	}
+}

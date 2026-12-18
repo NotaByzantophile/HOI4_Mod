@@ -1,0 +1,42 @@
+state = {
+	id = 306
+	name = "STATE_306"
+	manpower = 12176322
+	resources = {
+		steel = 17
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = AFS
+		victory_points = {
+			1905 1
+		}
+		victory_points = {
+			10833 4
+		}
+		victory_points = {
+			10891 5
+		}
+		victory_points = {
+			10928 5
+		}
+		victory_points = {
+			12840 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 1
+			10833 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = AFS
+	}
+
+	provinces = {
+		1905 1964 1966 2020 2063 4909 5065 5068 8094 8164 10777 10818 10833 10891 10921 10928 11014 12759 12814 12840 12941 12991 
+	}
+}

@@ -1,0 +1,33 @@
+state = {
+	id = 749
+	name = "STATE_749"
+	manpower = 99781
+
+	state_category = metropolis
+
+	history = {
+		owner = SPR
+		victory_points = {
+			4199 1
+		}
+		victory_points = {
+			9945 2
+		}
+		victory_points = {
+			12100 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			12100 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = SPR
+	}
+
+	provinces = {
+		4199 7215 9945 10113 12087 12100 
+	}
+}

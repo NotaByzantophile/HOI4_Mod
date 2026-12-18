@@ -1,0 +1,768 @@
+characters = {
+	JAP_167773601 = {
+		name = Showa_Yamato
+		portraits = {
+			civilian = {
+				large = GFX_portrait_JAP_emperor_hirohito
+			}
+		}
+		country_leader = {
+			ideology = centrism
+			traits = {  }
+		}
+	}
+	JAP_67110163 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = Taruhito_Kato
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_Asia_Generic_2_small
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_67110163
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = Taruhito_Kato
+			portraits = {
+				civilian = {
+					small = GFX_portrait_TIB_phuntsok_wangyal_small
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_67110163
+				cost = 150
+			}
+		}
+	}
+	JAP_83886347 = {
+		name = Kiyotaka_Mitsune
+		portraits = {
+			civilian = {
+				small = GFX_idea_asia_generic_democracy
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_83886347
+			cost = 150
+		}
+	}
+	JAP_83889063 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = Taro_Sakura
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_Asia_Generic_3_small
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_83889063
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = Taro_Sakura
+			portraits = {
+				civilian = {
+					small = GFX_portrait_MEN_serengdongrub_small
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_83889063
+				cost = 150
+			}
+		}
+	}
+	JAP_83892317 = {
+		name = Aritomo_Kodama
+		portraits = {
+			navy = {
+				large = GFX_portrait_KOR_jiro_minami
+				small = GFX_portrait_KOR_jiro_minami_small
+			}
+			civilian = {
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor = {
+			traits = { popular_figurehead }
+			slot = political_advisor
+			idea_token = i_83892317
+			cost = 150
+		}
+	}
+	JAP_83892787 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Keisuke_Omura
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_Asia_Generic_2_small
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Keisuke_Omura
+			portraits = {
+				civilian = {
+					small = GFX_idea_asia_generic_operative_male_6
+				}
+			}
+		}
+	}
+	JAP_100664424 = {
+		name = Sadao_Nabeshima
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Asia_Generic_navy_1
+				small = GFX_Portrait_Asia_Generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = { spotter }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+	}
+	JAP_100666517 = {
+		name = Yoshinori_Kawamura
+		portraits = {
+			army = {
+				large = GFX_portrait_MEN_li_shouxin
+				small = GFX_portrait_MEN_li_shouxin_small
+			}
+			civilian = {
+			}
+		}
+		field_marshal = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			traits = { anti_communist }
+			slot = political_advisor
+			idea_token = i_100666517
+			cost = 150
+		}
+	}
+	JAP_117441085 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Takehito_Arisugawa
+			portraits = {
+				navy = {
+					large = GFX_portrait_asia_generic_navy_9
+					small = GFX_portrait_asia_generic_navy_9_small
+				}
+				civilian = {
+				}
+			}
+			navy_leader = {
+				traits = { aviation_enthusiast chief_engineer media_personality }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 3
+				coordination_skill = 2
+			}
+			advisor = {
+				traits = { great_war_hero }
+				slot = political_advisor
+				idea_token = i_117441085
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Takehito_Arisugawa
+			portraits = {
+				navy = {
+					large = GFX_portrait_Japan_generic_navy_4
+					small = GFX_portrait_Japan_generic_navy_4_small
+				}
+				civilian = {
+				}
+			}
+			navy_leader = {
+				traits = { aviation_enthusiast chief_engineer media_personality }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 3
+				coordination_skill = 2
+			}
+			advisor = {
+				traits = { great_war_hero }
+				slot = political_advisor
+				idea_token = i_117441085
+				cost = 150
+			}
+		}
+	}
+	JAP_117443390 = {
+		name = Soroku_Kawakami
+		portraits = {
+			army = {
+				large = GFX_portrait_KOR_yi_un
+				small = GFX_portrait_KOR_yi_un_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer engineer_officer trait_cautious }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	JAP_117446160 = {
+		name = Taro_Osumi
+		portraits = {
+			army = {
+				large = GFX_portrait_MAN_urzhin_garmaev
+				small = GFX_portrait_MAN_urzhin_garmaev_small
+			}
+		}
+		field_marshal = {
+			traits = { inflexible_strategist naval_invader }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	JAP_117446297 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Nobuyoshi_Dewa
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_Asia_Generic_3_small
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Nobuyoshi_Dewa
+			portraits = {
+				civilian = {
+					small = GFX_idea_asia_generic_operative_male_3
+				}
+			}
+		}
+	}
+	JAP_117447869 = {
+		name = Tamemoto_Yamashita
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Asia_Generic_navy_2
+				small = GFX_Portrait_Asia_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	JAP_117448120 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = Abe_Nobuyuki
+			portraits = {
+				army = {
+					large = GFX_Portrait_Asia_Generic_land_1
+					small = GFX_Portrait_Asia_Generic_land_1_small
+				}
+				civilian = {
+				}
+			}
+			corps_commander = {
+				traits = { infantry_officer }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 1
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_117448120
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = Abe_Nobuyuki
+			portraits = {
+				army = {
+					large = GFX_portrait_PHI_yuitsu_tsuchihashi
+					small = GFX_portrait_PHI_yuitsu_tsuchihashi_small
+				}
+				civilian = {
+				}
+			}
+			corps_commander = {
+				traits = { infantry_officer }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 1
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_117448120
+				cost = 150
+			}
+		}
+	}
+	JAP_134224197 = {
+		name = Imekanu_ecchi_EmptyImekanu
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_female_asia
+			}
+		}
+		advisor = {
+			traits = { grand_fleet_proponent }
+			slot = political_advisor
+			idea_token = i_134224197
+			cost = 150
+		}
+	}
+	JAP_134224989 = {
+		name = Masatake_Hayashi
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { permanent_revolutionary }
+			slot = political_advisor
+			idea_token = i_134224989
+			cost = 150
+		}
+	}
+	JAP_134225011 = {
+		name = Mineo_Honjo
+		portraits = {
+			army = {
+				large = GFX_Portrait_Japan_Generic_land_2
+				small = GFX_Portrait_Japan_Generic_land_2_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	JAP_151001650 = {
+		name = Yasuyoshi_Yamakawa
+		portraits = {
+			civilian = {
+				small = GFX_portrait_mon_anandyn_amar_small
+			}
+		}
+	}
+	JAP_151001957 = {
+		name = Sukeyuki_Makino
+		portraits = {
+			army = {
+				large = GFX_Portrait_Japan_Generic_land_3
+				small = GFX_Portrait_Japan_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	JAP_167774551 = {
+		name = Shigeru_Katsu
+		portraits = {
+			civilian = {
+				small = GFX_idea_TAN_salchak_toka
+			}
+		}
+	}
+	JAP_167776113 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = Mitsue_Katsura
+			portraits = {
+				navy = {
+					large = GFX_portrait_asia_generic_navy_6
+					small = GFX_portrait_asia_generic_navy_6_small
+				}
+			}
+			navy_leader = {
+				traits = { naval_lineage }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = Mitsue_Katsura
+			portraits = {
+				navy = {
+					large = GFX_portrait_PHI_okawachi_denshichi
+					small = GFX_portrait_PHI_okawachi_denshichi_small
+				}
+			}
+			navy_leader = {
+				traits = { naval_lineage }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 3
+			}
+		}
+	}
+	JAP_167776939 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Mitsue_Okada
+			portraits = {
+				navy = {
+					large = GFX_portrait_asia_generic_navy_10
+					small = GFX_portrait_asia_generic_navy_10_small
+				}
+			}
+			navy_leader = {
+				traits = { old_guard_navy }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Mitsue_Okada
+			portraits = {
+				navy = {
+					large = GFX_portrait_Japan_generic_navy_5
+					small = GFX_portrait_Japan_generic_navy_5_small
+				}
+			}
+			navy_leader = {
+				traits = { old_guard_navy }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+	}
+	JAP_167777863 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = Mitsuomi_Narimasa
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_Asia_Generic_3_small
+				}
+			}
+			advisor = {
+				traits = { backroom_windbag }
+				slot = political_advisor
+				idea_token = i_167777863
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = Mitsuomi_Narimasa
+			portraits = {
+				civilian = {
+					small = GFX_portrait_KOR_kim_il_sung_small
+				}
+			}
+			advisor = {
+				traits = { backroom_windbag }
+				slot = political_advisor
+				idea_token = i_167777863
+				cost = 150
+			}
+		}
+	}
+	JAP_167778492 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Goro_Ijuin
+			portraits = {
+				navy = {
+					large = GFX_portrait_asia_generic_navy_7
+					small = GFX_portrait_asia_generic_navy_7_small
+				}
+			}
+			navy_leader = {
+				traits = { bold gunnery_expert spotter }
+				skill = 4
+				attack_skill = 3
+				defense_skill = 3
+				maneuvering_skill = 2
+				coordination_skill = 5
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Goro_Ijuin
+			portraits = {
+				navy = {
+					large = GFX_portrait_asia_generic_navy_11
+					small = GFX_portrait_asia_generic_navy_11_small
+				}
+			}
+			navy_leader = {
+				traits = { bold gunnery_expert spotter }
+				skill = 4
+				attack_skill = 3
+				defense_skill = 3
+				maneuvering_skill = 2
+				coordination_skill = 5
+			}
+		}
+	}
+	JAP_167779285 = {
+		name = Goro_Oyama
+		portraits = {
+			army = {
+				large = GFX_portrait_MAN_pujie
+				small = GFX_portrait_MAN_pujie_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	JAP_184551038 = {
+		name = Kozo_Ichinohe
+		portraits = {
+			army = {
+				large = GFX_Portrait_Japan_Generic_land_1
+				small = GFX_Portrait_Japan_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	JAP_184553091 = {
+		name = Yaeko_ecchi_Batchelor
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { resistance_banker }
+			slot = political_advisor
+			idea_token = i_184553091
+			cost = 150
+		}
+	}
+	JAP_184553226 = {
+		name = Kagenori_Hotta
+		portraits = {
+			army = {
+				large = GFX_Portrait_Japan_Generic_land_5
+				small = GFX_Portrait_Japan_Generic_land_5_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 4
+		}
+	}
+	JAP_184557026 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Shigeto_Kato
+			portraits = {
+				navy = {
+					large = GFX_portrait_asia_generic_navy_8
+					small = GFX_portrait_asia_generic_navy_8_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Shigeto_Kato
+			portraits = {
+				navy = {
+					large = GFX_portrait_asia_generic_navy_12
+					small = GFX_portrait_asia_generic_navy_12_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+	}
+	JAP_201326618 = {
+		name = Gonnohyoe_Arichi
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { prince_of_terror }
+			slot = political_advisor
+			idea_token = i_201326618
+			cost = 150
+		}
+	}
+	JAP_201330065 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = Takamori_Ichinohe
+			portraits = {
+				army = {
+					large = GFX_portrait_asia_generic_land_10
+					small = GFX_portrait_asia_generic_land_10_small
+				}
+			}
+			corps_commander = {
+				traits = { commando old_guard }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = Takamori_Ichinohe
+			portraits = {
+				army = {
+					large = GFX_portrait_PHI_iwaichi_fujiwara
+					small = GFX_portrait_PHI_iwaichi_fujiwara_small
+				}
+			}
+			corps_commander = {
+				traits = { commando old_guard }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+	}
+	JAP_201334035 = {
+		name = Tomonosuke_Hachisuka
+		portraits = {
+			army = {
+				large = GFX_Portrait_Japan_Generic_land_4
+				small = GFX_Portrait_Japan_Generic_land_4_small
+			}
+		}
+		corps_commander = {
+			traits = { commando }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	JAP_218105038 = {
+		name = ecchi_Iemasa_Tokugawa
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_asia_1
+			}
+		}
+		advisor = {
+			traits = { editor }
+			slot = political_advisor
+			idea_token = i_218105038
+			cost = 150
+		}
+	}
+}

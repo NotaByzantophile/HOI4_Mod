@@ -1,0 +1,41 @@
+state = {
+	id = 316
+	name = "STATE_316"
+	manpower = 4580118
+	resources = {
+		rubber = 1
+		steel = 16
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = ITA
+		victory_points = {
+			6862 2
+		}
+		victory_points = {
+			9794 1
+		}
+		victory_points = {
+			9904 4
+		}
+		victory_points = {
+			11751 30
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 1
+			11751 = {
+				naval_base = 8
+			}
+			air_base = 5
+		}
+		add_core_of = ITA
+	}
+
+	provinces = {
+		6862 9794 9904 11751 11846 13413 
+	}
+}

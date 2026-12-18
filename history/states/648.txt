@@ -1,0 +1,33 @@
+state = {
+	id = 648
+	name = "STATE_648"
+	manpower = 198955
+	resources = {
+		chromium = 10
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = TUR
+		victory_points = {
+			7193 1
+		}
+		victory_points = {
+			11984 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			11984 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = TUR
+	}
+
+	provinces = {
+		7193 11984 
+	}
+}

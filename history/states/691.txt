@@ -1,0 +1,31 @@
+state = {
+	id = 691
+	name = "STATE_691"
+	manpower = 99651
+	resources = {
+		rubber = 1
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = LIB
+		victory_points = {
+			7959 15
+		}
+		victory_points = {
+			8006 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 0
+			air_base = 5
+		}
+		add_core_of = LIB
+	}
+
+	provinces = {
+		7959 8006 
+	}
+}

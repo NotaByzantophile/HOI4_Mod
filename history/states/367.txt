@@ -1,0 +1,42 @@
+state = {
+	id = 367
+	name = "STATE_367"
+	manpower = 2887439
+	resources = {
+		oil = 4
+		steel = 21
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = BRA
+		victory_points = {
+			1626 2
+		}
+		victory_points = {
+			1641 2
+		}
+		victory_points = {
+			10362 4
+		}
+		victory_points = {
+			10502 3
+		}
+		victory_points = {
+			12336 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			12336 = {
+				naval_base = 5
+			}
+		}
+	}
+
+	provinces = {
+		1613 1626 1641 1654 4457 10347 10362 10502 12336 12440 12468 12481 12496 
+	}
+}

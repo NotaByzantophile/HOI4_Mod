@@ -1,0 +1,40 @@
+state = {
+	id = 412
+	name = "STATE_412"
+	manpower = 1947348
+	resources = {
+		steel = 4
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = NOR
+		victory_points = {
+			6115 20
+		}
+		victory_points = {
+			6160 3
+		}
+		victory_points = {
+			9157 3
+		}
+		victory_points = {
+			11151 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			3171 = {
+				naval_base = 7
+			}
+			air_base = 5
+		}
+		add_core_of = NOR
+	}
+
+	provinces = {
+		10 27 111 133 179 3007 3021 3093 3105 3136 3171 3183 6042 6114 6115 6136 6160 6204 9032 9135 9157 9227 11028 11037 11078 11113 11135 11151 11184 11206 
+	}
+}

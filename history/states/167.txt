@@ -1,0 +1,44 @@
+state = {
+	id = 167
+	name = "STATE_167"
+	manpower = 4186332
+	resources = {
+		aluminium = 15
+		rubber = 45
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = ROC
+		victory_points = {
+			4302 3
+		}
+		victory_points = {
+			7376 4
+		}
+		victory_points = {
+			7432 3
+		}
+		victory_points = {
+			7645 2
+		}
+		victory_points = {
+			10134 5
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 0
+			7432 = {
+				naval_base = 1
+			}
+			air_base = 1
+		}
+		add_core_of = ROC
+	}
+
+	provinces = {
+		1324 1353 1620 4251 4302 4330 4359 4596 4639 7319 7376 7404 7432 7645 10134 10177 10204 10289 10317 10467 12150 12167 12191 12260 12288 12447 12460 12475 
+	}
+}

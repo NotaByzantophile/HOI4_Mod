@@ -1,0 +1,36 @@
+state = {
+	id = 619
+	name = "STATE_619"
+	manpower = 288531
+
+	state_category = metropolis
+
+	history = {
+		owner = TUR
+		victory_points = {
+			7934 2
+		}
+		victory_points = {
+			8073 1
+		}
+		victory_points = {
+			12101 2
+		}
+		victory_points = {
+			12883 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			8073 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = TUR
+	}
+
+	provinces = {
+		1033 1923 2027 2033 2090 2095 4981 5006 5037 7934 8073 8092 10748 10786 10835 12101 12883 
+	}
+}

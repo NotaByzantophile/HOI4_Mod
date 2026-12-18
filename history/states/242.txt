@@ -1,0 +1,31 @@
+state = {
+	id = 242
+	name = "STATE_242"
+	manpower = 8375504
+	resources = {
+		steel = 34
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = NEP
+		victory_points = {
+			4987 10
+		}
+		victory_points = {
+			10825 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 4
+			arms_factory = 0
+			air_base = 5
+		}
+		add_core_of = NEP
+	}
+
+	provinces = {
+		4386 4987 5310 7374 8082 10825 10910 12892 
+	}
+}

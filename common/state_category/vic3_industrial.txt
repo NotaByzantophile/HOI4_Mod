@@ -1,0 +1,135 @@
+# Extra state categories for heavily industrialised states (see configurables/industry_conversion.txt).
+state_categories = {
+	vic3_industrial_15 = {
+		local_building_slots = 15
+		color = { 0 240 240 }
+	}
+	vic3_industrial_20 = {
+		local_building_slots = 20
+		color = { 5 233 238 }
+	}
+	vic3_industrial_25 = {
+		local_building_slots = 25
+		color = { 10 226 236 }
+	}
+	vic3_industrial_30 = {
+		local_building_slots = 30
+		color = { 15 219 234 }
+	}
+	vic3_industrial_40 = {
+		local_building_slots = 40
+		color = { 20 212 232 }
+	}
+	vic3_industrial_50 = {
+		local_building_slots = 50
+		color = { 25 205 230 }
+	}
+	vic3_industrial_60 = {
+		local_building_slots = 60
+		color = { 30 198 228 }
+	}
+	vic3_industrial_70 = {
+		local_building_slots = 70
+		color = { 35 191 226 }
+	}
+	vic3_industrial_80 = {
+		local_building_slots = 80
+		color = { 40 185 225 }
+	}
+	vic3_industrial_90 = {
+		local_building_slots = 90
+		color = { 45 178 223 }
+	}
+	vic3_industrial_100 = {
+		local_building_slots = 100
+		color = { 50 171 221 }
+	}
+	vic3_industrial_110 = {
+		local_building_slots = 110
+		color = { 55 164 219 }
+	}
+	vic3_industrial_120 = {
+		local_building_slots = 120
+		color = { 60 157 217 }
+	}
+	vic3_industrial_140 = {
+		local_building_slots = 140
+		color = { 65 150 215 }
+	}
+	vic3_industrial_160 = {
+		local_building_slots = 160
+		color = { 70 143 213 }
+	}
+	vic3_industrial_180 = {
+		local_building_slots = 180
+		color = { 75 136 211 }
+	}
+	vic3_industrial_200 = {
+		local_building_slots = 200
+		color = { 80 130 210 }
+	}
+	vic3_industrial_250 = {
+		local_building_slots = 250
+		color = { 85 123 208 }
+	}
+	vic3_industrial_300 = {
+		local_building_slots = 300
+		color = { 90 116 206 }
+	}
+	vic3_industrial_350 = {
+		local_building_slots = 350
+		color = { 95 109 204 }
+	}
+	vic3_industrial_400 = {
+		local_building_slots = 400
+		color = { 100 102 202 }
+	}
+	vic3_industrial_450 = {
+		local_building_slots = 450
+		color = { 105 95 200 }
+	}
+	vic3_industrial_500 = {
+		local_building_slots = 500
+		color = { 110 88 198 }
+	}
+	vic3_industrial_550 = {
+		local_building_slots = 550
+		color = { 115 81 196 }
+	}
+	vic3_industrial_600 = {
+		local_building_slots = 600
+		color = { 120 75 195 }
+	}
+	vic3_industrial_650 = {
+		local_building_slots = 650
+		color = { 125 68 193 }
+	}
+	vic3_industrial_700 = {
+		local_building_slots = 700
+		color = { 130 61 191 }
+	}
+	vic3_industrial_750 = {
+		local_building_slots = 750
+		color = { 135 54 189 }
+	}
+	vic3_industrial_800 = {
+		local_building_slots = 800
+		color = { 140 47 187 }
+	}
+	vic3_industrial_850 = {
+		local_building_slots = 850
+		color = { 145 40 185 }
+	}
+	vic3_industrial_900 = {
+		local_building_slots = 900
+		color = { 150 33 183 }
+	}
+	vic3_industrial_950 = {
+		local_building_slots = 950
+		color = { 155 26 181 }
+	}
+	vic3_industrial_1000 = {
+		local_building_slots = 1000
+		color = { 160 20 180 }
+	}
+}

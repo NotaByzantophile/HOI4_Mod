@@ -1,0 +1,36 @@
+state = {
+	id = 610
+	name = "STATE_610"
+	manpower = 2083787
+	resources = {
+		steel = 1
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = ROM
+		victory_points = {
+			9716 3
+		}
+		victory_points = {
+			11534 1
+		}
+		victory_points = {
+			11655 3
+		}
+		victory_points = {
+			11672 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+		add_core_of = ROM
+	}
+
+	provinces = {
+		723 744 3728 3741 6584 6706 6729 6747 9701 9716 11534 11652 11655 11672 
+	}
+}

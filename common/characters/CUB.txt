@@ -1,0 +1,122 @@
+characters = {
+	CUB_117447978 = {
+		name = Jacobo_de_Gordils
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_South_America_Generic_3
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	CUB_33558509 = {
+		name = Wenceslao_Aldama
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+	}
+	CUB_67109180 = {
+		name = Fecundo_Mella
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+	}
+	CUB_83893064 = {
+		name = Ramon_Betancourt
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { conservative_grandee }
+			slot = political_advisor
+			idea_token = i_83893064
+			cost = 150
+		}
+	}
+	CUB_100664129 = {
+		name = Julio_Tuduri
+		portraits = {
+			army = {
+				large = GFX_Portrait_Europe_Generic_land_3
+				small = GFX_Portrait_Europe_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	CUB_134220769 = {
+		name = Fernando_Colon
+		portraits = {
+			army = {
+				large = GFX_portrait_south_america_generic_land_10
+				small = GFX_portrait_south_america_generic_land_10_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer brilliant_strategist old_guard }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	CUB_134223780 = {
+		name = Mariano_Figuereo
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+	}
+	CUB_184553938 = {
+		name = Fernando_Pelletier
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+	}
+	CUB_218109416 = {
+		name = Eugenio_2_Mendieta
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { backroom_windbag }
+			slot = political_advisor
+			idea_token = i_218109416
+			cost = 150
+		}
+	}
+	CUB_251665820 = {
+		name = Modesto_Laredo
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { political_dancer }
+			slot = political_advisor
+			idea_token = i_251665820
+			cost = 150
+		}
+	}
+}

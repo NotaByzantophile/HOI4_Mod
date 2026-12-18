@@ -1,0 +1,17 @@
+# Vic3ToHoI4: grows each country's building room with its industry about once a quarter
+# (see common/scripted_effects/vic3_building_slots_effects.txt). The country flag turns the monthly pulse into a
+# quarterly one: a state that fills up waits at most about three months for more room.
+
+on_actions = {
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vic3_building_slots_checked } }
+				set_country_flag = { flag = vic3_building_slots_checked days = 85 value = 1 }
+				every_owned_state = {
+					vic3_top_up_building_slots = yes
+				}
+			}
+		}
+	}
+}

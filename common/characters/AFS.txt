@@ -1,0 +1,159 @@
+characters = {
+	AFS_117446464 = {
+		name = Mfutila_Mankala
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_haile_selassie
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {  }
+		}
+	}
+	AFS_83886340 = {
+		name = Poaty_Nimi
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Africa_Generic_navy_1
+				small = GFX_Portrait_Africa_Generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	AFS_100668498 = {
+		name = Kivuzi_Matou
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { smooth_talking_charmer }
+			slot = political_advisor
+			idea_token = i_100668498
+			cost = 150
+		}
+	}
+	AFS_117440663 = {
+		name = Nteve_Nimi
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_2_small
+			}
+		}
+	}
+	AFS_117444262 = {
+		name = Mfutila_Mvemba
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_Africa_Political_Leader_Generic_small
+			}
+		}
+	}
+	AFS_117448007 = {
+		name = Poaty_Ma_N_Sangou
+		portraits = {
+			civilian = {
+				small = GFX_portrait_lib_edwin_barclay_small
+			}
+		}
+	}
+	AFS_134218183 = {
+		name = Loembe_Kimpanzu
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_134218183
+			cost = 150
+		}
+	}
+	AFS_134218436 = {
+		name = Poaty_Matou
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { backroom_windbag }
+			slot = political_advisor
+			idea_token = i_134218436
+			cost = 150
+		}
+	}
+	AFS_134224595 = {
+		name = M_voumbe_Kimpanzu
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_Africa_Army_Generic_2
+				small = GFX_Portrait_South_Africa_Army_Generic_2_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer infantry_officer ranger }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	AFS_150996857 = {
+		name = N_Gangue_Kimpanzu
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_Africa_Political_Leader_Generic_small
+			}
+		}
+		advisor = {
+			traits = { smooth_talking_charmer }
+			slot = political_advisor
+			idea_token = i_150996857
+			cost = 150
+		}
+	}
+	AFS_167772200 = {
+		name = M_voumbe_Mankala
+		portraits = {
+			army = {
+				large = GFX_Portrait_Africa_Generic_land_1
+				small = GFX_Portrait_Africa_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer trait_reckless }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 1
+		}
+	}
+	AFS_184554616 = {
+		name = Pratt_Lukeni
+		portraits = {
+			civilian = {
+				small = GFX_portrait_lib_edwin_barclay_small
+			}
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_184554616
+			cost = 150
+		}
+	}
+}

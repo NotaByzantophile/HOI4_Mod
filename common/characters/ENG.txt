@@ -1,0 +1,1325 @@
+characters = {
+	ENG_83892534 = {
+		name = Philip_Goldsmid
+		portraits = {
+			civilian = {
+				large = GFX_portrait_RAJ_lord_linlithgow
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = {  }
+		}
+	}
+	ENG_16777378 = {
+		name = Stanley_Baldwin
+		portraits = {
+			civilian = {
+				small = GFX_idea_ENG_stanley_baldwin
+			}
+		}
+		advisor = {
+			traits = { education_reformer }
+			slot = political_advisor
+			idea_token = i_16777378
+			cost = 150
+		}
+	}
+	ENG_33554679 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Hugh_Dalrymple-Hay
+			portraits = {
+				army = {
+					large = GFX_Portrait_Britain_Generic_land_6
+					small = GFX_Portrait_Britain_Generic_land_6_small
+				}
+			}
+			corps_commander = {
+				traits = { commando }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Hugh_Dalrymple-Hay
+			portraits = {
+				army = {
+					large = GFX_portrait_BEL_jean_baptiste_piron
+					small = GFX_portrait_BEL_jean_baptiste_piron_small
+				}
+			}
+			corps_commander = {
+				traits = { commando }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+	}
+	ENG_33554702 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Bartholomew_Hughes
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Bartholomew_Hughes
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_5
+				}
+			}
+		}
+	}
+	ENG_50336741 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Rosslyn_Wemyss
+			portraits = {
+				navy = {
+					large = GFX_AST_victor_crutchley
+					small = GFX_AST_victor_crutchley_small
+				}
+				civilian = {
+				}
+			}
+			navy_leader = {
+				traits = { craven gentlemanly }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 5
+			}
+			advisor = {
+				traits = { backroom_backstabber }
+				slot = political_advisor
+				idea_token = i_50336741
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Rosslyn_Wemyss
+			portraits = {
+				navy = {
+					large = GFX_portrait_AST_victor_crutchley
+					small = GFX_portrait_AST_victor_crutchley_small
+				}
+				civilian = {
+				}
+			}
+			navy_leader = {
+				traits = { craven gentlemanly }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 5
+			}
+			advisor = {
+				traits = { backroom_backstabber }
+				slot = political_advisor
+				idea_token = i_50336741
+				cost = 150
+			}
+		}
+	}
+	ENG_67110144 = {
+		name = ecchi_edward_albert_christian_ecchi_Windsor
+		portraits = {
+			army = {
+				large = GFX_portrait_Edward_VIII
+				small = GFX_idea_ENG_edward_viii
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	ENG_67115026 = {
+		name = Arthur_ecchi_Conan_Doyle
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_5
+			}
+		}
+		advisor = {
+			traits = { economic_organizer }
+			slot = political_advisor
+			idea_token = i_67115026
+			cost = 150
+		}
+	}
+	ENG_83886145 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Sewallis_Chard
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Sewallis_Chard
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+		}
+	}
+	ENG_83887480 = {
+		name = William_Birdwood
+		portraits = {
+			army = {
+				large = GFX_portrait_William_Birdwood
+				small = GFX_idea_ENG_william_birdwood
+			}
+		}
+		corps_commander = {
+			traits = { engineer_officer guerilla_fighter organizer trickster }
+			skill = 3
+			attack_skill = 1
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 4
+		}
+	}
+	ENG_83889813 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "By Blood Alone" } }
+			name = Ramsay_MacDonald
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_83889813
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "By Blood Alone" }
+			name = Ramsay_MacDonald
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SWI_albert_meyer_small
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_83889813
+				cost = 150
+			}
+		}
+	}
+	ENG_83892554 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = ecchi_Robert_Falcon_Scott
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Britain_Generic_navy_3
+					small = GFX_Portrait_Britain_Generic_navy_3_small
+				}
+			}
+			navy_leader = {
+				traits = { arctic_water_expert cuts_corners old_guard_navy superior_tactician }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 3
+				maneuvering_skill = 2
+				coordination_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = ecchi_Robert_Falcon_Scott
+			portraits = {
+				navy = {
+					large = GFX_portrait_Britain_generic_navy_5
+					small = GFX_portrait_Britain_generic_navy_5_small
+				}
+			}
+			navy_leader = {
+				traits = { arctic_water_expert cuts_corners old_guard_navy superior_tactician }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 3
+				maneuvering_skill = 2
+				coordination_skill = 2
+			}
+		}
+	}
+	ENG_83892867 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = ecchi_Ernest_ecchi_Shackleton
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Britain_Generic_navy_2
+					small = GFX_Portrait_Britain_Generic_navy_2_small
+				}
+			}
+			navy_leader = {
+				traits = { arctic_water_expert bold }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = ecchi_Ernest_ecchi_Shackleton
+			portraits = {
+				navy = {
+					large = GFX_portrait_AST_james_mcmanus
+					small = GFX_portrait_AST_james_mcmanus_small
+				}
+			}
+			navy_leader = {
+				traits = { arctic_water_expert bold }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+	}
+	ENG_83893493 = {
+		name = Henry_Wilson
+		portraits = {
+			army = {
+				large = GFX_portrait_ENG_henry_wilson
+				small = GFX_portrait_ENG_henry_wilson_small
+			}
+		}
+		field_marshal = {
+			traits = { career_officer cavalry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+		}
+	}
+	ENG_100663341 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = Nigel_Day
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Britain_Generic_navy_2
+					small = GFX_Portrait_Britain_Generic_navy_2_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = Nigel_Day
+			portraits = {
+				navy = {
+					large = GFX_portrait_DEN_aage_vedel
+					small = GFX_portrait_DEN_aage_vedel_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 2
+			}
+		}
+	}
+	ENG_100663910 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Henry_Horne
+			portraits = {
+				army = {
+					large = GFX_Portrait_Britain_Generic_land_5
+					small = GFX_Portrait_Britain_Generic_land_5_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer engineer_officer organizer trait_cautious }
+				skill = 6
+				attack_skill = 6
+				defense_skill = 3
+				planning_skill = 7
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Henry_Horne
+			portraits = {
+				army = {
+					large = GFX_portrait_AST_edward_milford
+					small = GFX_portrait_AST_edward_milford_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer engineer_officer organizer trait_cautious }
+				skill = 6
+				attack_skill = 6
+				defense_skill = 3
+				planning_skill = 7
+				logistics_skill = 3
+			}
+		}
+	}
+	ENG_100664366 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Rudolph_Lambart
+			portraits = {
+				army = {
+					large = GFX_Portrait_Britain_Generic_land_1
+					small = GFX_Portrait_Britain_Generic_land_1_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer cavalry_officer infantry_officer old_guard }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 4
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Rudolph_Lambart
+			portraits = {
+				army = {
+					large = GFX_portrait_AST_alexander_hore_ruthven
+					small = GFX_portrait_AST_alexander_hore_ruthven_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer cavalry_officer infantry_officer old_guard }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 4
+				logistics_skill = 2
+			}
+		}
+	}
+	ENG_100664498 = {
+		name = Neville_Chamberlain
+		portraits = {
+			civilian = {
+				small = GFX_idea_ENG_neville_chamberlain
+			}
+		}
+		advisor = {
+			traits = { genial_anti_revolutionary }
+			slot = political_advisor
+			idea_token = i_100664498
+			cost = 150
+		}
+	}
+	ENG_100665856 = {
+		name = David_Beatty
+		portraits = {
+			navy = {
+				large = GFX_SAF_guy_halifax
+				small = GFX_SAF_guy_halifax_small
+			}
+		}
+		navy_leader = {
+			traits = { cuts_corners gunnery_expert media_personality }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 5
+		}
+	}
+	ENG_100667187 = {
+		name = George_Barnes
+		portraits = {
+			civilian = {
+				small = GFX_portrait_GEO_noe_zhordania_small
+			}
+		}
+		advisor = {
+			traits = { liberal_journalist }
+			slot = political_advisor
+			idea_token = i_100667187
+			cost = 150
+		}
+	}
+	ENG_100668327 = {
+		name = ecchi_T_E_Lawrence
+		portraits = {
+			army = {
+				large = GFX_Portrait_Britain_Generic_land_5
+				small = GFX_Portrait_Britain_Generic_land_5_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer desert_fox organizer }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 1
+			planning_skill = 5
+			logistics_skill = 2
+		}
+		advisor = {
+			traits = { mass_assault_expert }
+			slot = political_advisor
+			idea_token = i_100668327
+			cost = 150
+		}
+	}
+	ENG_100670865 = {
+		name = Winston_Churchill
+		portraits = {
+			civilian = {
+				small = GFX_idea_ENG_winston_churchill
+			}
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_100670865
+			cost = 150
+		}
+	}
+	ENG_117440561 = {
+		name = Harcourt_FitzMaurice
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_2
+			}
+		}
+		advisor = {
+			traits = { conservative_grandee }
+			slot = political_advisor
+			idea_token = i_117440561
+			cost = 150
+		}
+	}
+	ENG_117440928 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Watkin_Amherst
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Watkin_Amherst
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+		}
+	}
+	ENG_117443151 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Nigel_Hoare
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_117443151
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Nigel_Hoare
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_117443151
+				cost = 150
+			}
+		}
+	}
+	ENG_117443172 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Bertrand_Russell
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+			advisor = {
+				traits = { editor }
+				slot = political_advisor
+				idea_token = i_117443172
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Bertrand_Russell
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_5
+				}
+			}
+			advisor = {
+				traits = { editor }
+				slot = political_advisor
+				idea_token = i_117443172
+				cost = 150
+			}
+		}
+	}
+	ENG_117444701 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Charles_Madden
+			portraits = {
+				navy = {
+					large = GFX_portrait_CAN_ht_bailliegrohman
+					small = GFX_portrait_CAN_ht_bailliegrohman_small
+				}
+			}
+			navy_leader = {
+				traits = { craven spotter }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 2
+				maneuvering_skill = 2
+				coordination_skill = 5
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Charles_Madden
+			portraits = {
+				navy = {
+					large = GFX_portrait_AST_john_crace
+					small = GFX_portrait_AST_john_crace_small
+				}
+			}
+			navy_leader = {
+				traits = { craven spotter }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 2
+				maneuvering_skill = 2
+				coordination_skill = 5
+			}
+		}
+	}
+	ENG_117445263 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Matthew_Waterlow
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Matthew_Waterlow
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+		}
+	}
+	ENG_117446856 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = George_Milne
+			portraits = {
+				army = {
+					large = GFX_CAN_bert_hoffmeister
+					small = GFX_CAN_bert_hoffmeister_small
+				}
+			}
+			field_marshal = {
+				traits = { armor_officer engineer_officer infantry_officer trait_cautious }
+				skill = 4
+				attack_skill = 5
+				defense_skill = 2
+				planning_skill = 5
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = George_Milne
+			portraits = {
+				army = {
+					large = GFX_portrait_AST_herbert_lloyd
+					small = GFX_portrait_AST_herbert_lloyd_small
+				}
+			}
+			field_marshal = {
+				traits = { armor_officer engineer_officer infantry_officer trait_cautious }
+				skill = 4
+				attack_skill = 5
+				defense_skill = 2
+				planning_skill = 5
+				logistics_skill = 3
+			}
+		}
+	}
+	ENG_134217758 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Austen_Loyd-Lindsay
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_134217758
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Austen_Loyd-Lindsay
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_134217758
+				cost = 150
+			}
+		}
+	}
+	ENG_134222614 = {
+		name = John_Jellicoe
+		portraits = {
+			navy = {
+				large = GFX_CAN_james_prentice
+				small = GFX_CAN_james_prentice_small
+			}
+			civilian = {
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer craven media_personality spotter }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 4
+		}
+		advisor = {
+			traits = { mobile_warfare_expert }
+			slot = political_advisor
+			idea_token = i_134222614
+			cost = 150
+		}
+	}
+	ENG_134223583 = {
+		name = ecchi_Roald_ecchi_Amundsen
+		portraits = {
+			army = {
+				large = GFX_portrait_Finland_Generic_land_1
+				small = GFX_portrait_Finland_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer naval_invader organizer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	ENG_134224354 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = David_Ennis
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Britain_Generic_navy_3
+					small = GFX_Portrait_Britain_Generic_navy_3_small
+				}
+			}
+			navy_leader = {
+				traits = { chief_engineer gunnery_expert }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 4
+				maneuvering_skill = 2
+				coordination_skill = 4
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = David_Ennis
+			portraits = {
+				navy = {
+					large = GFX_portrait_AST_joseph_burnett
+					small = GFX_portrait_AST_joseph_burnett_small
+				}
+			}
+			navy_leader = {
+				traits = { chief_engineer gunnery_expert }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 4
+				maneuvering_skill = 2
+				coordination_skill = 4
+			}
+		}
+	}
+	ENG_150994964 = {
+		name = ecchi_J_R_R_ecchi_Tolkien
+		portraits = {
+			army = {
+				large = GFX_Portrait_Britain_Generic_land_7
+				small = GFX_Portrait_Britain_Generic_land_7_small
+			}
+		}
+		corps_commander = {
+			traits = { inflexible_strategist naval_invader trait_cautious }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	ENG_150995194 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Bruce_Torrington
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+			advisor = {
+				traits = { great_war_hero }
+				slot = political_advisor
+				idea_token = i_150995194
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Bruce_Torrington
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+			advisor = {
+				traits = { great_war_hero }
+				slot = political_advisor
+				idea_token = i_150995194
+				cost = 150
+			}
+		}
+	}
+	ENG_150996260 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Douglas_Haig
+			portraits = {
+				army = {
+					large = GFX_AST_iven_mackay
+					small = GFX_AST_iven_mackay_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer career_officer organizer politically_connected }
+				skill = 5
+				attack_skill = 5
+				defense_skill = 3
+				planning_skill = 7
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Douglas_Haig
+			portraits = {
+				army = {
+					large = GFX_portrait_AST_iven_mackay
+					small = GFX_portrait_AST_iven_mackay_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer career_officer organizer politically_connected }
+				skill = 5
+				attack_skill = 5
+				defense_skill = 3
+				planning_skill = 7
+				logistics_skill = 3
+			}
+		}
+	}
+	ENG_150999817 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Aylmer_Falmouth
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_150999817
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Aylmer_Falmouth
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_150999817
+				cost = 150
+			}
+		}
+	}
+	ENG_150999953 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Jack_Hill
+			portraits = {
+				army = {
+					large = GFX_Portrait_Britain_Generic_land_6
+					small = GFX_Portrait_Britain_Generic_land_6_small
+				}
+			}
+			corps_commander = {
+				traits = { desert_fox harsh_leader }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 3
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Jack_Hill
+			portraits = {
+				army = {
+					large = GFX_portrait_AST_frank_berryman
+					small = GFX_portrait_AST_frank_berryman_small
+				}
+			}
+			corps_commander = {
+				traits = { desert_fox harsh_leader }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 3
+				logistics_skill = 1
+			}
+		}
+	}
+	ENG_151000634 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "By Blood Alone" } }
+			name = Aylmer_Newport
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_151000634
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "By Blood Alone" }
+			name = Aylmer_Newport
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SWI_enrico_celio_small
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_151000634
+				cost = 150
+			}
+		}
+	}
+	ENG_151001843 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Lewis_Young
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Lewis_Young
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+		}
+	}
+	ENG_151001877 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Hubert_de_la_Poer_Gough
+			portraits = {
+				army = {
+					large = GFX_AST_alan_vasey
+					small = GFX_AST_alan_vasey_small
+				}
+				civilian = {
+				}
+			}
+			corps_commander = {
+				traits = { trait_reckless war_hero }
+				skill = 2
+				attack_skill = 3
+				defense_skill = 1
+				planning_skill = 3
+				logistics_skill = 1
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_151001877
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Hubert_de_la_Poer_Gough
+			portraits = {
+				army = {
+					large = GFX_portrait_AST_alan_vasey
+					small = GFX_portrait_AST_alan_vasey_small
+				}
+				civilian = {
+				}
+			}
+			corps_commander = {
+				traits = { trait_reckless war_hero }
+				skill = 2
+				attack_skill = 3
+				defense_skill = 1
+				planning_skill = 3
+				logistics_skill = 1
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_151001877
+				cost = 150
+			}
+		}
+	}
+	ENG_151001891 = {
+		name = Arthur_of_Saxe-Coburg-Gotha
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_9
+				small = GFX_portrait_europe_generic_land_9_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	ENG_151001904 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Sutherland_Keppel
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+			advisor = {
+				traits = { headstrong }
+				slot = political_advisor
+				idea_token = i_151001904
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Sutherland_Keppel
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+			advisor = {
+				traits = { headstrong }
+				slot = political_advisor
+				idea_token = i_151001904
+				cost = 150
+			}
+		}
+	}
+	ENG_167779314 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = Arthur_Dimsdale
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = Arthur_Dimsdale
+			portraits = {
+				civilian = {
+					small = GFX_portrait_DEN_knud_kristensen_small
+				}
+			}
+		}
+	}
+	ENG_167779746 = {
+		name = Weetman_Baxter
+		portraits = {
+			civilian = {
+				small = GFX_idea_CAN_tim_buck
+			}
+		}
+	}
+	ENG_184554068 = {
+		name = ecchi_John_Maynard_ecchi_Keynes
+		portraits = {
+			civilian = {
+				small = GFX_idea_BEL_hubert_pierlot
+			}
+		}
+		advisor = {
+			traits = { permanent_revolutionary }
+			slot = political_advisor
+			idea_token = i_184554068
+			cost = 150
+		}
+	}
+	ENG_184556546 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Graveyard of Empires" } }
+			name = Timothy_Goldney
+			portraits = {
+				army = {
+					large = GFX_CAN_bert_hoffmeister
+					small = GFX_CAN_bert_hoffmeister_small
+				}
+			}
+			corps_commander = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Graveyard of Empires" }
+			name = Timothy_Goldney
+			portraits = {
+				army = {
+					large = GFX_portrait_RAJ_montagu_stopford
+					small = GFX_portrait_RAJ_montagu_stopford_small
+				}
+			}
+			corps_commander = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+	}
+	ENG_184556852 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Gregory_Caversham
+			portraits = {
+				army = {
+					large = GFX_Portrait_Britain_Generic_land_4
+					small = GFX_Portrait_Britain_Generic_land_4_small
+				}
+			}
+			field_marshal = {
+				traits = { defensive_doctrine infantry_officer }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 4
+				planning_skill = 1
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Gregory_Caversham
+			portraits = {
+				army = {
+					large = GFX_portrait_AST_stanley_savige
+					small = GFX_portrait_AST_stanley_savige_small
+				}
+			}
+			field_marshal = {
+				traits = { defensive_doctrine infantry_officer }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 4
+				planning_skill = 1
+				logistics_skill = 3
+			}
+		}
+	}
+	ENG_201332589 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Arthur_ecchi_Windsor
+			portraits = {
+				army = {
+					large = GFX_Portrait_Britain_Generic_land_6
+					small = GFX_Portrait_Britain_Generic_land_6_small
+				}
+			}
+			corps_commander = {
+				traits = { trait_reckless }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Arthur_ecchi_Windsor
+			portraits = {
+				army = {
+					large = GFX_portrait_AST_kenneth_eather
+					small = GFX_portrait_AST_kenneth_eather_small
+				}
+			}
+			corps_commander = {
+				traits = { trait_reckless }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+	}
+	ENG_234885831 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "By Blood Alone" } }
+			name = Nigel_Stanger
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "By Blood Alone" }
+			name = Nigel_Stanger
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SWI_robert_eibel_small
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,36 @@
+state = {
+	id = 639
+	name = "STATE_639"
+	manpower = 1156645
+	resources = {
+		aluminium = 10
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = COL
+		victory_points = {
+			10823 3
+		}
+		victory_points = {
+			10879 3
+		}
+		victory_points = {
+			10912 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 0
+			10912 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = COL
+	}
+
+	provinces = {
+		1981 5317 7915 8050 10736 10767 10823 10849 10879 10912 13362 
+	}
+}

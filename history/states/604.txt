@@ -1,0 +1,42 @@
+state = {
+	id = 604
+	name = "STATE_604"
+	manpower = 514833
+	resources = {
+		steel = 2
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = SOV
+		victory_points = {
+			52 1
+		}
+		victory_points = {
+			3187 2
+		}
+		victory_points = {
+			6186 1
+		}
+		victory_points = {
+			9100 3
+		}
+		victory_points = {
+			9176 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 1
+			3061 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = SOV
+	}
+
+	provinces = {
+		52 139 3050 3060 3061 3133 3187 6052 6082 6150 6153 6186 9100 9105 9150 9176 9206 11046 11056 11156 11162 
+	}
+}

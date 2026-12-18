@@ -1,0 +1,36 @@
+state = {
+	id = 490
+	name = "STATE_490"
+	manpower = 1092601
+
+	state_category = megalopolis
+
+	history = {
+		owner = TUR
+		victory_points = {
+			3714 2
+		}
+		victory_points = {
+			9932 2
+		}
+		victory_points = {
+			11881 3
+		}
+		victory_points = {
+			11894 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			9932 = {
+				naval_base = 5
+			}
+		}
+		add_core_of = TUR
+	}
+
+	provinces = {
+		975 3714 3965 3979 6976 9886 9932 11753 11881 11894 
+	}
+}

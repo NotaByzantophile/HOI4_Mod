@@ -1,0 +1,36 @@
+state = {
+	id = 302
+	name = "STATE_302"
+	manpower = 4526698
+	resources = {
+		rubber = 33
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = ROC
+		victory_points = {
+			3651 3
+		}
+		victory_points = {
+			7122 2
+		}
+		victory_points = {
+			10182 3
+		}
+		victory_points = {
+			12090 7
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = ROC
+	}
+
+	provinces = {
+		1014 1142 3651 4147 7122 10182 12090 
+	}
+}

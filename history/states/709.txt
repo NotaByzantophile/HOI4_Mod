@@ -1,0 +1,37 @@
+state = {
+	id = 709
+	name = "STATE_709"
+	manpower = 1905702
+
+	state_category = metropolis
+
+	history = {
+		owner = LIT
+		victory_points = {
+			530 15
+		}
+		victory_points = {
+			6296 1
+		}
+		victory_points = {
+			6314 1
+		}
+		victory_points = {
+			6360 1
+		}
+		victory_points = {
+			9357 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			air_base = 5
+		}
+		add_core_of = LIT
+	}
+
+	provinces = {
+		327 530 3337 3354 6229 6296 6314 6360 6376 9246 9357 9374 9404 9438 9483 9499 9731 11226 11498 
+	}
+}

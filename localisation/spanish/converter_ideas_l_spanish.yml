@@ -1,0 +1,5 @@
+﻿l_spanish:
+ ALB_Ibrahim_Toptani:0 "Rey Ibrahim Toptani"
+ ALB_Ibrahim_Toptani_desc:0 "Reunida en torno al Rey de [ALB.GetName] y las tierras [ALB.GetAdjective]s, la nación [ALB.GetAdjective] está unida y orgullosa de su legado imperial."
+ MEX_Rudolf_ecchi_von_Habsburg_Lothringen:0 "Rey Rudolf Feng Habsburg Lorraine"
+ MEX_Rudolf_ecchi_von_Habsburg_Lothringen_desc:0 "Reunida en torno al Rey de [MEX.GetName] y las tierras [MEX.GetAdjective]s, la nación [MEX.GetAdjective] está unida y orgullosa de su legado imperial."

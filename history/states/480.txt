@@ -1,0 +1,35 @@
+state = {
+	id = 480
+	name = "STATE_480"
+	manpower = 861708
+	resources = {
+		coal = 54
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = ROC
+		victory_points = {
+			1846 3
+		}
+		victory_points = {
+			10594 3
+		}
+		victory_points = {
+			10930 1
+		}
+		victory_points = {
+			13209 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+	}
+
+	provinces = {
+		1846 5221 10594 10930 12986 13209 
+	}
+}

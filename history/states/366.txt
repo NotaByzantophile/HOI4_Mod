@@ -1,0 +1,36 @@
+state = {
+	id = 366
+	name = "STATE_366"
+	manpower = 2542304
+	resources = {
+		coal = 139
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = PRE
+		victory_points = {
+			9456 5
+		}
+		victory_points = {
+			9560 2
+		}
+		victory_points = {
+			11359 1
+		}
+		victory_points = {
+			11545 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 0
+		}
+		add_core_of = PRE
+	}
+
+	provinces = {
+		538 3522 6441 6487 6501 6582 9456 9560 11359 11545 
+	}
+}

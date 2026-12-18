@@ -1,0 +1,32 @@
+state = {
+	id = 598
+	name = "STATE_598"
+	manpower = 6308178
+
+	state_category = metropolis
+
+	history = {
+		owner = COL
+		victory_points = {
+			1944 1
+		}
+		victory_points = {
+			2052 1
+		}
+		victory_points = {
+			10855 4
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			1944 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		1944 1997 2052 4526 5088 10855 12772 
+	}
+}

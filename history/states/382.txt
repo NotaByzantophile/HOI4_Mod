@@ -1,0 +1,41 @@
+state = {
+	id = 382
+	name = "STATE_382"
+	manpower = 3768432
+	resources = {
+		oil = 16
+		steel = 14
+		tungsten = 156
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = ENG
+		victory_points = {
+			3369 7
+		}
+		victory_points = {
+			6378 3
+		}
+		victory_points = {
+			6526 1
+		}
+		victory_points = {
+			11406 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			6526 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = ENG
+	}
+
+	provinces = {
+		540 3369 3422 3463 6351 6378 6526 9484 9562 11406 11471 
+	}
+}

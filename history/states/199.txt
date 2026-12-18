@@ -1,0 +1,37 @@
+state = {
+	id = 199
+	name = "STATE_199"
+	manpower = 5595067
+	resources = {
+		aluminium = 1417
+		oil = 3
+		rubber = 66
+		steel = 47
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = ENG
+		victory_points = {
+			4957 2
+		}
+		victory_points = {
+			8008 6
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 0
+			dockyard = 1
+			12747 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = ENG
+	}
+
+	provinces = {
+		4957 5039 8008 12747 12858 
+	}
+}

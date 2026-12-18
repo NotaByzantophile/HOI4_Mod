@@ -1,0 +1,38 @@
+state = {
+	id = 176
+	name = "STATE_176"
+	manpower = 10037882
+	resources = {
+		coal = 120
+		steel = 29
+	}
+
+	state_category = vic3_industrial_20
+
+	history = {
+		owner = BEL
+		victory_points = {
+			3516 3
+		}
+		victory_points = {
+			9444 4
+		}
+		victory_points = {
+			11519 4
+		}
+		victory_points = {
+			13375 9
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 7
+			arms_factory = 1
+			air_base = 1
+		}
+		add_core_of = BEL
+	}
+
+	provinces = {
+		3516 6537 6583 9418 9444 9536 11407 11519 13081 13375 
+	}
+}

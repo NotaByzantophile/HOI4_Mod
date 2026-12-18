@@ -1,0 +1,32 @@
+state = {
+	id = 576
+	name = "STATE_576"
+	manpower = 3172023
+
+	state_category = metropolis
+
+	history = {
+		owner = BRA
+		victory_points = {
+			2195 4
+		}
+		victory_points = {
+			2209 2
+		}
+		victory_points = {
+			8203 1
+		}
+		victory_points = {
+			10973 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+		}
+	}
+
+	provinces = {
+		2195 2209 5165 8203 10973 12922 12943 
+	}
+}

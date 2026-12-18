@@ -1,0 +1,40 @@
+state = {
+	id = 449
+	name = "STATE_449"
+	manpower = 1435371
+	resources = {
+		coal = 1
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = TUR
+		victory_points = {
+			657 2
+		}
+		victory_points = {
+			687 4
+		}
+		victory_points = {
+			9614 2
+		}
+		victory_points = {
+			11597 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			dockyard = 1
+			657 = {
+				naval_base = 5
+			}
+		}
+		add_core_of = TUR
+	}
+
+	provinces = {
+		657 687 3076 9614 9635 11597 
+	}
+}

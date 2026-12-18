@@ -1,0 +1,207 @@
+characters = {
+	LIT_184554115 = {
+		name = Konstantinas_Z_iaurusis
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	LIT_100663346 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Arunas_BelkeviC_ius
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Arunas_BelkeviC_ius
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+		}
+	}
+	LIT_117441129 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Juozapas_S_voinickis
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_117441129
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Juozapas_S_voinickis
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_117441129
+				cost = 150
+			}
+		}
+	}
+	LIT_134220033 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Arunas_Landsbergis
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Arunas_Landsbergis
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+		}
+	}
+	LIT_134222332 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Vilhelmas_S_voinickis
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_134222332
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Vilhelmas_S_voinickis
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_134222332
+				cost = 150
+			}
+		}
+	}
+	LIT_150998872 = {
+		name = Antanas_Buga
+		portraits = {
+			army = {
+				large = GFX_portrait_Finland_Generic_land_5
+				small = GFX_portrait_Finland_Generic_land_5_small
+			}
+		}
+		corps_commander = {
+			traits = { ranger trait_cautious }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	LIT_151002030 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Jonas_BoguS_as
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Jonas_BoguS_as
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+		}
+	}
+	LIT_184550188 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Viktoras_Zemaitis
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Viktoras_Zemaitis
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+		}
+	}
+	LIT_184551761 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Vytautas_Ciurlionis
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_184551761
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Vytautas_Ciurlionis
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_184551761
+				cost = 150
+			}
+		}
+	}
+}

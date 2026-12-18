@@ -1,0 +1,32 @@
+state = {
+	id = 481
+	name = "STATE_481"
+	manpower = 1602040
+	resources = {
+		aluminium = 8
+		rubber = 6
+		steel = 2
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = POR
+		victory_points = {
+			12891 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			12891 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = POR
+	}
+
+	provinces = {
+		12891 
+	}
+}

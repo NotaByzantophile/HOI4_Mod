@@ -1,0 +1,738 @@
+characters = {
+	PRE_150995744 = {
+		name = Hasso_Treusch_von_Butlar
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MEK_christian_louis
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = {  }
+		}
+	}
+	PRE_16777488 = {
+		name = Reinhard_Scheer
+		portraits = {
+			navy = {
+				large = GFX_portrait_FIN_svante_sundman
+				small = GFX_portrait_FIN_svante_sundman_small
+			}
+			civilian = {
+			}
+		}
+		navy_leader = {
+			traits = { media_personality naval_lineage }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 4
+		}
+		advisor = {
+			traits = { submarine_specialist }
+			slot = political_advisor
+			idea_token = i_16777488
+			cost = 150
+		}
+	}
+	PRE_16777492 = {
+		name = Paul_von_Lettow-Vorbeck
+		portraits = {
+			army = {
+				large = GFX_portrait_ger_von_lettow_vorbeck
+				small = GFX_portrait_ger_von_lettow_vorbeck_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer infantry_officer organizer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 5
+			logistics_skill = 4
+		}
+		advisor = {
+			traits = { mastermind_code_cracker }
+			slot = political_advisor
+			idea_token = i_16777492
+			cost = 150
+		}
+	}
+	PRE_50331954 = {
+		name = Maximilian_von_Hessen-Kassel
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_2
+			}
+		}
+	}
+	PRE_50331961 = {
+		name = Ehrhard_Schmidt
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Germany_Generic_navy_3
+				small = GFX_Portrait_Germany_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = { craven spotter }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 5
+		}
+	}
+	PRE_50333174 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Adelbert_Schigard
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_50333174
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Adelbert_Schigard
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_50333174
+				cost = 150
+			}
+		}
+	}
+	PRE_50336329 = {
+		name = Philipp_Scheidemann
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_south_america_1
+			}
+		}
+		advisor = {
+			traits = { ideological_crusader }
+			slot = political_advisor
+			idea_token = i_50336329
+			cost = 150
+		}
+	}
+	PRE_50337004 = {
+		name = Erich_von_Falkenhayn
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_karl_lennart_oesch
+				small = GFX_portrait_FIN_karl_lennart_oesch_small
+			}
+			civilian = {
+			}
+		}
+		field_marshal = {
+			traits = { armor_officer engineer_officer fortress_buster infantry_officer organizer trickster }
+			skill = 6
+			attack_skill = 6
+			defense_skill = 3
+			planning_skill = 5
+			logistics_skill = 5
+		}
+		advisor = {
+			traits = { fortification_engineer }
+			slot = political_advisor
+			idea_token = i_50337004
+			cost = 150
+		}
+	}
+	PRE_50337064 = {
+		name = ecchi_pru_Friedrich_Sigismund_von_Hohenzollern
+		portraits = {
+			army = {
+				large = GFX_portrait_ger_hans_von_luck
+				small = GFX_portrait_ger_hans_von_luck_small
+			}
+		}
+		corps_commander = {
+			traits = { brilliant_strategist infantry_officer }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	PRE_67109062 = {
+		name = ecchi_pru_eitel_friedrich_von_Hohenzollern
+		portraits = {
+			army = {
+				large = GFX_portrait_PRE_eitel_friedrich
+				small = GFX_portrait_PRE_eitel_friedrich_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer cavalry_officer infantry_officer }
+			skill = 3
+			attack_skill = 5
+			defense_skill = 1
+			planning_skill = 4
+			logistics_skill = 2
+		}
+	}
+	PRE_67112615 = {
+		name = Hugo_Haase
+		portraits = {
+			civilian = {
+				small = GFX_portrait_lat_fricis_menders_small
+			}
+		}
+		advisor = {
+			traits = { great_war_hero }
+			slot = political_advisor
+			idea_token = i_67112615
+			cost = 150
+		}
+	}
+	PRE_67112688 = {
+		name = Eitel_Friedrich_von_Preussen
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_aksel_airo
+				small = GFX_portrait_FIN_aksel_airo_small
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer infantry_officer politically_connected }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	PRE_67112922 = {
+		name = Wilhelm_Cuno
+		portraits = {
+			civilian = {
+				small = GFX_portrait_uruguay_portrait_gabriel_terra_small
+			}
+		}
+		advisor = {
+			traits = { silent_workhorse }
+			slot = political_advisor
+			idea_token = i_67112922
+			cost = 150
+		}
+	}
+	PRE_67113476 = {
+		name = Gustav_Bauer
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_2
+			}
+		}
+		advisor = {
+			traits = { great_war_hero }
+			slot = political_advisor
+			idea_token = i_67113476
+			cost = 150
+		}
+	}
+	PRE_67116196 = {
+		name = ecchi_pru_Wilhelm_iv_von_Hohenzollern
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_wilhelm_iv
+				small = GFX_portrait_GER_wilhelm_iv_small
+			}
+		}
+		corps_commander = {
+			traits = { inflexible_strategist trait_reckless }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	PRE_83889798 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = ecchi_pru_Adalbert_von_Hohenzollern
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Germany_Generic_navy_2
+					small = GFX_Portrait_Germany_Generic_navy_2_small
+				}
+			}
+			navy_leader = {
+				traits = { chief_engineer craven }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 4
+				maneuvering_skill = 2
+				coordination_skill = 4
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = ecchi_pru_Adalbert_von_Hohenzollern
+			portraits = {
+				navy = {
+					large = GFX_portrait_NOR_prince_olav
+					small = GFX_portrait_NOR_prince_olav_small
+				}
+			}
+			navy_leader = {
+				traits = { chief_engineer craven }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 4
+				maneuvering_skill = 2
+				coordination_skill = 4
+			}
+		}
+	}
+	PRE_83890186 = {
+		name = ecchi_pru_Friedrich_Leopold_von_Hohenzollern
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_paavo_talvela
+				small = GFX_portrait_FIN_paavo_talvela_small
+			}
+		}
+		field_marshal = {
+			traits = { cavalry_officer logistics_wizard organizer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 3
+		}
+	}
+	PRE_83893323 = {
+		name = William_Balck
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_vilho_petter_nenonen
+				small = GFX_portrait_FIN_vilho_petter_nenonen_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer infantry_officer organizer }
+			skill = 6
+			attack_skill = 5
+			defense_skill = 5
+			planning_skill = 5
+			logistics_skill = 4
+		}
+	}
+	PRE_83893893 = {
+		name = Ulrich_von_Brockdorff-Rantzau
+		portraits = {
+			civilian = {
+				small = GFX_portrait_POL_rudiger_von_der_goltz_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_83893893
+			cost = 150
+		}
+	}
+	PRE_100663335 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = Ernst_von_Below
+			portraits = {
+				army = {
+					large = GFX_Portrait_Germany_Generic_land_1
+					small = GFX_Portrait_Germany_Generic_land_1_small
+				}
+			}
+			corps_commander = {
+				traits = { infantry_officer inflexible_strategist old_guard trait_cautious }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 4
+				planning_skill = 2
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = Ernst_von_Below
+			portraits = {
+				army = {
+					large = GFX_portrait_SWE_olof_thornell
+					small = GFX_portrait_SWE_olof_thornell_small
+				}
+			}
+			corps_commander = {
+				traits = { infantry_officer inflexible_strategist old_guard trait_cautious }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 4
+				planning_skill = 2
+				logistics_skill = 2
+			}
+		}
+	}
+	PRE_100664463 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = ecchi_pru_Heinrich_von_Hohenzollern
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Germany_Generic_navy_1
+					small = GFX_Portrait_Germany_Generic_navy_1_small
+				}
+			}
+			navy_leader = {
+				traits = { aviation_enthusiast chief_engineer gunnery_expert superior_tactician }
+				skill = 4
+				attack_skill = 2
+				defense_skill = 5
+				maneuvering_skill = 3
+				coordination_skill = 5
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = ecchi_pru_Heinrich_von_Hohenzollern
+			portraits = {
+				navy = {
+					large = GFX_portrait_DEN_frederik_ix
+					small = GFX_portrait_DEN_frederik_ix_small
+				}
+			}
+			navy_leader = {
+				traits = { aviation_enthusiast chief_engineer gunnery_expert superior_tactician }
+				skill = 4
+				attack_skill = 2
+				defense_skill = 5
+				maneuvering_skill = 3
+				coordination_skill = 5
+			}
+		}
+	}
+	PRE_100664545 = {
+		name = Friedrich_von_Bernhardi
+		portraits = {
+			army = {
+				large = GFX_portrait_MNT_blazo_dukanovic
+				small = GFX_portrait_MNT_blazo_dukanovic_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer career_officer harsh_leader }
+			skill = 4
+			attack_skill = 6
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+		}
+	}
+	PRE_100667050 = {
+		name = Philipp_Weckbecker
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_ruben_lagus
+				small = GFX_portrait_FIN_ruben_lagus_small
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	PRE_100669748 = {
+		name = Franz_von_Papen
+		portraits = {
+			civilian = {
+				small = GFX_idea_YUG_milan_grol
+			}
+		}
+		advisor = {
+			traits = { mastermind_code_cracker }
+			slot = political_advisor
+			idea_token = i_100669748
+			cost = 150
+		}
+	}
+	PRE_134221717 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Adelbert_GU_lich
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { resistance_banker }
+				slot = political_advisor
+				idea_token = i_134221717
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Adelbert_GU_lich
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_10
+				}
+			}
+			advisor = {
+				traits = { resistance_banker }
+				slot = political_advisor
+				idea_token = i_134221717
+				cost = 150
+			}
+		}
+	}
+	PRE_134222182 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Maximillian_von_Spee
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Germany_Generic_navy_3
+					small = GFX_Portrait_Germany_Generic_navy_3_small
+				}
+			}
+			navy_leader = {
+				traits = { bold seawolf }
+				skill = 2
+				attack_skill = 4
+				defense_skill = 1
+				maneuvering_skill = 2
+				coordination_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Maximillian_von_Spee
+			portraits = {
+				navy = {
+					large = GFX_portrait_Germany_generic_navy_5
+					small = GFX_portrait_Germany_generic_navy_5_small
+				}
+			}
+			navy_leader = {
+				traits = { bold seawolf }
+				skill = 2
+				attack_skill = 4
+				defense_skill = 1
+				maneuvering_skill = 2
+				coordination_skill = 2
+			}
+		}
+	}
+	PRE_134225069 = {
+		name = Erich_Ludendorff
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_erik_heinrichs
+				small = GFX_portrait_FIN_erik_heinrichs_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer organizer politically_connected }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 4
+			logistics_skill = 5
+		}
+		advisor = {
+			traits = { military_theorist }
+			slot = political_advisor
+			idea_token = i_134225069
+			cost = 150
+		}
+	}
+	PRE_150998183 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Ludwig_von_Reuter
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Germany_Generic_navy_2
+					small = GFX_Portrait_Germany_Generic_navy_2_small
+				}
+			}
+			navy_leader = {
+				traits = { bold chief_engineer craven gunnery_expert }
+				skill = 4
+				attack_skill = 3
+				defense_skill = 4
+				maneuvering_skill = 2
+				coordination_skill = 5
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Ludwig_von_Reuter
+			portraits = {
+				navy = {
+					large = GFX_portrait_Germany_generic_navy_4
+					small = GFX_portrait_Germany_generic_navy_4_small
+				}
+			}
+			navy_leader = {
+				traits = { bold chief_engineer craven gunnery_expert }
+				skill = 4
+				attack_skill = 3
+				defense_skill = 4
+				maneuvering_skill = 2
+				coordination_skill = 5
+			}
+		}
+	}
+	PRE_150998739 = {
+		name = Georg_Cropp
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_1
+			}
+		}
+	}
+	PRE_151002196 = {
+		name = Richard_von_Conta
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_woldemar_hagglund
+				small = GFX_portrait_FIN_woldemar_hagglund_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer infantry_officer inflexible_strategist }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	PRE_151002297 = {
+		name = Helmuth_Woehlert
+		portraits = {
+			civilian = {
+				small = GFX_portrait_Vladko_Macek_small
+			}
+		}
+		advisor = {
+			traits = { grand_fleet_proponent }
+			slot = political_advisor
+			idea_token = i_151002297
+			cost = 150
+		}
+	}
+	PRE_167778038 = {
+		name = August_von_Radowitz
+		portraits = {
+			civilian = {
+				small = GFX_portrait_POL_tadeusz_bielecki_small
+			}
+		}
+	}
+	PRE_167778808 = {
+		name = Johannes_Bell
+		portraits = {
+			civilian = {
+				small = GFX_NZL_john_ormond_small
+			}
+		}
+		advisor = {
+			traits = { reluctant_interventionist }
+			slot = political_advisor
+			idea_token = i_167778808
+			cost = 150
+		}
+	}
+	PRE_167779606 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Heinrich_Bruning
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_167779606
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Heinrich_Bruning
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_167779606
+				cost = 150
+			}
+		}
+	}
+	PRE_184556035 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Jurgen_Pax
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_184556035
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Jurgen_Pax
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_184556035
+				cost = 150
+			}
+		}
+	}
+}

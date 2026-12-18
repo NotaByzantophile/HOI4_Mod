@@ -1,0 +1,36 @@
+state = {
+	id = 508
+	name = "STATE_508"
+	manpower = 656971
+	resources = {
+		oil = 66
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = USA
+		victory_points = {
+			1618 3
+		}
+		victory_points = {
+			5103 1
+		}
+		victory_points = {
+			6803 1
+		}
+		victory_points = {
+			7945 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = USA
+	}
+
+	provinces = {
+		1618 1806 2043 4919 5103 6803 7762 7904 7945 8025 9822 10702 10798 11743 11802 12624 
+	}
+}

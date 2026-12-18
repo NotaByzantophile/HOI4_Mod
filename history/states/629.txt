@@ -1,0 +1,45 @@
+state = {
+	id = 629
+	name = "STATE_629"
+	manpower = 628034
+	resources = {
+		chromium = 51
+		coal = 1
+		oil = 1
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = ALB
+		victory_points = {
+			9780 2
+		}
+		victory_points = {
+			9875 15
+		}
+		victory_points = {
+			11767 3
+		}
+		victory_points = {
+			13235 1
+		}
+		victory_points = {
+			13255 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			13255 = {
+				naval_base = 1
+			}
+			air_base = 5
+		}
+		add_core_of = ALB
+	}
+
+	provinces = {
+		914 3448 3884 3896 6900 9780 9875 9914 11762 11767 13234 13235 13255 
+	}
+}

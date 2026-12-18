@@ -1,0 +1,123 @@
+# Naval OOB
+units = {
+	fleet = {
+		name = "1. Battle Squadron"
+		naval_base = 4062
+		task_force = {
+			name = "1. Battle Squadron"
+			location = 4062
+			ship = { name = "Battleship 1" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = RAJ  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 2" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = RAJ  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 3" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = RAJ  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 4" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = RAJ  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 1" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 2" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 3" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 4" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 5" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 6" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 7" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 8" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 9" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 10" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 11" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 12" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 13" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 14" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 15" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 16" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 17" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 18" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 19" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 20" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 21" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 22" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 23" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 24" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+		}
+	}
+	fleet = {
+		name = "2. Battle Squadron"
+		naval_base = 4062
+		task_force = {
+			name = "2. Battle Squadron"
+			location = 4062
+			ship = { name = "Battleship 5" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = RAJ  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 6" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = RAJ  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 7" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = RAJ  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 8" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = RAJ  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 25" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 26" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 27" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 28" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 29" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 30" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 31" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 32" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 33" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 34" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 35" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 36" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 37" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 38" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 39" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 40" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 1" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = RAJ  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 2" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = RAJ  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 3" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = RAJ  version_name = "Early Destroyer" } } }
+			ship = { name = "Light Cruiser 41" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 4" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = RAJ  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 5" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = RAJ  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 6" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = RAJ  version_name = "Early Destroyer" } } }
+			ship = { name = "Light Cruiser 42" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = RAJ  version_name = "1936 Light Cruiser" } } }
+		}
+	}
+	fleet = {
+		name = "1. Escort Group"
+		naval_base = 4062
+		task_force = {
+			name = "1. Escort Group"
+			location = 4062
+			ship = { name = "Destroyer 7" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = RAJ  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 8" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = RAJ  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 9" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = RAJ  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 10" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = RAJ  version_name = "Early Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "1. Submarine Flotilla"
+		naval_base = 4062
+		task_force = {
+			name = "1. Submarine Flotilla"
+			location = 4062
+			ship = { name = "Submarine 1" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 2" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 3" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 4" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 5" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 6" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 7" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 8" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 9" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 10" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+		}
+	}
+	fleet = {
+		name = "2. Submarine Flotilla"
+		naval_base = 4062
+		task_force = {
+			name = "2. Submarine Flotilla"
+			location = 4062
+			ship = { name = "Submarine 11" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 12" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 13" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 14" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 15" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 16" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 17" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 18" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 19" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 20" definition = submarine equipment = { ship_hull_submarine_1 = {  amount = 1  owner = RAJ  version_name = "Early Submarine" } } }
+		}
+	}
+}

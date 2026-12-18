@@ -1,0 +1,19 @@
+# Naval OOB
+units = {
+	fleet = {
+		name = "1. Escort Group"
+		naval_base = 6446
+		task_force = {
+			name = "1. Escort Group"
+			location = 6446
+			ship = { name = "Light Cruiser 1" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = BEL  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 2" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = BEL  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 1" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = BEL  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 2" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = BEL  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 3" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = BEL  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 3" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = BEL  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 4" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = BEL  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 5" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = BEL  version_name = "1936 Destroyer" } } }
+		}
+	}
+}

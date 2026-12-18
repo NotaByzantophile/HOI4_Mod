@@ -1,0 +1,144 @@
+characters = {
+	VEN_16777509 = {
+		name = Cipriano_Esteves
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_South_America_Generic_3
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	VEN_83887146 = {
+		name = Manuel_Michelena
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+	}
+	VEN_100667015 = {
+		name = Tirso_DI_ez
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+	}
+	VEN_117444288 = {
+		name = Julian_2_de_las_Casas
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_1
+				small = GFX_Portrait_South_America_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	VEN_117444907 = {
+		name = Mateo_Lameda
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_117444907
+			cost = 150
+		}
+	}
+	VEN_134218431 = {
+		name = Eleazar_Lopez
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { resistance_banker }
+			slot = political_advisor
+			idea_token = i_134218431
+			cost = 150
+		}
+	}
+	VEN_134221534 = {
+		name = Santos_Colina
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+	}
+	VEN_150998684 = {
+		name = Julian_2_Hurtado
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+	}
+	VEN_167773734 = {
+		name = Antonio_Aranguren
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { education_reformer }
+			slot = political_advisor
+			idea_token = i_167773734
+			cost = 150
+		}
+	}
+	VEN_167776646 = {
+		name = Felix_Galavis
+		portraits = {
+			army = {
+				large = GFX_portrait_south_america_generic_land_10
+				small = GFX_portrait_south_america_generic_land_10_small
+			}
+		}
+		corps_commander = {
+			traits = { harsh_leader infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	VEN_201333530 = {
+		name = Tadeo_Andrade
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_201333530
+			cost = 150
+		}
+	}
+	VEN_218109673 = {
+		name = Ezequiel_Yepes
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+	}
+}

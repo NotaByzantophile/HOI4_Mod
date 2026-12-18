@@ -1,0 +1,38 @@
+state = {
+	id = 140
+	name = "STATE_140"
+	manpower = 3990178
+	resources = {
+		oil = 2
+		steel = 29
+	}
+
+	state_category = vic3_industrial_20
+
+	history = {
+		owner = CAN
+		victory_points = {
+			4872 6
+		}
+		victory_points = {
+			7185 2
+		}
+		victory_points = {
+			12688 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 8
+			arms_factory = 0
+			dockyard = 1
+			7185 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = CAN
+	}
+
+	provinces = {
+		1848 1873 3721 4218 4426 4790 4872 5119 5239 6728 7185 7782 9615 10585 10605 12145 12636 12688 
+	}
+}

@@ -1,0 +1,200 @@
+characters = {
+	LAT_83889360 = {
+		name = Mark_Petrevics
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_16
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	LAT_16777446 = {
+		name = Mihails_HA_ns
+		portraits = {
+			army = {
+				large = GFX_portrait_Finland_Generic_land_6
+				small = GFX_portrait_Finland_Generic_land_6_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer brilliant_strategist ranger }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	LAT_33558220 = {
+		name = Hermanis_von_Stamm
+		portraits = {
+			navy = {
+				large = GFX_portrait_Finland_Generic_navy_2
+				small = GFX_portrait_Finland_Generic_navy_2_small
+			}
+			civilian = {
+			}
+		}
+		navy_leader = {
+			traits = { old_guard_navy }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor = {
+			traits = { grand_fleet_proponent }
+			slot = political_advisor
+			idea_token = i_33558220
+			cost = 150
+		}
+	}
+	LAT_50331745 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Rihards_Kviesis
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_50331745
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Rihards_Kviesis
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_50331745
+				cost = 150
+			}
+		}
+	}
+	LAT_134222868 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Heinrihs_Petrevics
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Heinrihs_Petrevics
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+		}
+	}
+	LAT_151000931 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Johans_Strods
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Johans_Strods
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+		}
+	}
+	LAT_167779601 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Brunis_von_Mengden
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Brunis_von_Mengden
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_13
+				}
+			}
+		}
+	}
+	LAT_184555439 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Roberts_Tontegode
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_184555439
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Roberts_Tontegode
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_5
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_184555439
+				cost = 150
+			}
+		}
+	}
+	LAT_201329931 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Emils_KalE_js
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Emils_KalE_js
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+		}
+	}
+}

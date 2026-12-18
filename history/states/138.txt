@@ -1,0 +1,40 @@
+state = {
+	id = 138
+	name = "STATE_138"
+	manpower = 15497541
+	resources = {
+		coal = 5
+		oil = 28
+		steel = 28
+	}
+
+	state_category = vic3_industrial_30
+
+	history = {
+		owner = JAP
+		victory_points = {
+			1051 4
+		}
+		victory_points = {
+			7072 11
+		}
+		victory_points = {
+			7113 4
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 8
+			arms_factory = 1
+			dockyard = 2
+			1133 = {
+				naval_base = 10
+			}
+			air_base = 1
+		}
+		add_core_of = JAP
+	}
+
+	provinces = {
+		1051 1133 7072 7113 12031 
+	}
+}

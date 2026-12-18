@@ -1,0 +1,39 @@
+state = {
+	id = 85
+	name = "STATE_85"
+	manpower = 16298418
+	resources = {
+		coal = 135
+		steel = 264
+		tungsten = 85
+	}
+
+	state_category = vic3_industrial_30
+
+	history = {
+		owner = AUS
+		victory_points = {
+			445 5
+		}
+		victory_points = {
+			6592 3
+		}
+		victory_points = {
+			9541 4
+		}
+		victory_points = {
+			11542 10
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 13
+			arms_factory = 5
+			air_base = 1
+		}
+		add_core_of = AUS
+	}
+
+	provinces = {
+		424 445 469 494 543 583 3418 3462 3553 3585 5283 6418 6440 6470 6592 7857 9414 9421 9429 9541 9555 9569 11401 11414 11432 11525 11542 11556 
+	}
+}

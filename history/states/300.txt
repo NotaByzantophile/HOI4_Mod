@@ -1,0 +1,31 @@
+state = {
+	id = 300
+	name = "STATE_300"
+	manpower = 2960042
+	resources = {
+		oil = 3
+		rubber = 87
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = FRA
+		victory_points = {
+			1891 6
+		}
+		victory_points = {
+			12817 4
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 0
+			arms_factory = 0
+			air_base = 1
+		}
+	}
+
+	provinces = {
+		1891 1932 12817 
+	}
+}

@@ -1,0 +1,34 @@
+state = {
+	id = 462
+	name = "STATE_462"
+	manpower = 617343
+	resources = {
+		oil = 29
+		steel = 4
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = ENG
+		victory_points = {
+			12960 4
+		}
+		victory_points = {
+			13292 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			13292 = {
+				naval_base = 6
+			}
+		}
+		add_core_of = ENG
+	}
+
+	provinces = {
+		10995 12960 13292 
+	}
+}

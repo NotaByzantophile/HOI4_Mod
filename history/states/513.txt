@@ -1,0 +1,38 @@
+state = {
+	id = 513
+	name = "STATE_513"
+	manpower = 2775182
+	resources = {
+		aluminium = 6
+		oil = 3
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = SAU
+		victory_points = {
+			7995 15
+		}
+		victory_points = {
+			10791 3
+		}
+		victory_points = {
+			12870 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			10791 = {
+				naval_base = 1
+			}
+			air_base = 5
+		}
+		add_core_of = SAU
+	}
+
+	provinces = {
+		4932 5024 5081 5093 7995 8004 8030 8060 8118 10791 10870 12727 12740 12768 12813 12870 
+	}
+}

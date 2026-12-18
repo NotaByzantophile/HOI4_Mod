@@ -1,0 +1,36 @@
+state = {
+	id = 540
+	name = "STATE_540"
+	manpower = 5443970
+	resources = {
+		steel = 4
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = SOV
+		victory_points = {
+			546 3
+		}
+		victory_points = {
+			6508 1
+		}
+		victory_points = {
+			9477 5
+		}
+		victory_points = {
+			11325 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = SOV
+	}
+
+	provinces = {
+		238 315 343 371 522 546 3225 3364 3480 3542 3568 6458 6508 6532 6565 6589 9396 9477 9506 9566 11229 11298 11325 11553 11557 
+	}
+}

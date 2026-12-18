@@ -1,0 +1,37 @@
+state = {
+	id = 638
+	name = "STATE_638"
+	manpower = 388228
+	resources = {
+		rubber = 1
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = CUB
+		victory_points = {
+			4600 1
+		}
+		victory_points = {
+			7622 15
+		}
+		victory_points = {
+			10498 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 0
+			4600 = {
+				naval_base = 1
+			}
+			air_base = 5
+		}
+		add_core_of = CUB
+	}
+
+	provinces = {
+		4600 7622 10498 
+	}
+}

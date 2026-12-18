@@ -1,0 +1,38 @@
+state = {
+	id = 254
+	name = "STATE_254"
+	manpower = 8242797
+	resources = {
+		oil = 87
+		rubber = 16
+		steel = 5
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = MEX
+		victory_points = {
+			4904 4
+		}
+		victory_points = {
+			4965 5
+		}
+		victory_points = {
+			12715 6
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 0
+			4904 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = MEX
+	}
+
+	provinces = {
+		4904 4965 12715 
+	}
+}

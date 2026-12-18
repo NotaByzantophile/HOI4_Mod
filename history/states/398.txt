@@ -1,0 +1,36 @@
+state = {
+	id = 398
+	name = "STATE_398"
+	manpower = 1875741
+	resources = {
+		coal = 123
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = PRE
+		victory_points = {
+			563 3
+		}
+		victory_points = {
+			3558 3
+		}
+		victory_points = {
+			9575 1
+		}
+		victory_points = {
+			11531 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = PRE
+	}
+
+	provinces = {
+		563 3423 3558 9575 11494 11531 11547 
+	}
+}

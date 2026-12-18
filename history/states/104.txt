@@ -1,0 +1,32 @@
+state = {
+	id = 104
+	name = "STATE_104"
+	manpower = 15647373
+	resources = {
+		oil = 127
+		rubber = 35
+		steel = 20
+	}
+
+	state_category = vic3_industrial_25
+
+	history = {
+		owner = COL
+		victory_points = {
+			2007 3
+		}
+		victory_points = {
+			5026 8
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 10
+			arms_factory = 3
+		}
+		add_core_of = COL
+	}
+
+	provinces = {
+		1887 2007 5026 10792 12729 12770 12825 
+	}
+}

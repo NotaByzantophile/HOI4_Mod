@@ -1,0 +1,15 @@
+############################################################################################################
+# AI rework: AI generals change armies without a reassignment delay (Vic3ToHoI4 blank mod, 2026-12-12).
+# Allowed by the user (2026-12-12: "Feel free to give the AI no reassignment delay"), the one exception to
+# "no AI bonuses". Black ICE gives its AI generals the same through a trait (reassignment_duration_factor -5.0);
+# its other AI-only modifiers (supply use, out of supply, bigger armies) are not taken.
+# reassignment_duration_factor: "Army reassignment duration", the en route time for a commander moved to another
+# army (modifiers_l_english.yml; vanilla 15 days, UNIT_LEADER_MODIFIER_COOLDOWN_ON_GROUP_CHANGE). -5.0 cancels
+# any positive trait (war hero +0.5, +1.0) as well. Every country gets the modifier weekly; it applies only while
+# the country is AI-run, so a player who takes over a country never has it.
+############################################################################################################
+
+airw_ai_reassignment = {
+	enable = { is_ai = yes }
+	reassignment_duration_factor = -5.0
+}

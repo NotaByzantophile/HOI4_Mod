@@ -1,0 +1,875 @@
+# Vic3ToHoI4 starting technologies (configurables/game_rules.txt)
+set_technology = {
+	advanced_special_forces = 1
+	aluminum_production_1 = 1
+	antiair1 = 1
+	antiair2 = 1
+	antitank1 = 1
+	antitank2 = 1
+	armored_car1 = 1
+	armored_car2 = 1
+	armored_train = 1
+	artillery1 = 1
+	artillery2 = 1
+	basic_train = 1
+	camo = 1
+	desertinfantry_at = 1
+	desertinfantry_at2 = 1
+	electronic_mechanical_engineering = 1
+	flamethrower = 1
+	fuel_silos = 1
+	gw_artillery = 1
+	improved_infantry_weapons = 1
+	improved_infantry_weapons_2 = 1
+	improved_special_forces = 1
+	infantry_at = 1
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	infantry_weapons2 = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	jaegers = 1
+	jaegers2 = 1
+	jngdst_clothes_gw = 1
+	jungletroops = 1
+	jungletroops2 = 1
+	marines = 1
+	marines2 = 1
+	mechanical_computing = 1
+	mechanised_infantry = 1
+	motorised_infantry = 1
+	motorized_rocket_unit = 1
+	paratroopers = 1
+	paratroopers2 = 1
+	r56_anti_tank_kit = 1
+	r56_combat_service = 1
+	r56_flexible_railnetwork = 1
+	r56_gw_railway_gun = 1
+	radio = 1
+	railway_gun = 1
+	rangers_tech = 1
+	rangers_tech2 = 1
+	rocket_artillery = 1
+	shocktroops = 1
+	shocktroops2 = 1
+	sniper_rifle = 1
+	steel_production_1 = 1
+	support_weapons = 1
+	support_weapons2 = 1
+	support_weapons3 = 1
+	tech_engineers = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_maintenance_company = 1
+	tech_military_police = 1
+	tech_mountaineers = 1
+	tech_mountaineers2 = 1
+	tech_recon = 1
+	tech_signal_company = 1
+	tech_special_forces = 1
+	tech_support = 1
+	tech_trucks = 1
+	wartime_train = 1
+	winter_clothes_gw = 1
+	popup = no
+}
+if = {
+	limit = { NOT = { has_dlc = "No Step Back" } }
+	set_technology = {
+		amphibious_tank = 1
+		basic_heavy_tank = 1
+		basic_light_tank = 1
+		basic_medium_tank = 1
+		gwtank = 1
+		improved_light_tank = 1
+		popup = no
+	}
+}
+if = {
+	limit = { has_dlc = "No Step Back" }
+	set_technology = {
+		amphibious_tank_chassis = 1
+		armor_tech_1 = 1
+		armor_tech_2 = 1
+		basic_heavy_tank_chassis = 1
+		basic_light_tank_chassis = 1
+		basic_medium_tank_chassis = 1
+		engine_tech_1 = 1
+		engine_tech_2 = 1
+		gwtank_chassis = 1
+		improved_heavy_tank_chassis = 1
+		improved_light_tank_chassis = 1
+		improved_medium_tank_chassis = 1
+		popup = no
+	}
+}
+
+capital = 2
+
+oob = "ROC_1936"
+set_research_slots = 3
+set_convoys = 12446
+
+recruit_character = ROC_167777942
+recruit_character = ROC_16781337
+recruit_character = ROC_50335858
+recruit_character = ROC_50336341
+recruit_character = ROC_50337642
+recruit_character = ROC_50338624
+recruit_character = ROC_67113245
+recruit_character = ROC_67114679
+recruit_character = ROC_67115592
+recruit_character = ROC_67116607
+recruit_character = ROC_83886093
+recruit_character = ROC_83886213
+recruit_character = ROC_83886282
+recruit_character = ROC_100664749
+recruit_character = ROC_100665411
+recruit_character = ROC_100666091
+recruit_character = ROC_100667496
+recruit_character = ROC_100667757
+recruit_character = ROC_100668012
+recruit_character = ROC_100668268
+recruit_character = ROC_100668660
+recruit_character = ROC_100668781
+recruit_character = ROC_100670486
+recruit_character = ROC_100670584
+recruit_character = ROC_117441103
+recruit_character = ROC_117442749
+recruit_character = ROC_117442870
+recruit_character = ROC_117443691
+recruit_character = ROC_117443710
+recruit_character = ROC_117445041
+recruit_character = ROC_117445794
+recruit_character = ROC_117446162
+recruit_character = ROC_117446675
+recruit_character = ROC_117447288
+recruit_character = ROC_117447793
+recruit_character = ROC_134217964
+recruit_character = ROC_134222343
+recruit_character = ROC_134223747
+recruit_character = ROC_150995008
+recruit_character = ROC_150995799
+recruit_character = ROC_150996676
+recruit_character = ROC_150998481
+recruit_character = ROC_150998591
+recruit_character = ROC_151000027
+recruit_character = ROC_151000075
+recruit_character = ROC_151001219
+recruit_character = ROC_151001827
+recruit_character = ROC_151002274
+recruit_character = ROC_167776854
+recruit_character = ROC_167778507
+recruit_character = ROC_184554198
+recruit_character = ROC_184554634
+recruit_character = ROC_201329228
+recruit_character = ROC_234884062
+recruit_character = ROC_234886451
+if = {
+	limit = { has_dlc = "La Resistance" }
+}
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1935.7.17"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	communism = 7
+	democratic = 82
+	fascism = 6
+	neutrality = 5
+}
+
+add_ideas = {
+	civilian_economy
+	export_focus
+	volunteer_only
+}
+# ROC: written by scenario_design/tools/compile_trees.py (the spec's HISTORY)
+recruit_character = ROC_guo_yuxun
+recruit_character = ROC_ying_yizhu
+recruit_character = ROC_liu_dajun
+recruit_character = ROC_conrad
+recruit_character = ROC_rola_zymierski
+recruit_character = ROC_taczanowski
+recruit_character = ROC_sklodowski
+recruit_character = ROC_kalinowski
+recruit_character = ROC_golu_chowski
+recruit_character = ROC_zhou_zhirou
+recruit_character = ROC_wang_shuming
+recruit_character = ROC_mao_bangchu
+recruit_character = ROC_gao_zhihang
+recruit_character = ROC_hsu_huan_sheng
+recruit_character = ROC_chen_shaokuan
+recruit_character = ROC_huang_guangrui
+recruit_character = ROC_chen_qingyun
+recruit_character = ROC_puyi
+recruit_character = ROC_feng_baoshan
+recruit_character = ROC_zaitian
+recruit_character = ROC_pujie
+recruit_character = ROC_ying_dayong
+set_variable = { ROC_pacifism = -0.9 }
+add_dynamic_modifier = { modifier = ROC_pacifism_modifier }
+set_grand_doctrine = superior_firepower
+set_grand_doctrine = new_fleet_in_being
+set_grand_doctrine = new_battlefield_support
+set_sub_doctrine = siege_artillery
+add_mastery = { amount = 500 sub_doctrine = siege_artillery }
+
+set_stability = 0.6
+set_war_support = 0.60
+
+# Starting tech
+set_technology = {
+	antiair1 = 1
+	antiair2 = 1
+	antitank1 = 1
+	antitank2 = 1
+	armor_tech_1 = 1
+	armor_tech_2 = 1
+	basic_battery = 1
+	basic_cruiser_armor_scheme = 1
+	basic_depth_charges = 1
+	basic_heavy_armor_scheme = 1
+	basic_heavy_battery = 1
+	basic_heavy_tank_chassis = 1
+	basic_light_battery = 1
+	basic_light_tank_chassis = 1
+	basic_medium_battery = 1
+	basic_ship_hull_carrier = 1
+	basic_ship_hull_cruiser = 1
+	basic_ship_hull_heavy = 1
+	basic_ship_hull_light = 1
+	basic_torpedo = 1
+	basic_train = 1
+	early_ship_hull_carrier = 1
+	early_ship_hull_cruiser = 1
+	early_ship_hull_heavy = 1
+	early_ship_hull_light = 1
+	early_ship_hull_submarine = 1
+	engine_tech_1 = 1
+	engine_tech_2 = 1
+	fuel_silos = 1
+	gw_artillery = 1
+	gwtank_chassis = 1
+	improved_heavy_tank_chassis = 1
+	improved_light_tank_chassis = 1
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	marines = 1
+	mechanised_infantry = 1
+	motorised_infantry = 1
+	sonar = 1
+	support_weapons = 1
+	tech_engineers = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_military_police = 1
+	tech_recon = 1
+	tech_support = 1
+	tech_trucks = 1
+}
+
+if = {
+	limit = { NOT = { has_dlc = "No Step Back" } }
+	set_technology = {
+		basic_light_tank = 1
+		gwtank = 1
+		improved_light_tank = 1
+	}
+}
+
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		aa_lmg = 1
+		air_torpedoe_1 = 1
+		aircraft_construction = 1
+		basic_medium_airframe = 1
+		basic_small_airframe = 1
+		early_bombs = 1
+		engines_1 = 1
+		engines_2 = 1
+		iw_large_airframe = 1
+		iw_medium_airframe = 1
+		iw_small_airframe = 1
+	}
+}
+
+if = {
+	limit = { has_dlc = "La Resistance" }
+	set_technology = {
+		armored_car1 = 1
+	}
+}
+
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	set_technology = {
+		basic_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_depth_charges = 1
+		basic_heavy_armor_scheme = 1
+		basic_heavy_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_naval_mines = 1
+		basic_ship_hull_cruiser = 1
+		basic_ship_hull_light = 1
+		basic_ship_hull_submarine = 1
+		basic_torpedo = 1
+		early_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		mtg_transport = 1
+		smoke_generator = 1
+		sonar = 1
+		submarine_mine_laying = 1
+	}
+}
+
+if = {
+	limit = { has_dlc = "No Step Back" }
+	set_technology = {
+		basic_heavy_tank_chassis = 1
+		basic_light_tank_chassis = 1
+		basic_medium_tank_chassis = 1
+		gwtank_chassis = 1
+		improved_light_tank_chassis = 1
+	}
+}
+
+if = {
+	limit = { not = { has_dlc = "By Blood Alone" } }
+	set_technology = {
+		early_bomber = 1
+		early_fighter = 1
+		fighter1 = 1
+		tactical_bomber1 = 1
+	}
+}
+
+if = {
+	limit = { not = { has_dlc = "Man the Guns" } }
+	set_technology = {
+		basic_battleship = 1
+		basic_destroyer = 1
+		basic_heavy_cruiser = 1
+		basic_light_cruiser = 1
+		basic_ship_hull_heavy = 1
+		early_battleship = 1
+		early_destroyer = 1
+		early_heavy_cruiser = 1
+		early_light_cruiser = 1
+		early_submarine = 1
+		transport = 1
+	}
+}
+
+if = {
+	limit = { not = { has_dlc = "Man the Guns" } }
+	set_naval_oob = ROC_1936_Naval_Legacy
+	create_equipment_variant = {
+		name = "Early Submarine"
+		type = submarine_1
+		upgrades = {
+		ship_reliability_upgrade = 1
+		sub_engine_upgrade = 1
+		sub_stealth_upgrade = 1
+		sub_torpedo_upgrade = 1
+	}
+	}
+	create_equipment_variant = {
+		name = "Early Destroyer"
+		type = destroyer_1
+		upgrades = {
+		ship_torpedo_upgrade = 1
+		destroyer_engine_upgrade = 1
+		ship_ASW_upgrade = 1
+		ship_anti_air_upgrade = 1
+	}
+	}
+	create_equipment_variant = {
+		name = "Early Light Cruiser"
+		type = light_cruiser_1
+		upgrades = {
+		ship_reliability_upgrade = 1
+		ship_engine_upgrade = 1
+		ship_gun_upgrade = 1
+		ship_anti_air_upgrade = 1
+	}
+	}
+	create_equipment_variant = {
+		name = "Early Heavy Cruiser"
+		type = heavy_cruiser_1
+		upgrades = {
+		ship_reliability_upgrade = 1
+		ship_engine_upgrade = 1
+		ship_armor_upgrade = 1
+		ship_gun_upgrade = 1
+	}
+	}
+	create_equipment_variant = {
+		name = "Early Battleship"
+		type = battleship_1
+		upgrades = {
+		ship_reliability_upgrade = 1
+		ship_engine_upgrade = 1
+		ship_armor_upgrade = 1
+		ship_gun_upgrade = 1
+	}
+	}
+	create_equipment_variant = {
+		name = "1936 Destroyer"
+		type = destroyer_2
+		upgrades = {
+		ship_torpedo_upgrade = 1
+		destroyer_engine_upgrade = 1
+		ship_ASW_upgrade = 1
+		ship_anti_air_upgrade = 1
+	}
+	}
+	create_equipment_variant = {
+		name = "1936 Light Cruiser"
+		type = light_cruiser_2
+		upgrades = {
+		ship_reliability_upgrade = 1
+		ship_engine_upgrade = 1
+		ship_gun_upgrade = 1
+		ship_anti_air_upgrade = 1
+	}
+	}
+	create_equipment_variant = {
+		name = "1936 Heavy Cruiser"
+		type = heavy_cruiser_2
+		upgrades = {
+		ship_reliability_upgrade = 1
+		ship_engine_upgrade = 1
+		ship_armor_upgrade = 1
+		ship_gun_upgrade = 1
+	}
+	}
+	create_equipment_variant = {
+		name = "1936 Battleship"
+		type = battleship_2
+		upgrades = {
+		ship_reliability_upgrade = 1
+		ship_engine_upgrade = 1
+		ship_armor_upgrade = 1
+		ship_gun_upgrade = 1
+	}
+	}
+}
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	set_naval_oob = ROC_1936_Naval
+	create_equipment_variant = {
+		name = "1936 Carrier"
+		type = ship_hull_carrier_1
+		modules = {
+		fixed_ship_deck_slot_1 = ship_deck_space
+		fixed_ship_deck_slot_2 = ship_deck_space
+		fixed_ship_anti_air_slot = ship_anti_air_3
+		fixed_ship_radar_slot = empty
+		fixed_ship_engine_slot = carrier_ship_engine_1
+		fixed_ship_secondaries_slot = empty
+		fixed_ship_armor_slot = empty
+		front_1_custom_slot = ship_deck_space
+		mid_1_custom_slot = ship_deck_space
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "Early Submarine"
+		type = ship_hull_submarine_1
+		modules = {
+		fixed_ship_torpedo_slot = ship_torpedo_sub_1
+		fixed_ship_engine_slot = sub_ship_engine_1
+		rear_1_custom_slot = ship_torpedo_sub_1
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "1936 Submarine"
+		type = ship_hull_submarine_2
+		modules = {
+		fixed_ship_torpedo_slot = ship_torpedo_sub_2
+		fixed_ship_engine_slot = sub_ship_engine_2
+		rear_1_custom_slot = ship_torpedo_sub_2
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "Early Battleship"
+		type = ship_hull_heavy_1
+		modules = {
+		fixed_ship_battery_slot = ship_heavy_battery_1
+		fixed_ship_anti_air_slot = ship_anti_air_2
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+		fixed_ship_radar_slot = empty
+		fixed_ship_engine_slot = heavy_ship_engine_1
+		fixed_ship_secondaries_slot = ship_secondaries_1
+		fixed_ship_armor_slot = ship_armor_bc_1
+		front_1_custom_slot = ship_anti_air_2
+		mid_1_custom_slot = ship_airplane_launcher_1
+		mid_2_custom_slot = ship_secondaries_1
+		rear_1_custom_slot = ship_anti_air_2
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "1936 Battleship"
+		type = ship_hull_heavy_2
+		modules = {
+		fixed_ship_battery_slot = ship_heavy_battery_2
+		fixed_ship_anti_air_slot = ship_anti_air_3
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+		fixed_ship_radar_slot = empty
+		fixed_ship_engine_slot = heavy_ship_engine_2
+		fixed_ship_secondaries_slot = ship_secondaries_2
+		fixed_ship_armor_slot = ship_armor_bc_1
+		front_1_custom_slot = ship_anti_air_3
+		mid_1_custom_slot = ship_secondaries_2
+		mid_2_custom_slot = ship_secondaries_2
+		rear_1_custom_slot = ship_airplane_launcher_1
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "Early Destroyer"
+		type = ship_hull_light_1
+		modules = {
+		fixed_ship_battery_slot = ship_light_battery_1
+		fixed_ship_anti_air_slot = ship_anti_air_2
+		fixed_ship_fire_control_system_slot = empty
+		fixed_ship_radar_slot = ship_sonar_1
+		fixed_ship_torpedo_slot = ship_torpedo_1
+		fixed_ship_engine_slot = light_ship_engine_1
+		mid_1_custom_slot = ship_anti_air_2
+		rear_1_custom_slot = ship_torpedo_1
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "1936 Destroyer"
+		type = ship_hull_light_2
+		modules = {
+		fixed_ship_battery_slot = ship_light_battery_2
+		fixed_ship_anti_air_slot = ship_anti_air_3
+		fixed_ship_fire_control_system_slot = empty
+		fixed_ship_radar_slot = ship_sonar_1
+		fixed_ship_torpedo_slot = empty
+		fixed_ship_engine_slot = light_ship_engine_1
+		mid_1_custom_slot = ship_light_battery_2
+		rear_1_custom_slot = ship_depth_charge_1
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "Early Heavy Cruiser"
+		type = ship_hull_cruiser_1
+		modules = {
+		fixed_ship_battery_slot = ship_medium_battery_1
+		fixed_ship_anti_air_slot = ship_anti_air_2
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+		fixed_ship_radar_slot = empty
+		fixed_ship_engine_slot = cruiser_ship_engine_1
+		fixed_ship_secondaries_slot = ship_secondaries_1
+		fixed_ship_armor_slot = empty
+		mid_1_custom_slot = ship_secondaries_1
+		mid_2_custom_slot = ship_secondaries_1
+		rear_1_custom_slot = ship_anti_air_2
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "1936 Heavy Cruiser"
+		type = ship_hull_cruiser_2
+		modules = {
+		fixed_ship_battery_slot = ship_medium_battery_2
+		fixed_ship_anti_air_slot = ship_anti_air_3
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+		fixed_ship_radar_slot = empty
+		fixed_ship_engine_slot = cruiser_ship_engine_2
+		fixed_ship_secondaries_slot = ship_secondaries_2
+		fixed_ship_armor_slot = empty
+		front_1_custom_slot = ship_anti_air_3
+		mid_1_custom_slot = ship_secondaries_2
+		mid_2_custom_slot = ship_secondaries_2
+		# empty: the heavy cruiser battery forbids a light cruiser battery here, and the per-IC optimum leaves the slot
+		rear_1_custom_slot = empty
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "Early Light Cruiser"
+		type = ship_hull_cruiser_1
+		modules = {
+		fixed_ship_battery_slot = ship_light_medium_battery_1
+		fixed_ship_anti_air_slot = ship_anti_air_2
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+		fixed_ship_radar_slot = empty
+		fixed_ship_engine_slot = cruiser_ship_engine_1
+		fixed_ship_secondaries_slot = ship_secondaries_1
+		fixed_ship_armor_slot = empty
+		mid_1_custom_slot = ship_anti_air_2
+		mid_2_custom_slot = ship_anti_air_2
+		rear_1_custom_slot = ship_light_medium_battery_1
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "1936 Light Cruiser"
+		type = ship_hull_cruiser_2
+		modules = {
+		fixed_ship_battery_slot = ship_light_medium_battery_2
+		fixed_ship_anti_air_slot = ship_anti_air_3
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+		fixed_ship_radar_slot = empty
+		fixed_ship_engine_slot = cruiser_ship_engine_2
+		fixed_ship_secondaries_slot = ship_secondaries_2
+		fixed_ship_armor_slot = ship_armor_cruiser_2
+		front_1_custom_slot = ship_anti_air_3
+		mid_1_custom_slot = ship_anti_air_3
+		mid_2_custom_slot = ship_anti_air_3
+		rear_1_custom_slot = ship_light_medium_battery_2
+	}
+		obsolete = no
+	}
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	create_equipment_variant = {
+		name = "Interwar Strategic Bomber"
+		type = large_plane_airframe_0
+		modules = {
+		fixed_main_weapon_slot = large_bomb_bay
+		engine_type_slot = engine_1_4x
+		special_type_slot_1 = lmg_defense_turret
+		special_type_slot_2 = lmg_defense_turret
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "Interwar Fighter"
+		type = small_plane_airframe_0
+		modules = {
+		fixed_main_weapon_slot = light_mg_2x
+		fixed_auxiliary_weapon_slot_1 = bomb_locks
+		engine_type_slot = engine_1_1x
+		special_type_slot_1 = empty
+	}
+		obsolete = yes
+	}
+	create_equipment_variant = {
+		name = "Interwar Carrier Fighter"
+		type = cv_small_plane_airframe_0
+		modules = {
+		fixed_main_weapon_slot = light_mg_2x
+		fixed_auxiliary_weapon_slot_1 = bomb_locks
+		engine_type_slot = engine_1_1x
+		special_type_slot_1 = empty
+	}
+		obsolete = yes
+	}
+	create_equipment_variant = {
+		name = "Interwar CAS"
+		type = small_plane_cas_airframe_0
+		modules = {
+		fixed_main_weapon_slot = bomb_locks
+		engine_type_slot = engine_1_1x
+		special_type_slot_1 = lmg_defense_turret
+	}
+		obsolete = yes
+	}
+	create_equipment_variant = {
+		name = "Interwar Naval Bomber"
+		type = small_plane_naval_bomber_airframe_0
+		modules = {
+		fixed_main_weapon_slot = torpedo_mounting
+		engine_type_slot = engine_1_1x
+		special_type_slot_1 = lmg_defense_turret
+	}
+		obsolete = yes
+	}
+	create_equipment_variant = {
+		name = "Interwar Carrier Naval Bomber"
+		type = cv_small_plane_naval_bomber_airframe_0
+		modules = {
+		fixed_main_weapon_slot = torpedo_mounting
+		engine_type_slot = engine_1_1x
+		special_type_slot_1 = lmg_defense_turret
+	}
+		obsolete = yes
+	}
+	create_equipment_variant = {
+		name = "Interwar Tactical Bomber"
+		type = medium_plane_airframe_0
+		modules = {
+		fixed_main_weapon_slot = medium_bomb_bay
+		engine_type_slot = engine_1_2x
+		special_type_slot_1 = lmg_defense_turret
+		special_type_slot_2 = lmg_defense_turret
+	}
+		obsolete = yes
+	}
+	create_equipment_variant = {
+		name = "Basic Fighter"
+		type = small_plane_airframe_1
+		modules = {
+		fixed_main_weapon_slot = light_mg_2x
+		fixed_auxiliary_weapon_slot_1 = bomb_locks
+		engine_type_slot = engine_2_1x
+		special_type_slot_1 = empty
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "Basic Carrier Fighter"
+		type = cv_small_plane_airframe_1
+		modules = {
+		fixed_main_weapon_slot = light_mg_4x
+		fixed_auxiliary_weapon_slot_1 = light_mg_4x
+		engine_type_slot = engine_2_1x
+		special_type_slot_1 = lmg_defense_turret
+		special_type_slot_2 = empty
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "Basic CAS"
+		type = small_plane_cas_airframe_1
+		modules = {
+		fixed_main_weapon_slot = bomb_locks
+		engine_type_slot = engine_2_1x
+		special_type_slot_1 = lmg_defense_turret
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "Basic Naval Bomber"
+		type = small_plane_naval_bomber_airframe_1
+		modules = {
+		fixed_main_weapon_slot = torpedo_mounting
+		engine_type_slot = engine_2_1x
+		special_type_slot_1 = lmg_defense_turret
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "Basic Carrier Naval Bomber"
+		type = cv_small_plane_naval_bomber_airframe_1
+		modules = {
+		fixed_main_weapon_slot = torpedo_mounting
+		fixed_auxiliary_weapon_slot_1 = empty
+		engine_type_slot = engine_2_1x
+		special_type_slot_1 = empty
+		special_type_slot_2 = empty
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "Basic Tactical Bomber"
+		type = medium_plane_airframe_1
+		modules = {
+		fixed_main_weapon_slot = medium_bomb_bay
+		engine_type_slot = engine_2_2x
+		special_type_slot_1 = lmg_defense_turret
+		special_type_slot_2 = lmg_defense_turret
+	}
+		obsolete = no
+	}
+	set_air_oob = ROC_1936_Air
+}
+if = {
+	limit = { has_dlc = "No Step Back" }
+	create_equipment_variant = {
+		name = "Medium Tank 1936"
+		type = medium_tank_chassis_2
+		parent_version = 0
+		modules = {
+		main_armament_slot = tank_medium_cannon
+		turret_type_slot = tank_medium_three_man_tank_turret
+		suspension_type_slot = tank_bogie_suspension
+		armor_type_slot = tank_riveted_armor
+		engine_type_slot = tank_gasoline_engine
+		special_type_slot_1 = armor_skirts
+		special_type_slot_2 = r56_tank_supercharger
+		special_type_slot_3 = secondary_turret_hmg
+		special_type_slot_4 = secondary_turret_hmg
+	}
+		upgrades = {
+		tank_nsb_armor_upgrade = 13
+		tank_nsb_engine_upgrade = 0
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "Basic Medium Tank"
+		type = medium_tank_chassis_1
+		parent_version = 0
+		modules = {
+		main_armament_slot = tank_medium_cannon
+		turret_type_slot = tank_medium_three_man_tank_turret
+		suspension_type_slot = tank_bogie_suspension
+		armor_type_slot = tank_riveted_armor
+		engine_type_slot = tank_gasoline_engine
+		special_type_slot_1 = r56_tank_hull_lmg
+		special_type_slot_2 = r56_tank_supercharger
+		special_type_slot_3 = secondary_turret_hmg
+		special_type_slot_4 = secondary_turret_hmg
+	}
+		upgrades = {
+		tank_nsb_armor_upgrade = 0
+		tank_nsb_engine_upgrade = 2
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "Heavy Tank 1936"
+		type = heavy_tank_chassis_2
+		parent_version = 0
+		modules = {
+		main_armament_slot = tank_heavy_cannon_2
+		turret_type_slot = tank_heavy_three_man_tank_turret
+		suspension_type_slot = tank_christie_suspension
+		armor_type_slot = tank_riveted_armor
+		engine_type_slot = tank_gasoline_engine
+		special_type_slot_1 = r56_tank_supercharger
+		special_type_slot_2 = secondary_turret_hmg
+		special_type_slot_3 = secondary_turret_hmg
+		special_type_slot_4 = secondary_turret_hmg
+	}
+		upgrades = {
+		tank_nsb_armor_upgrade = 12
+		tank_nsb_engine_upgrade = 0
+	}
+		obsolete = no
+	}
+	create_equipment_variant = {
+		name = "Recon Tank 1936"
+		type = light_tank_chassis_2
+		parent_version = 0
+		modules = {
+		main_armament_slot = tank_high_velocity_cannon
+		turret_type_slot = r56_tank_light_tankette_superstructure_turret
+		suspension_type_slot = tank_bogie_suspension
+		armor_type_slot = tank_riveted_armor
+		engine_type_slot = tank_diesel_engine
+		special_type_slot_1 = extra_ammo_storage
+	}
+		upgrades = {
+		tank_nsb_armor_upgrade = 0
+		tank_nsb_engine_upgrade = 14
+	}
+		obsolete = no
+	}
+}

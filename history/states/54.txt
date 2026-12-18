@@ -1,0 +1,40 @@
+state = {
+	id = 54
+	name = "STATE_54"
+	manpower = 11096602
+	resources = {
+		aluminium = 181
+		coal = 251
+		oil = 19
+		tungsten = 342
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = ROC
+		victory_points = {
+			1363 4
+		}
+		victory_points = {
+			7425 7
+		}
+		victory_points = {
+			7741 1
+		}
+		victory_points = {
+			10239 5
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 4
+			arms_factory = 0
+			air_base = 1
+		}
+		add_core_of = ROC
+	}
+
+	provinces = {
+		1223 1229 1272 1276 1303 1309 1331 1363 1375 1391 1418 1662 1680 1694 4232 4238 4250 4281 4309 4333 4337 4340 4369 4850 7233 7298 7326 7357 7383 7425 7429 7741 7874 10140 10168 10211 10239 10268 10284 10295 10308 10312 10633 12111 12115 12139 12143 12170 12185 12194 12229 12257 12266 12285 12619 
+	}
+}

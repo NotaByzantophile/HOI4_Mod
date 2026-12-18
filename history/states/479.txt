@@ -1,0 +1,33 @@
+state = {
+	id = 479
+	name = "STATE_479"
+	manpower = 3556543
+	resources = {
+		steel = 6
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = AUS
+		victory_points = {
+			6675 1
+		}
+		victory_points = {
+			9598 4
+		}
+		victory_points = {
+			9630 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 0
+		}
+		add_core_of = AUS
+	}
+
+	provinces = {
+		656 6631 6675 9598 9630 11598 11615 
+	}
+}

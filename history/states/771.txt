@@ -1,0 +1,25 @@
+state = {
+	id = 771
+	name = "STATE_771"
+	manpower = 7
+	resources = {
+		chromium = 10
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = KNK
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 0
+			air_base = 5
+		}
+		add_core_of = KNK
+	}
+
+	provinces = {
+		4231 
+	}
+}

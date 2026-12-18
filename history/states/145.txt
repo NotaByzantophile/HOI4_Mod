@@ -1,0 +1,16 @@
+state = {
+	id = 145
+	name = "STATE_145"
+	manpower = 356941
+
+	state_category = wasteland
+	impassable = yes
+
+	history = {
+		owner = AST
+	}
+
+	provinces = {
+		5206 10336 10936 10955 
+	}
+}

@@ -1,0 +1,33 @@
+state = {
+	id = 355
+	name = "STATE_355"
+	manpower = 2833139
+	resources = {
+		oil = 38
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = MEX
+		victory_points = {
+			10732 5
+		}
+		victory_points = {
+			10889 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			10889 = {
+				naval_base = 2
+			}
+		}
+		add_core_of = MEX
+	}
+
+	provinces = {
+		2021 8079 10732 10889 12810 12867 
+	}
+}

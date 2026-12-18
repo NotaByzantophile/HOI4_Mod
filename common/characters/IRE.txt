@@ -1,0 +1,339 @@
+characters = {
+	IRE_184552609 = {
+		name = Edward_Glenavy
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Lord_Edward_Halifax
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = {  }
+		}
+	}
+	IRE_16777441 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Arthur_Griffith
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_16777441
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Arthur_Griffith
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_5
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_16777441
+				cost = 150
+			}
+		}
+	}
+	IRE_67112708 = {
+		name = Denis_Murray
+		portraits = {
+			army = {
+				large = GFX_Portrait_Britain_Generic_land_1
+				small = GFX_Portrait_Britain_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	IRE_67116664 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Michael_Collins
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+			advisor = {
+				traits = { fascist_demagogue }
+				slot = political_advisor
+				idea_token = i_67116664
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Michael_Collins
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+			advisor = {
+				traits = { fascist_demagogue }
+				slot = political_advisor
+				idea_token = i_67116664
+				cost = 150
+			}
+		}
+	}
+	IRE_83888772 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = James_Taylor
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+			advisor = {
+				traits = { headstrong }
+				slot = political_advisor
+				idea_token = i_83888772
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = James_Taylor
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+			advisor = {
+				traits = { headstrong }
+				slot = political_advisor
+				idea_token = i_83888772
+				cost = 150
+			}
+		}
+	}
+	IRE_100664319 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = James_Larkin
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_100664319
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = James_Larkin
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_10
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_100664319
+				cost = 150
+			}
+		}
+	}
+	IRE_100670066 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Edward_Hughes
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_100670066
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Edward_Hughes
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_100670066
+				cost = 150
+			}
+		}
+	}
+	IRE_117447073 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Desmond_Dunne
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+			advisor = {
+				traits = { backroom_windbag }
+				slot = political_advisor
+				idea_token = i_117447073
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Desmond_Dunne
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+			advisor = {
+				traits = { backroom_windbag }
+				slot = political_advisor
+				idea_token = i_117447073
+				cost = 150
+			}
+		}
+	}
+	IRE_134222355 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Murrough_Flynn
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_134222355
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Murrough_Flynn
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_134222355
+				cost = 150
+			}
+		}
+	}
+	IRE_167773274 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = George_Castlereagh
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+			advisor = {
+				traits = { backroom_windbag }
+				slot = political_advisor
+				idea_token = i_167773274
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = George_Castlereagh
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+			advisor = {
+				traits = { backroom_windbag }
+				slot = political_advisor
+				idea_token = i_167773274
+				cost = 150
+			}
+		}
+	}
+	IRE_167777690 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = William_Browne
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_167777690
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = William_Browne
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_167777690
+				cost = 150
+			}
+		}
+	}
+	IRE_201330701 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Michael_Brennan
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Michael_Brennan
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+		}
+	}
+}

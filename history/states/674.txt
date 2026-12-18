@@ -1,0 +1,30 @@
+state = {
+	id = 674
+	name = "STATE_674"
+	manpower = 250348
+
+	state_category = metropolis
+
+	history = {
+		owner = MEX
+		victory_points = {
+			1900 3
+		}
+		victory_points = {
+			12753 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			12753 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = MEX
+	}
+
+	provinces = {
+		1900 12753 
+	}
+}

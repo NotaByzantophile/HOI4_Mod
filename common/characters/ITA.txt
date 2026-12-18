@@ -1,0 +1,460 @@
+characters = {
+	ITA_83893299 = {
+		name = ecchi_Vittorio_Emanuele_III_di_Savoia
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ITA_vittorio_emanuele_III
+			}
+		}
+		country_leader = {
+			ideology = falangism
+			traits = {  }
+		}
+	}
+	ITA_16781419 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "By Blood Alone" } }
+			name = Ambrogio_ecchi_Ratti
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_16781419
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "By Blood Alone" }
+			name = Ambrogio_ecchi_Ratti
+			portraits = {
+				civilian = {
+					small = GFX_portrait_ITA_papa_pio_xi_small
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_16781419
+				cost = 150
+			}
+		}
+	}
+	ITA_50331870 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Cesare_Visconti
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Cesare_Visconti
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_5
+				}
+			}
+		}
+	}
+	ITA_50332744 = {
+		name = Emanuele_Filiberto_di_Savoia-Aosta
+		portraits = {
+			army = {
+				large = GFX_portrait_AOI_gugliemo_nasi
+				small = GFX_portrait_AOI_gugliemo_nasi_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer organizer war_hero }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 6
+			logistics_skill = 2
+		}
+		advisor = {
+			traits = { economic_organizer }
+			slot = political_advisor
+			idea_token = i_50332744
+			cost = 150
+		}
+	}
+	ITA_67109150 = {
+		name = Marino_Tricomi
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Italy_Generic_navy_1
+				small = GFX_Portrait_Italy_Generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = { battleship_adherent }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	ITA_100669444 = {
+		name = Lorenzo_Ferro
+		portraits = {
+			civilian = {
+				small = GFX_idea_SPA_jose_diaz
+			}
+		}
+		advisor = {
+			traits = { permanent_revolutionary }
+			slot = political_advisor
+			idea_token = i_100669444
+			cost = 150
+		}
+	}
+	ITA_100669522 = {
+		name = Damiano_di_Savoia-Aosta
+		portraits = {
+			civilian = {
+				small = GFX_portrait_panama_harmodio_arias_madrid_small
+			}
+		}
+		advisor = {
+			traits = { adventurous_daredevil }
+			slot = political_advisor
+			idea_token = i_100669522
+			cost = 150
+		}
+	}
+	ITA_100670287 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Roberto_Pernati_di_Momo
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { genial_anti_revolutionary }
+				slot = political_advisor
+				idea_token = i_100670287
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Roberto_Pernati_di_Momo
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+			advisor = {
+				traits = { genial_anti_revolutionary }
+				slot = political_advisor
+				idea_token = i_100670287
+				cost = 150
+			}
+		}
+	}
+	ITA_100670534 = {
+		name = Benito_ecchi_Mussolini
+		portraits = {
+			civilian = {
+				small = GFX_idea_ITA_benito_mussolini
+			}
+		}
+		advisor = {
+			traits = { communist_revolutionary }
+			slot = political_advisor
+			idea_token = i_100670534
+			cost = 150
+		}
+	}
+	ITA_117440718 = {
+		name = Edoardo_Nadi
+		portraits = {
+			civilian = {
+				small = GFX_portrait_MEX_lazaro_cardenas_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_117440718
+			cost = 150
+		}
+	}
+	ITA_117447664 = {
+		name = Inigo_Campioni
+		portraits = {
+			navy = {
+				large = GFX_portrait_ITA_inigo_campioni
+				small = GFX_portrait_ITA_inigo_campioni_small
+			}
+		}
+		navy_leader = {
+			traits = { craven gentlemanly }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 5
+		}
+	}
+	ITA_134221748 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = Luigi_Amedeo_di_Savoia-Aosta
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Europe_Generic_navy_2
+					small = GFX_Portrait_Europe_Generic_navy_2_small
+				}
+			}
+			navy_leader = {
+				traits = { arctic_water_expert superior_tactician }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = Luigi_Amedeo_di_Savoia-Aosta
+			portraits = {
+				navy = {
+					large = GFX_portrait_SWE_charles_leon_de_champs
+					small = GFX_portrait_SWE_charles_leon_de_champs_small
+				}
+			}
+			navy_leader = {
+				traits = { arctic_water_expert superior_tactician }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 2
+			}
+		}
+	}
+	ITA_134222456 = {
+		name = Gaetano_ChiO_
+		portraits = {
+			army = {
+				large = GFX_Portrait_Italy_Generic_land_3
+				small = GFX_Portrait_Italy_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer organizer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 1
+		}
+	}
+	ITA_134223148 = {
+		name = Rodolfo_Matacena
+		portraits = {
+			civilian = {
+				small = GFX_portrait_guatemala_jorge_ubico_small
+			}
+		}
+		advisor = {
+			traits = { great_war_hero }
+			slot = political_advisor
+			idea_token = i_134223148
+			cost = 150
+		}
+	}
+	ITA_134223778 = {
+		name = Luigi_Rizzo
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Italy_Generic_navy_3
+				small = GFX_Portrait_Italy_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = { bold cuts_corners navy_career_officer }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 5
+		}
+	}
+	ITA_134224809 = {
+		name = Camillo_Corsi
+		portraits = {
+			navy = {
+				large = GFX_portrait_ROM_petre_barbureanu
+				small = GFX_portrait_ROM_petre_barbureanu_small
+			}
+		}
+		navy_leader = {
+			traits = { gunnery_expert }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 1
+			coordination_skill = 4
+		}
+	}
+	ITA_134225084 = {
+		name = Norberto_Cattaneo
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_south_america_2
+			}
+		}
+		advisor = {
+			traits = { permanent_revolutionary }
+			slot = political_advisor
+			idea_token = i_134225084
+			cost = 150
+		}
+	}
+	ITA_150995197 = {
+		name = Carlo_Cassinis
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Italy_Generic_navy_2
+				small = GFX_Portrait_Italy_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = { caustic_personality old_guard_navy }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	ITA_151001186 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Giorgio_Solaro_della_Margarita
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Giorgio_Solaro_della_Margarita
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+		}
+	}
+	ITA_167772344 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Massimo_Assereto
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Massimo_Assereto
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+		}
+	}
+	ITA_184549572 = {
+		name = Armando_Filangieri
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_south_america_2
+			}
+		}
+	}
+	ITA_184553999 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Antonio_Ceccarini
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Antonio_Ceccarini
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+		}
+	}
+	ITA_218109014 = {
+		name = Agesilao_Imbriani
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_south_america_1
+			}
+		}
+	}
+	ITA_218110824 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Michele_Fermariello
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Michele_Fermariello
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+		}
+	}
+	ITA_234886182 = {
+		name = Pasquale_Righi
+		portraits = {
+			army = {
+				large = GFX_portrait_ITA_ferdinando_adalberto
+				small = GFX_portrait_ITA_ferdinando_adalberto_small
+			}
+		}
+		corps_commander = {
+			traits = { engineer_officer }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+}

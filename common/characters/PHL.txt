@@ -1,0 +1,137 @@
+characters = {
+	PHL_184551905 = {
+		name = Lodewyk_Bees
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Africa_Generic_3
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	PHL_100670945 = {
+		name = Hendrik_Hendricks
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_3_small
+			}
+		}
+	}
+	PHL_134225005 = {
+		name = Albert_Zennenberg
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { great_war_hero }
+			slot = political_advisor
+			idea_token = i_134225005
+			cost = 150
+		}
+	}
+	PHL_150996612 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Herbert_Hastie
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_150996612
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Herbert_Hastie
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_150996612
+				cost = 150
+			}
+		}
+	}
+	PHL_167778216 = {
+		name = Hermanus_Earley
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_Africa_Political_Leader_Generic_small
+			}
+		}
+	}
+	PHL_167778746 = {
+		name = Abraham_Burmeister
+		portraits = {
+			civilian = {
+				small = GFX_portrait_lib_edwin_barclay_small
+			}
+		}
+	}
+	PHL_184550901 = {
+		name = Joseph_Impey
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { grand_fleet_proponent }
+			slot = political_advisor
+			idea_token = i_184550901
+			cost = 150
+		}
+	}
+	PHL_184555915 = {
+		name = Paul_Cusins
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { economic_organizer }
+			slot = political_advisor
+			idea_token = i_184555915
+			cost = 150
+		}
+	}
+	PHL_184556799 = {
+		name = Hermanus_Fischer
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_Africa_Political_Leader_Generic_small
+			}
+		}
+	}
+	PHL_234886695 = {
+		name = Andries_Hogge
+		portraits = {
+			army = {
+				large = GFX_Portrait_Africa_Generic_land_2
+				small = GFX_Portrait_Africa_Generic_land_2_small
+			}
+		}
+		corps_commander = {
+			traits = { commando harsh_leader }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+}

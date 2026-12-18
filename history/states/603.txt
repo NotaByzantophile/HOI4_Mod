@@ -1,0 +1,39 @@
+state = {
+	id = 603
+	name = "STATE_603"
+	manpower = 878051
+	resources = {
+		steel = 5
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = PRE
+		victory_points = {
+			321 1
+		}
+		victory_points = {
+			3258 3
+		}
+		victory_points = {
+			9294 3
+		}
+		victory_points = {
+			11276 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 0
+			321 = {
+				naval_base = 4
+			}
+		}
+		add_core_of = PRE
+	}
+
+	provinces = {
+		268 293 321 3258 9294 11276 11305 
+	}
+}

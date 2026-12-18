@@ -1,0 +1,50 @@
+# Vic3ToHoI4: infantry starts with -50% hard attack (configurables/game_rules.txt); this project restores it.
+sp_vic3_infantry_anti_tank_weapons = {
+	specialization = specialization_land
+	icon = GFX_sp_land_large_caliber_kinetic_energy_sabot
+
+	project_tags = sp_tag_artillery
+
+	ai_will_do = {	# rushed (user, 2026-12-12: "the AI should just add it once they research the special project along with
+		base = 100	# assault engineers both of which they should be rushing along with Advanced Infantry Anti-Tank Weaponry")
+	}
+
+	available = {
+		FROM = {
+			has_tech = infantry_weapons1
+		}
+	}
+
+	breakthrough_cost = {
+		specialization_land = 1
+	}
+
+	prototype_time = sp_time.prototype.medium
+
+	complexity = sp_complexity.medium
+
+	project_output = {
+		country_effects = {
+			set_technology = {
+				sp_vic3_advanced_infantry_anti_tank_weapons_tech = 1
+				popup = no
+			}
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_land_generic_reward_scientist_xp_1
+		sp_land_generic_reward_scientist_xp_2
+		sp_land_generic_reward_scientist_xp_3
+		sp_land_generic_reward_army_xp_1
+		sp_land_generic_reward_army_xp_2
+		sp_land_generic_reward_army_xp_3
+		sp_land_generic_reward_major_progress_1
+		sp_land_generic_reward_major_progress_2
+		sp_land_generic_reward_major_progress_3
+		sp_land_generic_reward_test_failure_1
+		sp_land_generic_reward_test_failure_2
+		sp_land_generic_reward_test_failure_3
+		sp_land_generic_reward_resource_scarcity
+	}
+}

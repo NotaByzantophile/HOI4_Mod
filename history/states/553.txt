@@ -1,0 +1,27 @@
+state = {
+	id = 553
+	name = "STATE_553"
+	manpower = 416872
+	resources = {
+		steel = 6
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = TUR
+		victory_points = {
+			12771 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+		add_core_of = TUR
+	}
+
+	provinces = {
+		1206 10097 10844 12771 
+	}
+}

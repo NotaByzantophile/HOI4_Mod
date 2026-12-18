@@ -1,0 +1,30 @@
+state = {
+	id = 284
+	name = "STATE_284"
+	manpower = 2928882
+
+	state_category = metropolis
+
+	history = {
+		owner = RAJ
+		victory_points = {
+			2032 5
+		}
+		victory_points = {
+			2086 3
+		}
+		victory_points = {
+			12868 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = RAJ
+	}
+
+	provinces = {
+		2002 2032 2086 12868 
+	}
+}

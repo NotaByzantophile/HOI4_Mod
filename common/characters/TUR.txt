@@ -1,0 +1,952 @@
+characters = {
+	TUR_151001434 = {
+		name = Ferid_Taymur
+		portraits = {
+			civilian = {
+				large = GFX_portrait_LEB_abdallah_beyhum
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	TUR_16777552 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = ecchi_tur_Osman_Osmanoglu
+			portraits = {
+				army = {
+					large = GFX_portrait_TUR_cemil_cahit_toydemir
+					small = GFX_portrait_TUR_cemil_cahit_toydemir_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer infantry_officer }
+				skill = 3
+				attack_skill = 5
+				defense_skill = 1
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = ecchi_tur_Osman_Osmanoglu
+			portraits = {
+				army = {
+					large = GFX_portrait_tur_cemil_cahit_toydemir
+					small = GFX_portrait_tur_cemil_cahit_toydemir_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer infantry_officer }
+				skill = 3
+				attack_skill = 5
+				defense_skill = 1
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+	}
+	TUR_33554500 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = Ahmed_Cemal_fn_Pasha
+			portraits = {
+				army = {
+					large = GFX_portrait_TUR_mustafa_kemal_ataturk_military
+					small = GFX_idea_TUR_mustafa_kemal_ataturk
+				}
+				civilian = {
+				}
+			}
+			corps_commander = {
+				traits = { harsh_leader politically_connected }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 3
+				logistics_skill = 2
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_33554500
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = Ahmed_Cemal_fn_Pasha
+			portraits = {
+				army = {
+					large = GFX_portrait_tur_kazim_karabekir
+					small = GFX_portrait_tur_kazim_karabekir_small
+				}
+				civilian = {
+				}
+			}
+			corps_commander = {
+				traits = { harsh_leader politically_connected }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 3
+				logistics_skill = 2
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_33554500
+				cost = 150
+			}
+		}
+	}
+	TUR_33561777 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = Vefik_Sabanci
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_33561777
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = Vefik_Sabanci
+			portraits = {
+				civilian = {
+					small = GFX_portrait_tur_sevket_sureyya_aydemir_small
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_33561777
+				cost = 150
+			}
+		}
+	}
+	TUR_50331985 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = Namik_Koc
+			portraits = {
+				army = {
+					large = GFX_Portrait_yugoslavia_vladimir_cukavac
+					small = GFX_Portrait_yugoslavia_vladimir_cukavac_small
+				}
+			}
+			corps_commander = {
+				traits = { cavalry_officer }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = Namik_Koc
+			portraits = {
+				army = {
+					large = GFX_portrait_tur_mustafa_mugali
+					small = GFX_portrait_tur_mustafa_mugali_small
+				}
+			}
+			corps_commander = {
+				traits = { cavalry_officer }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+	}
+	TUR_83887683 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Shukru_Marshan
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_83887683
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Shukru_Marshan
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_83887683
+				cost = 150
+			}
+		}
+	}
+	TUR_83888692 = {
+		name = ecchi_Mustafa_Kemal_ecchi_Ataturk
+		portraits = {
+			army = {
+				large = GFX_portrait_TUR_mustafa_kemal_ataturk
+				small = GFX_idea_TUR_mustafa_kemal_ataturk
+			}
+		}
+		field_marshal = {
+			traits = { brilliant_strategist charismatic infantry_officer war_hero }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	TUR_83889200 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = Huseyin_Husnu_Pasha
+			portraits = {
+				navy = {
+					large = GFX_portrait_POL_jozef_unrug
+					small = GFX_portrait_POL_jozef_unrug_small
+				}
+			}
+			navy_leader = {
+				traits = { craven gunnery_expert }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				maneuvering_skill = 1
+				coordination_skill = 5
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = Huseyin_Husnu_Pasha
+			portraits = {
+				navy = {
+					large = GFX_portrait_tur_sukru_okan
+					small = GFX_portrait_tur_sukru_okan_small
+				}
+			}
+			navy_leader = {
+				traits = { craven gunnery_expert }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				maneuvering_skill = 1
+				coordination_skill = 5
+			}
+		}
+	}
+	TUR_83891959 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = Fakhri_Pasha
+			portraits = {
+				army = {
+					large = GFX_Portrait_yugoslavia_ivan_gosnjak
+					small = GFX_Portrait_yugoslavia_ivan_gosnjak_small
+				}
+			}
+			corps_commander = {
+				traits = { infantry_officer inflexible_strategist }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 3
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = Fakhri_Pasha
+			portraits = {
+				army = {
+					large = GFX_portrait_TUR_fakhri_pasha
+					small = GFX_portrait_TUR_fakhri_pasha_small
+				}
+			}
+			corps_commander = {
+				traits = { infantry_officer inflexible_strategist }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 3
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+	}
+	TUR_100666138 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = Abdulkerim_Marshan
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = Abdulkerim_Marshan
+			portraits = {
+				civilian = {
+					small = GFX_portrait_tur_izzettin_calislar_small
+				}
+			}
+		}
+	}
+	TUR_100670073 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Neyzen_fn_Tevfik_ln
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { communist_revolutionary }
+				slot = political_advisor
+				idea_token = i_100670073
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Neyzen_fn_Tevfik_ln
+			portraits = {
+				civilian = {
+					small = GFX_idea_arabia_generic_operative_male_1
+				}
+			}
+			advisor = {
+				traits = { communist_revolutionary }
+				slot = political_advisor
+				idea_token = i_100670073
+				cost = 150
+			}
+		}
+	}
+	TUR_100671028 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Yusuf_Pasha
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { socialite_connections }
+				slot = political_advisor
+				idea_token = i_100671028
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Yusuf_Pasha
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+			advisor = {
+				traits = { socialite_connections }
+				slot = political_advisor
+				idea_token = i_100671028
+				cost = 150
+			}
+		}
+	}
+	TUR_117440654 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = Nuri_fn_Killigil_ln
+			portraits = {
+				army = {
+					large = GFX_Portrait_yugoslavia_petar_kosic
+					small = GFX_Portrait_yugoslavia_petar_kosic_small
+				}
+				civilian = {
+				}
+			}
+			corps_commander = {
+				traits = { brilliant_strategist career_officer inflexible_strategist }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 2
+				logistics_skill = 1
+			}
+			advisor = {
+				traits = { education_reformer }
+				slot = political_advisor
+				idea_token = i_117440654
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = Nuri_fn_Killigil_ln
+			portraits = {
+				army = {
+					large = GFX_portrait_tur_abdurrahman_nafiz_gurman
+					small = GFX_portrait_tur_abdurrahman_nafiz_gurman_small
+				}
+				civilian = {
+				}
+			}
+			corps_commander = {
+				traits = { brilliant_strategist career_officer inflexible_strategist }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 2
+				logistics_skill = 1
+			}
+			advisor = {
+				traits = { education_reformer }
+				slot = political_advisor
+				idea_token = i_117440654
+				cost = 150
+			}
+		}
+	}
+	TUR_117442557 = {
+		name = Nazim_Engineri
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Arabia_Generic_navy_2
+				small = GFX_Portrait_Arabia_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	TUR_117445036 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Daud_Sabanci
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_117445036
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Daud_Sabanci
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_117445036
+				cost = 150
+			}
+		}
+	}
+	TUR_117445417 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Namik_Balyan
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_117445417
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Namik_Balyan
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_117445417
+				cost = 150
+			}
+		}
+	}
+	TUR_117446309 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = Mustafa_Eczacibashi
+			portraits = {
+				navy = {
+					large = GFX_portrait_POL_jozef_unrug
+					small = GFX_portrait_POL_jozef_unrug_small
+				}
+			}
+			navy_leader = {
+				traits = { battleship_adherent }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = Mustafa_Eczacibashi
+			portraits = {
+				navy = {
+					large = GFX_portrait_tur_mehmet_ali_ulgen
+					small = GFX_portrait_tur_mehmet_ali_ulgen_small
+				}
+			}
+			navy_leader = {
+				traits = { battleship_adherent }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+	}
+	TUR_117448218 = {
+		name = Mehmet_Talat_fn_Pasha
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_arab_2
+			}
+		}
+		advisor = {
+			traits = { prince_of_terror }
+			slot = political_advisor
+			idea_token = i_117448218
+			cost = 150
+		}
+	}
+	TUR_134222333 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Shukru_Koprulu
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { genial_anti_revolutionary }
+				slot = political_advisor
+				idea_token = i_134222333
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Shukru_Koprulu
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+			advisor = {
+				traits = { genial_anti_revolutionary }
+				slot = political_advisor
+				idea_token = i_134222333
+				cost = 150
+			}
+		}
+	}
+	TUR_134222592 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Hayrullah_Yalaz
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Hayrullah_Yalaz
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+		}
+	}
+	TUR_134224820 = {
+		name = Bekir_Ercman
+		portraits = {
+			army = {
+				large = GFX_portrait_GEO_giorgi_kvinitadze
+				small = GFX_portrait_GEO_giorgi_kvinitadze_small
+			}
+			civilian = {
+			}
+		}
+		field_marshal = {
+			traits = { defensive_doctrine harsh_leader infantry_officer }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 5
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			traits = { grand_battle_plan_expert }
+			slot = political_advisor
+			idea_token = i_134224820
+			cost = 150
+		}
+	}
+	TUR_150997169 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = ecchi_tur_Ali_Osmanoglu
+			portraits = {
+				army = {
+					large = GFX_portrait_yugoslavia_josef_depre
+					small = GFX_portrait_yugoslavia_josef_depre_small
+				}
+			}
+			corps_commander = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = ecchi_tur_Ali_Osmanoglu
+			portraits = {
+				army = {
+					large = GFX_portrait_sov_hazi_aslanov
+					small = GFX_portrait_sov_hazi_aslanov_small
+				}
+			}
+			corps_commander = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+	}
+	TUR_167774210 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Nuri_Bey
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { resistance_banker }
+				slot = political_advisor
+				idea_token = i_167774210
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Nuri_Bey
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+			advisor = {
+				traits = { resistance_banker }
+				slot = political_advisor
+				idea_token = i_167774210
+				cost = 150
+			}
+		}
+	}
+	TUR_167774975 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Abdulrahim_Shakir
+			portraits = {
+				navy = {
+					large = GFX_portrait_POL_jozef_unrug
+					small = GFX_portrait_POL_jozef_unrug_small
+				}
+			}
+			navy_leader = {
+				traits = { chief_engineer }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 2
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Abdulrahim_Shakir
+			portraits = {
+				navy = {
+					large = GFX_portrait_arabia_generic_navy_6
+					small = GFX_portrait_arabia_generic_navy_6_small
+				}
+			}
+			navy_leader = {
+				traits = { chief_engineer }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 2
+				coordination_skill = 1
+			}
+		}
+	}
+	TUR_167775077 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = Reshad_Shakir
+			portraits = {
+				army = {
+					large = GFX_portrait_TUR_mustafa_kemal_ataturk_military
+					small = GFX_idea_TUR_mustafa_kemal_ataturk
+				}
+			}
+			corps_commander = {
+				traits = { brilliant_strategist career_officer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = Reshad_Shakir
+			portraits = {
+				army = {
+					large = GFX_portrait_tur_mehmed_esad_pasha
+					small = GFX_portrait_tur_mehmed_esad_pasha_small
+				}
+			}
+			corps_commander = {
+				traits = { brilliant_strategist career_officer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+	}
+	TUR_167778313 = {
+		name = Shevket_Maan
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Arabia_Generic_navy_1
+				small = GFX_Portrait_Arabia_Generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	TUR_167779709 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = ecchi_Ahmed_iiii_Osmanoglu
+			portraits = {
+				army = {
+					large = GFX_Portrait_yugoslavia_vladimir_cukavac
+					small = GFX_Portrait_yugoslavia_vladimir_cukavac_small
+				}
+			}
+			corps_commander = {
+				traits = { cavalry_officer trait_reckless }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 3
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = ecchi_Ahmed_iiii_Osmanoglu
+			portraits = {
+				army = {
+					large = GFX_portrait_tur_ahmet_fevzi_pasha
+					small = GFX_portrait_tur_ahmet_fevzi_pasha_small
+				}
+			}
+			corps_commander = {
+				traits = { cavalry_officer trait_reckless }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 3
+				logistics_skill = 1
+			}
+		}
+	}
+	TUR_184552872 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = Riza_Shakir
+			portraits = {
+				army = {
+					large = GFX_Portrait_yugoslavia_ivan_gosnjak
+					small = GFX_Portrait_yugoslavia_ivan_gosnjak_small
+				}
+			}
+			corps_commander = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = Riza_Shakir
+			portraits = {
+				army = {
+					large = GFX_portrait_tur_hayrullah_fisek
+					small = GFX_portrait_tur_hayrullah_fisek_small
+				}
+			}
+			corps_commander = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+	}
+	TUR_201333400 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = Said_Eczacibashi
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_201333400
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = Said_Eczacibashi
+			portraits = {
+				civilian = {
+					small = GFX_portrait_tur_nihal_atsiz_small
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_201333400
+				cost = 150
+			}
+		}
+	}
+	TUR_218109512 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Cevad_Hasagasi
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_218109512
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Cevad_Hasagasi
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_218109512
+				cost = 150
+			}
+		}
+	}
+}

@@ -1,0 +1,28 @@
+state = {
+	id = 325
+	name = "STATE_325"
+	manpower = 3747867
+	resources = {
+		rubber = 10
+		steel = 8
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = POR
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 0
+			1298 = {
+				naval_base = 2
+			}
+		}
+		add_core_of = POR
+	}
+
+	provinces = {
+		1298 4301 7321 10175 10219 12151 13393 
+	}
+}

@@ -1,0 +1,256 @@
+characters = {
+	SWI_83890471 = {
+		name = Louis_Ruffinen
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_08
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	SWI_67115540 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Franz_Xaver_Jaggi
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { mobile_warfare_expert }
+				slot = political_advisor
+				idea_token = i_67115540
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Franz_Xaver_Jaggi
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_13
+				}
+			}
+			advisor = {
+				traits = { mobile_warfare_expert }
+				slot = political_advisor
+				idea_token = i_67115540
+				cost = 150
+			}
+		}
+	}
+	SWI_83892094 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Louis_Saillet
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Louis_Saillet
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+		}
+	}
+	SWI_100669747 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Gustav_von_Reding-Biberegg
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Gustav_von_Reding-Biberegg
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_5
+				}
+			}
+		}
+	}
+	SWI_100670853 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Andreas_Barblan
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_100670853
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Andreas_Barblan
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_100670853
+				cost = 150
+			}
+		}
+	}
+	SWI_134218573 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Augustus_RA_z
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Augustus_RA_z
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+		}
+	}
+	SWI_134220621 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Benedicht_von_Wattenwyl
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Benedicht_von_Wattenwyl
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+		}
+	}
+	SWI_134225113 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Roberto_Buffat
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_134225113
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Roberto_Buffat
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_134225113
+				cost = 150
+			}
+		}
+	}
+	SWI_150996191 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Andre_Dufour
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_150996191
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Andre_Dufour
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_150996191
+				cost = 150
+			}
+		}
+	}
+	SWI_151001577 = {
+		name = Henri_Guisan
+		portraits = {
+			army = {
+				large = GFX_portrait_SWI_henri_guisan
+				small = GFX_portrait_SWI_henri_guisan_small
+			}
+		}
+		corps_commander = {
+			traits = { engineer_officer fortress_buster infantry_officer trait_cautious }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 6
+		}
+	}
+	SWI_201327785 = {
+		name = LE_O__Christen
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_2
+				small = GFX_Portrait_France_Generic_land_2_small
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+}

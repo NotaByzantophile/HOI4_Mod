@@ -1,0 +1,41 @@
+state = {
+	id = 261
+	name = "STATE_261"
+	manpower = 5888277
+	resources = {
+		steel = 62
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = CHL
+		victory_points = {
+			650 20
+		}
+		victory_points = {
+			8194 3
+		}
+		victory_points = {
+			8222 2
+		}
+		victory_points = {
+			11000 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 0
+			dockyard = 1
+			8222 = {
+				naval_base = 7
+			}
+			air_base = 5
+		}
+		add_core_of = CHL
+	}
+
+	provinces = {
+		650 5191 5192 5228 8194 8222 11000 12914 
+	}
+}

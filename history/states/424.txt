@@ -1,0 +1,39 @@
+state = {
+	id = 424
+	name = "STATE_424"
+	manpower = 2748259
+	resources = {
+		steel = 1
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = ENG
+		victory_points = {
+			221 1
+		}
+		victory_points = {
+			322 2
+		}
+		victory_points = {
+			11253 6
+		}
+		victory_points = {
+			11374 5
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			221 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = ENG
+	}
+
+	provinces = {
+		221 271 296 322 3287 9268 11221 11253 11374 
+	}
+}

@@ -1,0 +1,27 @@
+# Naval non-MTG OOB
+units = {
+	fleet = {
+		name = "1. Escort Group"
+		naval_base = 849
+		task_force = {
+			name = "1. Escort Group"
+			location = 849
+			ship = { name = "Light Cruiser 1" definition = light_cruiser equipment = { light_cruiser_1 = {  amount = 1  owner = TUR  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Light Cruiser 2" definition = light_cruiser equipment = { light_cruiser_1 = {  amount = 1  owner = TUR  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Destroyer 1" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = TUR  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 2" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = TUR  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 3" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = TUR  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 4" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = TUR  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "1. Submarine Flotilla"
+		naval_base = 849
+		task_force = {
+			name = "1. Submarine Flotilla"
+			location = 849
+			ship = { name = "Submarine 1" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = TUR  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 2" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = TUR  version_name = "Early Submarine" } } }
+		}
+	}
+}

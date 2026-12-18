@@ -1,0 +1,27 @@
+state = {
+	id = 360
+	name = "STATE_360"
+	manpower = 646491
+	resources = {
+		coal = 158
+		oil = 10
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = FRA
+		victory_points = {
+			2056 5
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+	}
+
+	provinces = {
+		1975 2056 12707 
+	}
+}

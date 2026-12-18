@@ -1,0 +1,114 @@
+characters = {
+	KNK_67112697 = {
+		name = Epenisa_Sukuna
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Asia_Generic_2
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {  }
+		}
+	}
+	KNK_50335568 = {
+		name = Ti-Abel_Uluviti
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { liberal_journalist }
+			slot = political_advisor
+			idea_token = i_50335568
+			cost = 150
+		}
+	}
+	KNK_67109228 = {
+		name = Lubati_MEL005
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { popular_figurehead }
+			slot = political_advisor
+			idea_token = i_67109228
+			cost = 150
+		}
+	}
+	KNK_83888409 = {
+		name = ME007_Dovi
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { smooth_talking_charmer }
+			slot = political_advisor
+			idea_token = i_83888409
+			cost = 150
+		}
+	}
+	KNK_117443954 = {
+		name = Kaoua_Qaraniqio
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { popular_figurehead }
+			slot = political_advisor
+			idea_token = i_117443954
+			cost = 150
+		}
+	}
+	KNK_167774905 = {
+		name = ME008_Sukuna
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+	}
+	KNK_218105541 = {
+		name = ME005_Dovi
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+	}
+	KNK_218109036 = {
+		name = ME015_MEL003
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { fascist_demagogue }
+			slot = political_advisor
+			idea_token = i_218109036
+			cost = 150
+		}
+	}
+	KNK_218110319 = {
+		name = ME005_Tyuienon
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { liberal_journalist }
+			slot = political_advisor
+			idea_token = i_218110319
+			cost = 150
+		}
+	}
+}

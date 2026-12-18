@@ -1,0 +1,111 @@
+characters = {
+	LIB_100666061 = {
+		name = John_Houston
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_South_Africa_Political_Leader_Generic
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	LIB_100663455 = {
+		name = Raymond_Fairbanks
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_Africa_Political_Leader_Generic_small
+			}
+		}
+		advisor = {
+			traits = { political_dancer }
+			slot = political_advisor
+			idea_token = i_100663455
+			cost = 150
+		}
+	}
+	LIB_117444060 = {
+		name = Cassius_Murray
+		portraits = {
+			civilian = {
+				small = GFX_portrait_lib_edwin_barclay_small
+			}
+		}
+		advisor = {
+			traits = { prince_of_terror }
+			slot = political_advisor
+			idea_token = i_117444060
+			cost = 150
+		}
+	}
+	LIB_117445662 = {
+		name = Lewis_Mink
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_3_small
+			}
+		}
+	}
+	LIB_117448228 = {
+		name = Esau_Jeffrey
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { backroom_windbag }
+			slot = political_advisor
+			idea_token = i_117448228
+			cost = 150
+		}
+	}
+	LIB_134217729 = {
+		name = Moses_Harmon
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_Africa_Political_Leader_Generic_small
+			}
+		}
+	}
+	LIB_134221769 = {
+		name = Ulysses_Europe
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_Africa_Army_Generic
+				small = GFX_Portrait_South_Africa_Army_Generic_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 3
+		}
+	}
+	LIB_167779939 = {
+		name = Jeremiah_Grimshaw
+		portraits = {
+			civilian = {
+				small = GFX_portrait_lib_edwin_barclay_small
+			}
+		}
+	}
+	LIB_184554383 = {
+		name = LE_onard_Desdunes
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { smooth_talking_charmer }
+			slot = political_advisor
+			idea_token = i_184554383
+			cost = 150
+		}
+	}
+}

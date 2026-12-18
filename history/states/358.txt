@@ -1,0 +1,26 @@
+state = {
+	id = 358
+	name = "STATE_358"
+	manpower = 1916137
+	resources = {
+		rubber = 63
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = RAJ
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			4967 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		4967 
+	}
+}

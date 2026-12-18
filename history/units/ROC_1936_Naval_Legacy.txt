@@ -1,0 +1,862 @@
+# Naval non-MTG OOB
+units = {
+	fleet = {
+		name = "1. Carrier Group"
+		naval_base = 10068
+		task_force = {
+			name = "1. Carrier Group"
+			location = 10068
+			ship = { name = "Carrier 1" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 2" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 3" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 4" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Battleship 1" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 2" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 3" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 4" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 5" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 6" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 7" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 8" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 1" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 2" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 3" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 4" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 5" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 6" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 7" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 8" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 9" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 10" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 11" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 12" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 13" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 14" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 15" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 16" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 17" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 18" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 19" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 20" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 21" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 22" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 23" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 24" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 25" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 26" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 27" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 28" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 29" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 30" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 31" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 32" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 33" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 34" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 35" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 36" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 37" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 38" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 39" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 40" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 41" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 42" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 43" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 44" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 45" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 46" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 47" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 48" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 49" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 50" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 51" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 52" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 53" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 54" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 55" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 56" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 57" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 58" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 59" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 60" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 61" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 62" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 63" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 64" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 65" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 66" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 67" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 68" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 69" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 70" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 71" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 72" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+		}
+	}
+	fleet = {
+		name = "2. Carrier Group"
+		naval_base = 10068
+		task_force = {
+			name = "2. Carrier Group"
+			location = 10068
+			ship = { name = "Carrier 5" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 6" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 7" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 8" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Battleship 9" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 10" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 11" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 12" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 13" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 14" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 15" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 16" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 73" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 74" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 75" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 76" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 77" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 78" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 79" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 80" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 81" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 82" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 83" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 84" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 85" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 86" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 87" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 88" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 89" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 90" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 91" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 92" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 93" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 94" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 95" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 96" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 97" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 98" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 99" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 100" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 101" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 102" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 103" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 104" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 105" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 106" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 107" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 108" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 109" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 110" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 111" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 112" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 113" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 114" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 115" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 116" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 117" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 118" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 119" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 120" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 121" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 122" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 123" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 124" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 125" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 126" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 127" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 128" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 129" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 130" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 131" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 132" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 133" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 134" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 135" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 136" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 137" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 138" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 139" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 140" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 141" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 142" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 143" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 144" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+		}
+	}
+	fleet = {
+		name = "3. Carrier Group"
+		naval_base = 10068
+		task_force = {
+			name = "3. Carrier Group"
+			location = 10068
+			ship = { name = "Carrier 9" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 10" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 11" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 12" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Battleship 17" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 18" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 19" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 20" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 21" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 22" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 23" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 24" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 145" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 146" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 147" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 148" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 149" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 150" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 151" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 152" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 153" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 154" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 155" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 156" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 157" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 158" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 159" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 160" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 161" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 162" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 163" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 164" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 165" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 166" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 167" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 168" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 169" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 170" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 171" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 172" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 173" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 174" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 175" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 176" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 177" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 178" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 179" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 180" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 181" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 182" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 183" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 184" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 185" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 186" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 187" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 188" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 189" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 190" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 191" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 192" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 193" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 194" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 195" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 196" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 197" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 198" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 199" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 1" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 200" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 2" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 3" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 201" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 4" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 5" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 202" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 6" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 7" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 203" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 8" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 9" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 204" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 10" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 11" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 205" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+		}
+	}
+	fleet = {
+		name = "4. Carrier Group"
+		naval_base = 10068
+		task_force = {
+			name = "4. Carrier Group"
+			location = 10068
+			ship = { name = "Carrier 13" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 14" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 15" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 16" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Battleship 25" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 26" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 27" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 28" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 29" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 30" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 31" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 32" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Destroyer 12" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 13" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 206" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 14" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 15" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 207" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 16" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 17" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 208" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 209" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 18" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 19" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 210" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 20" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 211" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 21" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 22" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 212" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 23" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 24" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 213" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 25" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 26" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 214" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 27" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 28" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 215" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 29" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 30" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 216" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 31" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 32" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 217" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 33" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 34" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 218" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 35" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 36" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 219" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 220" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 37" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 38" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 221" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 39" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 40" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 222" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 41" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 223" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 42" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 43" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 224" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 44" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 45" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 225" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 46" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 47" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 226" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 48" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 49" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 227" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 50" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 51" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 228" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 52" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 53" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 229" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 230" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 54" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 55" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 231" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 56" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 57" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "5. Carrier Group"
+		naval_base = 10068
+		task_force = {
+			name = "5. Carrier Group"
+			location = 10068
+			ship = { name = "Carrier 17" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 18" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 19" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 20" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Battleship 33" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 34" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 35" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 36" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 37" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 38" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 39" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 40" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 232" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 58" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 59" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 233" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 60" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 61" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 234" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 62" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 235" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 63" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 64" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 236" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 65" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 66" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 237" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 67" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 68" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 238" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 69" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 70" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 239" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 71" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 72" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 240" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 241" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 73" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 74" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 242" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 75" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 76" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 243" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 77" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 78" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 244" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 79" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 80" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 245" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 81" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 82" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 246" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 83" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 247" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 84" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 85" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 248" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 86" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 87" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 249" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 88" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 89" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 250" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 90" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 91" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 251" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 252" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 92" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 93" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 253" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 94" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 95" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 254" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 96" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 97" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 255" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 98" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 99" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 256" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 100" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 101" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 257" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 102" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 103" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "6. Carrier Group"
+		naval_base = 10068
+		task_force = {
+			name = "6. Carrier Group"
+			location = 10068
+			ship = { name = "Carrier 21" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 22" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 23" definition = carrier equipment = { carrier_2 = {  amount = 1  owner = ROC  version_name = "1936 Carrier" } } }
+			ship = { name = "Battleship 41" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 42" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 43" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 44" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 45" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 46" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 258" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 104" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 259" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 105" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 106" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 260" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 107" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 108" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 261" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 262" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 109" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 110" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 263" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 111" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 112" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 264" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 113" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 114" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 265" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 115" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 116" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 266" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 117" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 118" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 267" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 119" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 120" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 268" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 121" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 122" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 269" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 123" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 124" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 270" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 125" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 271" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 126" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 127" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 272" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 273" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 128" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 129" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 274" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 130" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 131" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 275" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 132" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 133" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 276" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 134" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 135" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 277" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 136" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 137" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "1. Battle Squadron"
+		naval_base = 10068
+		task_force = {
+			name = "1. Battle Squadron"
+			location = 10068
+			ship = { name = "Battleship 47" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 48" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 49" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 50" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 278" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 138" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 139" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 279" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 140" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 141" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 280" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 142" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 143" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 281" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 144" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 145" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 282" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 146" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 283" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 284" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 147" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 148" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 285" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 149" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 150" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 286" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 151" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 152" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "2. Battle Squadron"
+		naval_base = 10068
+		task_force = {
+			name = "2. Battle Squadron"
+			location = 10068
+			ship = { name = "Battleship 51" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 52" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 53" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 54" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 287" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 153" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 154" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 288" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 155" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 156" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 289" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 157" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 158" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 290" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 159" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 160" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 291" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 161" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 162" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 292" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 163" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 164" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 293" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 294" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 165" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 166" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 295" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 167" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "3. Battle Squadron"
+		naval_base = 10068
+		task_force = {
+			name = "3. Battle Squadron"
+			location = 10068
+			ship = { name = "Battleship 55" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 56" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 57" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 58" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 296" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 168" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 169" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 297" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 170" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 171" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 298" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 172" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 173" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 299" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 174" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 175" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 300" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 176" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 177" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 301" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 178" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 179" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 302" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 180" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 181" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 303" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 182" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 183" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "4. Battle Squadron"
+		naval_base = 10068
+		task_force = {
+			name = "4. Battle Squadron"
+			location = 10068
+			ship = { name = "Battleship 59" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 60" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 61" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 62" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 304" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 305" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 184" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 185" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 306" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 186" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 187" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 307" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 188" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 308" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 189" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 190" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 309" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 191" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 192" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 310" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 193" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 194" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 311" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 195" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 196" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 312" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 197" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 198" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "5. Battle Squadron"
+		naval_base = 10068
+		task_force = {
+			name = "5. Battle Squadron"
+			location = 10068
+			ship = { name = "Battleship 63" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 64" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 65" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 66" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 313" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 199" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 200" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 314" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 201" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 202" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 315" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 316" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 203" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 204" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 317" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 205" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 206" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 318" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 207" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 208" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 319" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 209" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 320" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 210" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 211" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 321" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 212" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 213" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "6. Battle Squadron"
+		naval_base = 10068
+		task_force = {
+			name = "6. Battle Squadron"
+			location = 10068
+			ship = { name = "Battleship 67" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 68" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 69" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 70" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 322" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 214" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 215" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 323" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 216" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 217" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 324" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 218" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 219" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 325" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 326" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 220" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 221" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 327" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 222" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 223" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 328" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 224" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 225" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 329" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 226" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 227" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 330" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 228" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "7. Battle Squadron"
+		naval_base = 10068
+		task_force = {
+			name = "7. Battle Squadron"
+			location = 10068
+			ship = { name = "Battleship 71" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 72" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 73" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 74" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Destroyer 229" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 331" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 230" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 332" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 231" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 232" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 333" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 233" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 234" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 334" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 235" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 236" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 335" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 237" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 238" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 336" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 337" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 239" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 240" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 338" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 241" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 242" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 339" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 243" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "8. Battle Squadron"
+		naval_base = 10068
+		task_force = {
+			name = "8. Battle Squadron"
+			location = 10068
+			ship = { name = "Battleship 75" definition = battleship equipment = { battleship_2 = {  amount = 1  owner = ROC  version_name = "1936 Battleship" } } }
+			ship = { name = "Destroyer 244" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 340" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 245" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 246" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 341" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = ROC  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 247" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "1. Escort Group"
+		naval_base = 10068
+		task_force = {
+			name = "1. Escort Group"
+			location = 10068
+			ship = { name = "Destroyer 248" definition = destroyer equipment = { destroyer_2 = {  amount = 1  owner = ROC  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "1. Submarine Flotilla"
+		naval_base = 10068
+		task_force = {
+			name = "1. Submarine Flotilla"
+			location = 10068
+			ship = { name = "Submarine 1" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 2" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 3" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 4" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 5" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 6" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 7" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 8" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 9" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 10" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+		}
+	}
+	fleet = {
+		name = "2. Submarine Flotilla"
+		naval_base = 10068
+		task_force = {
+			name = "2. Submarine Flotilla"
+			location = 10068
+			ship = { name = "Submarine 11" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 12" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 13" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 14" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 15" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 16" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 17" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 18" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 19" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 20" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+		}
+	}
+	fleet = {
+		name = "3. Submarine Flotilla"
+		naval_base = 10068
+		task_force = {
+			name = "3. Submarine Flotilla"
+			location = 10068
+			ship = { name = "Submarine 21" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 22" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 23" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 24" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 25" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 26" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 27" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+			ship = { name = "Submarine 28" definition = submarine equipment = { submarine_1 = {  amount = 1  owner = ROC  version_name = "Early Submarine" } } }
+		}
+	}
+}

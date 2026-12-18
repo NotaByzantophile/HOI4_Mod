@@ -1,0 +1,36 @@
+state = {
+	id = 457
+	name = "STATE_457"
+	manpower = 943461
+	resources = {
+		oil = 83
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = TUR
+		victory_points = {
+			901 2
+		}
+		victory_points = {
+			1578 2
+		}
+		victory_points = {
+			1606 1
+		}
+		victory_points = {
+			2013 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = TUR
+	}
+
+	provinces = {
+		901 1549 1578 1606 1634 1938 2013 3942 6883 10804 10882 
+	}
+}

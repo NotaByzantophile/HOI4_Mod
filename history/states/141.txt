@@ -1,0 +1,41 @@
+state = {
+	id = 141
+	name = "STATE_141"
+	manpower = 6037154
+	resources = {
+		aluminium = 62
+		coal = 4
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = RAJ
+		victory_points = {
+			4291 2
+		}
+		victory_points = {
+			7013 6
+		}
+		victory_points = {
+			7177 4
+		}
+		victory_points = {
+			7232 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 0
+			dockyard = 1
+			1349 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = RAJ
+	}
+
+	provinces = {
+		1349 1405 4072 4278 4291 4353 4395 7013 7119 7177 7232 7250 7411 10019 10210 10270 10799 12105 12142 12182 12208 12269 12295 
+	}
+}

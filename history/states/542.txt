@@ -1,0 +1,33 @@
+state = {
+	id = 542
+	name = "STATE_542"
+	manpower = 927876
+	resources = {
+		steel = 6
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = GRE
+		victory_points = {
+			4170 1
+		}
+		victory_points = {
+			12058 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			4170 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = GRE
+	}
+
+	provinces = {
+		1164 4170 9940 12058 
+	}
+}

@@ -1,0 +1,44 @@
+state = {
+	id = 359
+	name = "STATE_359"
+	manpower = 2821613
+	resources = {
+		rubber = 1
+		steel = 39
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = PRE
+		victory_points = {
+			243 3
+		}
+		victory_points = {
+			334 2
+		}
+		victory_points = {
+			389 5
+		}
+		victory_points = {
+			6347 1
+		}
+		victory_points = {
+			9263 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			9263 = {
+				naval_base = 2
+			}
+		}
+		add_core_of = PRE
+	}
+
+	provinces = {
+		243 334 362 389 3295 3324 6347 9263 
+	}
+}

@@ -1,0 +1,43 @@
+state = {
+	id = 408
+	name = "STATE_408"
+	manpower = 2878693
+	resources = {
+		aluminium = 100
+		coal = 40
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = TUR
+		victory_points = {
+			940 5
+		}
+		victory_points = {
+			1122 2
+		}
+		victory_points = {
+			3951 1
+		}
+		victory_points = {
+			9878 2
+		}
+		victory_points = {
+			10041 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			1122 = {
+				naval_base = 7
+			}
+		}
+		add_core_of = TUR
+	}
+
+	provinces = {
+		784 856 869 909 940 981 1005 1119 1122 3788 3856 3876 3951 3983 4008 4127 6807 6877 6894 6945 7143 9755 9763 9811 9861 9878 10041 11792 11796 11831 11860 11898 11907 12013 12016 12096 
+	}
+}

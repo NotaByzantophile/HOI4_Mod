@@ -1,0 +1,33 @@
+state = {
+	id = 671
+	name = "STATE_671"
+	manpower = 298047
+	resources = {
+		tungsten = 14
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = USA
+		victory_points = {
+			9616 3
+		}
+		victory_points = {
+			12124 1
+		}
+		victory_points = {
+			12535 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = USA
+	}
+
+	provinces = {
+		1789 1832 3781 4778 7845 9616 9695 10556 10602 10672 12124 12535 12607 
+	}
+}

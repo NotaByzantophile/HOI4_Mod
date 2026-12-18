@@ -1,0 +1,24 @@
+state = {
+	id = 742
+	name = "STATE_742"
+	manpower = 21679
+
+	state_category = metropolis
+
+	history = {
+		owner = COL
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			5023 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = COL
+	}
+
+	provinces = {
+		5023 
+	}
+}

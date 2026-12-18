@@ -1,0 +1,264 @@
+characters = {
+	PHI_218111087 = {
+		name = HX150_HM1688
+		portraits = {
+			army = {
+				large = GFX_Portrait_Asia_Generic_land_1
+				small = GFX_Portrait_Asia_Generic_land_1_small
+			}
+			civilian = {
+				large = GFX_Portrait_Asia_Generic_land_1
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+		field_marshal = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	PHI_50335583 = {
+		name = Epifanio_Ochoa
+		portraits = {
+			army = {
+				large = GFX_Portrait_Asia_Generic_land_2
+				small = GFX_Portrait_Asia_Generic_land_2_small
+			}
+		}
+		field_marshal = {
+			traits = { engineer_officer fortress_buster }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	PHI_50338185 = {
+		name = Jorge_Centeno
+		portraits = {
+			navy = {
+				large = GFX_portrait_asia_generic_navy_8
+				small = GFX_portrait_asia_generic_navy_8_small
+			}
+		}
+		navy_leader = {
+			traits = { aviation_enthusiast }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	PHI_67113219 = {
+		name = HX108_HM1971
+		portraits = {
+			army = {
+				large = GFX_portrait_asia_generic_land_10
+				small = GFX_portrait_asia_generic_land_10_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	PHI_67115524 = {
+		name = Andres_Bonifacio
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { fascist_demagogue }
+			slot = political_advisor
+			idea_token = i_67115524
+			cost = 150
+		}
+	}
+	PHI_83888798 = {
+		name = Teodoro_Maranan
+		portraits = {
+			army = {
+				large = GFX_Portrait_Asia_Generic_land_5
+				small = GFX_Portrait_Asia_Generic_land_5_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer inflexible_strategist }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	PHI_100665646 = {
+		name = Emilio_ecchi_Aguinaldo
+		portraits = {
+			army = {
+				large = GFX_portrait_asia_generic_land_11
+				small = GFX_portrait_asia_generic_land_11_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { career_officer harsh_leader ranger }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 1
+		}
+		advisor = {
+			traits = { mass_assault_expert }
+			slot = political_advisor
+			idea_token = i_100665646
+			cost = 150
+		}
+	}
+	PHI_117443609 = {
+		name = Cleofas_Pecson
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_117443609
+			cost = 150
+		}
+	}
+	PHI_117446515 = {
+		name = HX004_HM0279
+		portraits = {
+			army = {
+				large = GFX_portrait_asia_generic_land_8
+				small = GFX_portrait_asia_generic_land_8_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	PHI_117447059 = {
+		name = JosE__Rizal
+		portraits = {
+			civilian = {
+				small = GFX_portrait_europe_generic_5_small
+			}
+		}
+		advisor = {
+			traits = { editor }
+			slot = political_advisor
+			idea_token = i_117447059
+			cost = 150
+		}
+	}
+	PHI_134221788 = {
+		name = Mariano_Laurel
+		portraits = {
+			civilian = {
+				small = GFX_portrait_europe_generic_4_small
+			}
+		}
+	}
+	PHI_134222386 = {
+		name = Pedro_Enverga
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { backroom_windbag }
+			slot = political_advisor
+			idea_token = i_134222386
+			cost = 150
+		}
+	}
+	PHI_150996619 = {
+		name = Carlos_Gorricho
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { grand_fleet_proponent }
+			slot = political_advisor
+			idea_token = i_150996619
+			cost = 150
+		}
+	}
+	PHI_167772467 = {
+		name = Apolinario_Magpantay
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { great_war_hero }
+			slot = political_advisor
+			idea_token = i_167772467
+			cost = 150
+		}
+	}
+	PHI_167773293 = {
+		name = Exequiel_Candao
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+	}
+	PHI_167777347 = {
+		name = Protasio_Laoinco
+		portraits = {
+			civilian = {
+				small = GFX_portrait_europe_generic_5_small
+			}
+		}
+		advisor = {
+			traits = { genial_anti_revolutionary }
+			slot = political_advisor
+			idea_token = i_167777347
+			cost = 150
+		}
+	}
+	PHI_167779731 = {
+		name = JosE__Yuchenco
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { technocrat }
+			slot = political_advisor
+			idea_token = i_167779731
+			cost = 150
+		}
+	}
+}

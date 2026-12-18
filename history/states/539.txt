@@ -1,0 +1,35 @@
+state = {
+	id = 539
+	name = "STATE_539"
+	manpower = 424326
+	resources = {
+		oil = 1
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = ROC
+		victory_points = {
+			8138 1
+		}
+		victory_points = {
+			12391 2
+		}
+		victory_points = {
+			12958 2
+		}
+		victory_points = {
+			12985 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+	}
+
+	provinces = {
+		8138 8202 12391 12958 12985 
+	}
+}

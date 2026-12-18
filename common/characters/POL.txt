@@ -1,0 +1,225 @@
+characters = {
+	POL_1001 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = The_Council
+			portraits = {
+				civilian = {
+					large = GFX_portrait_unknown
+				}
+			}
+			country_leader = {
+				ideology = conservatism
+				traits = {  }
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = The_Council
+			portraits = {
+				civilian = {
+					large = GFX_portrait_SPR_anarchist_commune
+				}
+			}
+			country_leader = {
+				ideology = conservatism
+				traits = {  }
+			}
+		}
+	}
+	POL_16777574 = {
+		name = Ludwik_Tur
+		portraits = {
+			army = {
+				large = GFX_portrait_POL_marian_kukiel
+				small = GFX_portrait_POL_marian_kukiel_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	POL_50331828 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Jedrzej_Nowak
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Jedrzej_Nowak
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+		}
+	}
+	POL_83890622 = {
+		name = Pavel_Fokeyev
+		portraits = {
+			army = {
+				large = GFX_portrait_POL_jozef_haller
+				small = GFX_portrait_POL_jozef_haller_small
+			}
+		}
+		corps_commander = {
+			traits = { desert_fox naval_invader }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	POL_117447982 = {
+		name = Boleslaw_Taczaneowski
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_6
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_117447982
+			cost = 150
+		}
+	}
+	POL_134217762 = {
+		name = Karol_GoL_uchowski
+		portraits = {
+			army = {
+				large = GFX_portrait_yugoslavia_josef_depre
+				small = GFX_portrait_yugoslavia_josef_depre_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer old_guard }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			traits = { grand_fleet_proponent }
+			slot = political_advisor
+			idea_token = i_134217762
+			cost = 150
+		}
+	}
+	POL_134218780 = {
+		name = Joseph_Conrad
+		portraits = {
+			civilian = {
+				small = GFX_portrait_POL_ignacy_moscicki_small
+			}
+		}
+		advisor = {
+			traits = { backroom_backstabber }
+			slot = political_advisor
+			idea_token = i_134218780
+			cost = 150
+		}
+	}
+	POL_134219781 = {
+		name = Maksymilian_Kalinowski
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_1
+			}
+		}
+	}
+	POL_150998136 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Jonasz_Langiewicz
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_150998136
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Jonasz_Langiewicz
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_13
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_150998136
+				cost = 150
+			}
+		}
+	}
+	POL_150998923 = {
+		name = Emeryk_SkL_odowski
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_1
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_150998923
+			cost = 150
+		}
+	}
+	POL_151001994 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Marceli_Rola-Zymierski
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Marceli_Rola-Zymierski
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_3
+				}
+			}
+		}
+	}
+	POL_167779840 = {
+		name = Dmitro_Slavinsky
+		portraits = {
+			civilian = {
+				small = GFX_portrait_SOV_generic_marine_infantry
+			}
+		}
+		advisor = {
+			traits = { liberal_journalist }
+			slot = political_advisor
+			idea_token = i_167779840
+			cost = 150
+		}
+	}
+}

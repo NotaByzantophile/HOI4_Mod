@@ -1,0 +1,30 @@
+state = {
+	id = 684
+	name = "STATE_684"
+	manpower = 126714
+
+	state_category = metropolis
+
+	history = {
+		owner = CHL
+		victory_points = {
+			5152 1
+		}
+		victory_points = {
+			12942 2
+		}
+		victory_points = {
+			12970 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = CHL
+	}
+
+	provinces = {
+		5152 5184 5219 8208 10975 10985 12942 12970 
+	}
+}

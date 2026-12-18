@@ -1,0 +1,36 @@
+state = {
+	id = 617
+	name = "STATE_617"
+	manpower = 301322
+	resources = {
+		tungsten = 11
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = CHL
+		victory_points = {
+			5230 3
+		}
+		victory_points = {
+			10938 1
+		}
+		victory_points = {
+			10996 2
+		}
+		victory_points = {
+			13195 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 0
+		}
+		add_core_of = CHL
+	}
+
+	provinces = {
+		5188 5230 8157 8211 8225 8240 10938 10982 10996 12917 13195 
+	}
+}

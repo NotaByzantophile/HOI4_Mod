@@ -1,0 +1,62 @@
+# Vic3ToHoI4: countries with mechanised infantry build mostly mechanised and armoured divisions; leg infantry
+# stays a minority. Countries without it (no mechanised Vic3 army and no elite corps) keep the default mix.
+vic3_mechanised_army = {
+	allowed = {
+		always = yes
+	}
+	enable = {
+		has_tech = mechanised_infantry
+	}
+	abort = {
+		NOT = { has_tech = mechanised_infantry }
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = vic3_mechanised
+		value = 45
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = armor
+		value = 15
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = 25
+	}
+}
+
+# The Weight of Numbers nations hold their line with infantry (user, 2026-12-13: "Do AI nations even build the infantry
+# templates? We should/need to be encouraging *some* of them to, namely the ones we prescribe weight of numbers to"):
+# Austria-Hungary, Russia, India and the Ottomans (VISION 6.3; the Ottomans added by the user, 2026-12-13). Role ratios add up: with vic3_mechanised_army's 45 : 15 : 25 they become
+# infantry 60, mechanised 25, armour 15 (mechanised and armour as the reserve and the breakthrough). Without mechanised
+# infantry these nations keep the default, mostly infantry, army.
+vic3_weight_of_numbers_army = {
+	allowed = {
+		OR = {
+			original_tag = AUS
+			original_tag = SOV
+			original_tag = RAJ
+			original_tag = TUR
+		}
+	}
+	enable = {
+		has_tech = mechanised_infantry
+	}
+	abort = {
+		NOT = { has_tech = mechanised_infantry }
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = 35
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = vic3_mechanised
+		value = -20
+	}
+}

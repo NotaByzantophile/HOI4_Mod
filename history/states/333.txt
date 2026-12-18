@@ -1,0 +1,40 @@
+state = {
+	id = 333
+	name = "STATE_333"
+	manpower = 3466773
+	resources = {
+		coal = 34
+		steel = 73
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = ENG
+		victory_points = {
+			385 3
+		}
+		victory_points = {
+			3242 4
+		}
+		victory_points = {
+			3379 6
+		}
+		victory_points = {
+			11257 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			3329 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = ENG
+	}
+
+	provinces = {
+		276 337 385 3242 3329 3379 11257 
+	}
+}

@@ -1,0 +1,31 @@
+state = {
+	id = 301
+	name = "STATE_301"
+	manpower = 1981433
+	resources = {
+		coal = 9
+		rubber = 82
+		steel = 2
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = ROC
+		victory_points = {
+			8201 4
+		}
+		victory_points = {
+			10988 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+	}
+
+	provinces = {
+		8201 10845 10988 12967 
+	}
+}

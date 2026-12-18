@@ -1,0 +1,33 @@
+state = {
+	id = 572
+	name = "STATE_572"
+	manpower = 737509
+	resources = {
+		tungsten = 6
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = CHL
+		victory_points = {
+			2174 2
+		}
+		victory_points = {
+			10952 2
+		}
+		victory_points = {
+			12930 4
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = CHL
+	}
+
+	provinces = {
+		2174 10952 12930 
+	}
+}

@@ -1,0 +1,120 @@
+characters = {
+	DAK_16782461 = {
+		name = Daud_al-Mahdi
+		portraits = {
+			civilian = {
+				large = GFX_portrait_lib_edwin_barclay
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {  }
+		}
+	}
+	DAK_67109003 = {
+		name = Nsangou_Njoya
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_3_small
+			}
+		}
+	}
+	DAK_67109005 = {
+		name = Nsangou_Chinje
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { grand_fleet_proponent }
+			slot = political_advisor
+			idea_token = i_67109005
+			cost = 150
+		}
+	}
+	DAK_83890402 = {
+		name = Fifen_Atangana
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_Africa_Political_Leader_Generic_small
+			}
+		}
+		advisor = {
+			traits = { adventurous_daredevil }
+			slot = political_advisor
+			idea_token = i_83890402
+			cost = 150
+		}
+	}
+	DAK_117447536 = {
+		name = Sulayman_El-Fadl
+		portraits = {
+			civilian = {
+				small = GFX_portrait_lib_edwin_barclay_small
+			}
+		}
+		advisor = {
+			traits = { genial_anti_revolutionary }
+			slot = political_advisor
+			idea_token = i_117447536
+			cost = 150
+		}
+	}
+	DAK_150998458 = {
+		name = Monjou_Fotso
+		portraits = {
+			civilian = {
+				small = GFX_portrait_lib_edwin_barclay_small
+			}
+		}
+		advisor = {
+			traits = { ideological_crusader }
+			slot = political_advisor
+			idea_token = i_150998458
+			cost = 150
+		}
+	}
+	DAK_150998984 = {
+		name = Nsangou_Douala
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { conservative_grandee }
+			slot = political_advisor
+			idea_token = i_150998984
+			cost = 150
+		}
+	}
+	DAK_201327936 = {
+		name = Ndengue_Fotso
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Africa_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { resistance_banker }
+			slot = political_advisor
+			idea_token = i_201327936
+			cost = 150
+		}
+	}
+	DAK_201333353 = {
+		name = Essomba_a_Doo
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_Africa_Political_Leader_Generic_small
+			}
+		}
+		advisor = {
+			traits = { popular_figurehead }
+			slot = political_advisor
+			idea_token = i_201333353
+			cost = 150
+		}
+	}
+}

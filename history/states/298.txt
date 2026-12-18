@@ -1,0 +1,29 @@
+state = {
+	id = 298
+	name = "STATE_298"
+	manpower = 501309
+	resources = {
+		aluminium = 1
+		coal = 12
+		oil = 2
+		steel = 1
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = FRA
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			13072 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		13072 
+	}
+}

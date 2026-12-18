@@ -1,0 +1,140 @@
+# China against the Coalition (2026-12-16): no dismissal rule can be chosen for the scenario's two factions (the Grand Coalition and
+# the Treaty States), which take and keep their members by script. Every rule below is `available` only outside them (the scripted
+# trigger cwc_not_scenario_faction, common/scripted_triggers/cwc_opening_triggers.txt). Found in the user's autosave of 10 July 1936:
+# Italy had signed (it carried the Grand Coalition's spirit and had taken the joint tree's first focus) and was not in the faction.
+# A democratic leader's AI adopts dismissal_rule_world_tension (weight 1), which puts out any member that has added more than 10%
+# world tension, and Italy alone among the partners has. The joining rules were closed the same way on 2026-12-14 (item 47), which
+# let Italy in but did not keep it.
+
+ ##   ##  ### ###  ##  #  #  ## 
+#  # #  #  #   #  #  # ## # #   
+#### #     #   #  #  # # ##  #  
+#  # #  #  #   #  #  # #  #   # 
+#  #  ##   #  ###  ##  #  # ##  
+
+
+dismissal_rule_world_tension = {
+	type = dismissal_rules
+	available = {
+		cwc_not_scenario_faction = yes	# China against the Coalition: see the note at the top of the file
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {  
+			add = 1
+			has_government = democratic
+			is_faction_leader = yes 
+		}
+	}
+	dismiss_member_trigger = {
+		has_added_tension_amount > 0.1
+	}
+}
+
+dismissal_rule_offensive_war = {
+	type = dismissal_rules
+	available = {
+		cwc_not_scenario_faction = yes	# China against the Coalition: see the note at the top of the file
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {  
+			add = 1
+			has_government = neutrality
+			is_faction_leader = yes 
+		}
+	}
+	dismiss_member_trigger = {
+		has_offensive_war_without_friend = FROM
+	}
+	ai_will_do = {
+		base = 0
+	}
+}
+
+
+### ###  ###  ##  #    ##   ##  #   # 
+ #  #  # #   #  # #   #  # #     # #  
+ #  #  # ##  #  # #   #  # # ##   #   
+ #  #  # #   #  # #   #  # #  #   #   
+### ###  ###  ##  ###  ##   ##    #   
+
+
+dismissal_rule_ideology_not_democratic = {
+	type = dismissal_rules
+	available = {
+		cwc_not_scenario_faction = yes	# China against the Coalition: see the note at the top of the file
+	}
+	visible = { has_government = democratic }
+	ai_will_do = {
+		base = 0
+	}
+
+	dismiss_member_trigger = {
+		NOT = {
+			has_government = democratic 
+		}
+	}
+}
+
+dismissal_rule_ideology_not_communism = {
+	type = dismissal_rules
+	available = {
+		cwc_not_scenario_faction = yes	# China against the Coalition: see the note at the top of the file
+	}
+	visible = { has_government = communism }
+	ai_will_do = {
+		base = 0
+	}
+
+	dismiss_member_trigger = {
+		NOT = {
+			has_government = communism 
+		}
+	}
+}
+
+dismissal_rule_ideology_communist = {
+	type = dismissal_rules
+	available = {
+		cwc_not_scenario_faction = yes	# China against the Coalition: see the note at the top of the file
+	}
+	visible = { NOT = { has_government = communism } }
+	ai_will_do = {
+		base = 0
+	}
+
+	dismiss_member_trigger = {
+		has_government = communism
+	}
+}
+
+dismissal_rule_ideology_fascist = {
+	type = dismissal_rules
+	available = {
+		cwc_not_scenario_faction = yes	# China against the Coalition: see the note at the top of the file
+	}
+	visible = { NOT = { has_government = fascism } }
+	ai_will_do = {
+		base = 0
+	}
+
+	dismiss_member_trigger = {
+		has_government = fascism
+	}
+}
+
+dismissal_rule_ideology_democratic = {
+	type = dismissal_rules
+	available = {
+		cwc_not_scenario_faction = yes	# China against the Coalition: see the note at the top of the file
+	}
+	visible = { NOT = { has_government = democratic } }
+	ai_will_do = {
+		base = 0
+	}
+
+	dismiss_member_trigger = {
+		has_government = democratic
+	}
+}

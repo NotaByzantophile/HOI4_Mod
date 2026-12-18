@@ -1,0 +1,57 @@
+# Vic3ToHoI4: the AI follows the jet chain through (user, 2026-12-12: "nations need to be able to build optimal jet
+# aircraft"). It rushes the three jet special projects (air_projects.txt, ai_will_do 100); these strategies research the
+# techs between them, which the AI weighs at 1 (x4 for majors) otherwise.
+#  - after the jet engine project: the two techs the axial jet engine project needs (jet_fighter1, jet_tactical_bomber1);
+#  - after the axial jet engine project: the fourth-tier airframes it unlocks, which the optimal jet designs fly
+#    (scenario_design/tools/plane_designs.py, ai_equipment/vic3_jets.txt).
+
+vic3_jets_to_axial = {
+	allowed = {
+		always = yes
+	}
+	enable = {
+		is_special_project_completed = sp:sp_air_jet_engine
+	}
+	abort = {
+		always = no
+	}
+
+	ai_strategy = {
+		type = research_tech
+		id = jet_fighter1
+		value = 100
+	}
+	ai_strategy = {
+		type = research_tech
+		id = jet_tactical_bomber1
+		value = 100
+	}
+}
+
+vic3_jets_modern_airframes = {
+	allowed = {
+		always = yes
+	}
+	enable = {
+		is_special_project_completed = sp:sp_air_axial_jet_engine
+	}
+	abort = {
+		always = no
+	}
+
+	ai_strategy = {
+		type = research_tech
+		id = modern_small_airframe
+		value = 100
+	}
+	ai_strategy = {
+		type = research_tech
+		id = modern_medium_airframe
+		value = 100
+	}
+	ai_strategy = {
+		type = research_tech
+		id = modern_large_airframe
+		value = 100
+	}
+}

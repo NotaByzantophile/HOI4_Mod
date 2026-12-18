@@ -1,0 +1,24 @@
+state = {
+	id = 768
+	name = "STATE_768"
+	manpower = 69604
+
+	state_category = metropolis
+
+	history = {
+		owner = ENG
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			1513 = {
+				naval_base = 2
+			}
+		}
+		add_core_of = ENG
+	}
+
+	provinces = {
+		1513 10440 
+	}
+}

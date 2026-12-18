@@ -1,0 +1,114 @@
+# The academy spirits the blank mod leaves out, as stubs that no one can see or take (FIXLIST 27q, 2026-12-18). The base game's
+# leader traits (common/unit_leader/00_traits.txt) and on-actions (07_nsb_on_actions.txt) test for them with has_idea, and each test
+# logged "is not A valid Idea" (180 lines in a short game). Defining them silences the checks without bringing them back.
+ideas = {
+	academy_spirit = {
+		bold_attack_spirit = {
+			ledger = army
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+		tenacious_defense_spirit = {
+			ledger = army
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+		meticulous_preparation_spirit = {
+			ledger = army
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+		theatre_training_spirit = {
+			ledger = army
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+		political_loyalty_spirit = {
+			ledger = army
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+		inventive_leadership_spirit = {
+			ledger = army
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+		CHI_whampoa_military_academy_spirit = {
+			ledger = army
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+	}
+	naval_academy_spirit = {
+		naval_academy_scholarships_spirit = {
+			ledger = navy
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+		best_of_the_best_naval_academy_spirit = {
+			ledger = navy
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+		signals_training_spirit = {
+			ledger = navy
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+		instilled_aggression_spirit = {
+			ledger = navy
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+		calculated_restraint_spirit = {
+			ledger = navy
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+		trade_interdiction_academy_spirit = {
+			ledger = navy
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+		fleet_in_being_academy_spirit = {
+			ledger = navy
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+		base_strike_academy_spirit = {
+			ledger = navy
+			visible = { always = no }
+			allowed = { always = no }
+			modifier = { }
+			ai_will_do = { factor = 0 }
+		}
+	}
+}

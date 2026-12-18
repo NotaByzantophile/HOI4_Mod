@@ -1,0 +1,39 @@
+state = {
+	id = 450
+	name = "STATE_450"
+	manpower = 1758795
+
+	state_category = megalopolis
+
+	history = {
+		owner = FRA
+		victory_points = {
+			3552 1
+		}
+		victory_points = {
+			6536 3
+		}
+		victory_points = {
+			9495 1
+		}
+		victory_points = {
+			9525 3
+		}
+		victory_points = {
+			11465 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			3552 = {
+				naval_base = 9
+			}
+		}
+		add_core_of = FRA
+	}
+
+	provinces = {
+		503 527 542 3552 3758 6536 6548 6572 9495 9510 9525 9867 11465 11508 11616 
+	}
+}

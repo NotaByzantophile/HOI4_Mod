@@ -1,0 +1,27 @@
+state = {
+	id = 704
+	name = "STATE_704"
+	manpower = 99427
+
+	state_category = metropolis
+
+	history = {
+		owner = SOV
+		victory_points = {
+			9228 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			9228 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = SOV
+	}
+
+	provinces = {
+		9228 
+	}
+}

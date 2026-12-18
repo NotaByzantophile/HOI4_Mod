@@ -1,0 +1,36 @@
+state = {
+	id = 489
+	name = "STATE_489"
+	manpower = 6089050
+	resources = {
+		coal = 88
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = SOV
+		victory_points = {
+			356 3
+		}
+		victory_points = {
+			3226 5
+		}
+		victory_points = {
+			9411 1
+		}
+		victory_points = {
+			11368 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+		add_core_of = SOV
+	}
+
+	provinces = {
+		236 288 302 328 352 356 398 3226 3291 3306 3335 3346 3390 6243 6305 6330 6355 6386 6411 9261 9328 9355 9384 9411 11214 11283 11310 11337 11368 
+	}
+}

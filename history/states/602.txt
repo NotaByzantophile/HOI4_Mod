@@ -1,0 +1,16 @@
+state = {
+	id = 602
+	name = "STATE_602"
+	manpower = 293813
+
+	state_category = wasteland
+	impassable = yes
+
+	history = {
+		owner = FRA
+	}
+
+	provinces = {
+		1095 1958 2049 7041 8088 10731 12711 12842 
+	}
+}

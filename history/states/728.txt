@@ -1,0 +1,34 @@
+state = {
+	id = 728
+	name = "STATE_728"
+	manpower = 502198
+
+	state_category = megalopolis
+
+	history = {
+		owner = SER
+		victory_points = {
+			982 1
+		}
+		victory_points = {
+			3922 15
+		}
+		victory_points = {
+			6970 1
+		}
+		victory_points = {
+			11583 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 0
+			air_base = 5
+		}
+		add_core_of = SER
+	}
+
+	provinces = {
+		797 982 3609 3922 3939 3956 3984 6953 6970 6998 9599 11583 11586 
+	}
+}

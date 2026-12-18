@@ -1,0 +1,36 @@
+state = {
+	id = 518
+	name = "STATE_518"
+	manpower = 892506
+	resources = {
+		rubber = 40
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = BRA
+		victory_points = {
+			2227 3
+		}
+		victory_points = {
+			7561 3
+		}
+		victory_points = {
+			10989 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			2227 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = BRA
+	}
+
+	provinces = {
+		2227 7561 10989 12961 
+	}
+}

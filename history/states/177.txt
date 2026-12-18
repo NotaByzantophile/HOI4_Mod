@@ -1,0 +1,44 @@
+state = {
+	id = 177
+	name = "STATE_177"
+	manpower = 4097314
+	resources = {
+		coal = 13
+		tungsten = 390
+	}
+
+	state_category = vic3_industrial_20
+
+	history = {
+		owner = ROC
+		victory_points = {
+			1100 2
+		}
+		victory_points = {
+			7125 5
+		}
+		victory_points = {
+			7221 1
+		}
+		victory_points = {
+			10036 3
+		}
+		victory_points = {
+			12011 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 6
+			arms_factory = 0
+			dockyard = 1
+			7221 = {
+				naval_base = 6
+			}
+		}
+		add_core_of = ROC
+	}
+
+	provinces = {
+		1100 1148 4004 7021 7125 7221 9936 9981 10036 11958 12011 
+	}
+}

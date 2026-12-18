@@ -1,0 +1,36 @@
+state = {
+	id = 492
+	name = "STATE_492"
+	manpower = 1694062
+	resources = {
+		coal = 2
+		steel = 1
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = POL
+		victory_points = {
+			3309 2
+		}
+		victory_points = {
+			3392 2
+		}
+		victory_points = {
+			11528 1
+		}
+		victory_points = {
+			13206 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces = {
+		233 277 318 406 560 3256 3281 3309 3366 3392 3393 3496 3556 6280 6306 6340 6359 6413 6415 6546 6579 9236 9304 9341 9359 11285 11341 11391 11503 11528 13206 
+	}
+}

@@ -1,0 +1,125 @@
+# Vic3ToHoI4 scenario (user, 2026-12-10): every leader skill gives 1% a level to each modifier it carries
+# (generals, field marshals and admirals). Vanilla gives 2.5% to 5% a level. Otherwise a copy of the base game's file.
+leader_coordination_skills = {
+
+	### NAVY ###
+	1 = {
+		cost = 100
+		type = navy
+		modifier = {
+			naval_coordination = 0.01
+		}
+		building_module_modifier = {
+			naval_coordination = 0.01
+			navy_org_factor = 0.01
+		}
+	}
+
+	2 = {
+		cost = 200
+		type = navy
+		modifier = {
+			naval_coordination = 0.02
+		}
+		building_module_modifier = {
+			naval_coordination = 0.02
+			navy_org_factor = 0.02
+		}
+	}
+
+	3 = {
+		cost = 400
+		type = navy
+		modifier = {
+			naval_coordination = 0.03
+		}
+		building_module_modifier = {
+			naval_coordination = 0.03
+			navy_org_factor = 0.03
+		}
+	}
+
+	4 = {
+		cost = 800
+		type = navy
+		modifier = {
+			naval_coordination = 0.04
+		}
+		building_module_modifier = {
+			naval_coordination = 0.04
+			navy_org_factor = 0.04
+		}
+	}
+
+	5 = {
+		cost = 1600
+		type = navy
+		modifier = {
+			naval_coordination = 0.05
+		}
+		building_module_modifier = {
+			naval_coordination = 0.05
+			navy_org_factor = 0.05
+		}
+	}
+
+	6 = {
+		cost = 3200
+		type = navy
+		modifier = {
+			naval_coordination = 0.06
+		}
+		building_module_modifier = {
+			naval_coordination = 0.06
+			navy_org_factor = 0.06
+		}
+	}
+
+	7 = {
+		cost = 6400
+		type = navy
+		modifier = {
+			naval_coordination = 0.07
+		}
+		building_module_modifier = {
+			naval_coordination = 0.07
+			navy_org_factor = 0.07
+		}		
+	}
+
+	8 = {
+		cost = 12800
+		type = navy
+		modifier = {
+			naval_coordination = 0.08
+		}
+		building_module_modifier = {
+			naval_coordination = 0.08
+			navy_org_factor = 0.08
+		}
+	}
+
+	9 = {
+		cost = 25600
+		type = navy
+		modifier = {
+			naval_coordination = 0.09
+		}
+		building_module_modifier = {
+			naval_coordination = 0.09
+			navy_org_factor = 0.09
+		}
+	}
+	
+	10 = {
+		cost = 51200
+		type = navy
+		modifier = {
+			naval_coordination = 0.10
+		}
+		building_module_modifier = {
+			naval_coordination = 0.10
+			navy_org_factor = 0.10
+		}
+	}
+}

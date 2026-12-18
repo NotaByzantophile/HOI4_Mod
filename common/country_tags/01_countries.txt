@@ -1,0 +1,4 @@
+SRD = "countries/Sardinia.txt"
+SIB = "countries/Siberian Republic.txt"
+SET = "countries/Settler Republic.txt"
+BSR = "countries/Basra.txt"

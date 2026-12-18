@@ -1,0 +1,452 @@
+characters = {
+	BEL_50336151 = {
+		name = Louise_Goubau
+		portraits = {
+			civilian = {
+				large = GFX_portrait_indonesia_at_van_starkenborgh
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	BEL_16777551 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Jean-Baptiste_de_Jaegher
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_16777551
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Jean-Baptiste_de_Jaegher
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_16777551
+				cost = 150
+			}
+		}
+	}
+	BEL_50332017 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Felix_Defacqz
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { headstrong }
+				slot = political_advisor
+				idea_token = i_50332017
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Felix_Defacqz
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+			advisor = {
+				traits = { headstrong }
+				slot = political_advisor
+				idea_token = i_50332017
+				cost = 150
+			}
+		}
+	}
+	BEL_83886351 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Guillaume_de_Watervliet
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { tenacious_negotiator }
+				slot = political_advisor
+				idea_token = i_83886351
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Guillaume_de_Watervliet
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_10
+				}
+			}
+			advisor = {
+				traits = { tenacious_negotiator }
+				slot = political_advisor
+				idea_token = i_83886351
+				cost = 150
+			}
+		}
+	}
+	BEL_83889923 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Diederik_Werbrouck
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_83889923
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Diederik_Werbrouck
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_83889923
+				cost = 150
+			}
+		}
+	}
+	BEL_83891667 = {
+		name = Laurent_Nalinne
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_wilhelm_ritter_von_thoma
+				small = GFX_portrait_GER_wilhelm_ritter_von_thoma_small
+			}
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	BEL_83893500 = {
+		name = Jean-Jacques_De_Munck_Moerman
+		portraits = {
+			army = {
+				large = GFX_Portrait_Germany_Generic_land_3
+				small = GFX_Portrait_Germany_Generic_land_3_small
+			}
+		}
+		field_marshal = {
+			traits = { logistics_wizard organizer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 3
+		}
+	}
+	BEL_134221574 = {
+		name = Mathias_de_Haerne
+		portraits = {
+			army = {
+				large = GFX_Portrait_Germany_Generic_land_4
+				small = GFX_Portrait_Germany_Generic_land_4_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer ranger }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+		}
+	}
+	BEL_150998873 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Fernand_Lebeau
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Fernand_Lebeau
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_10
+				}
+			}
+		}
+	}
+	BEL_150999457 = {
+		name = Diederik_van_Snick
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_wilhelm_ritter_von_thoma
+				small = GFX_portrait_GER_wilhelm_ritter_von_thoma_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer trait_reckless }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 1
+		}
+	}
+	BEL_151001797 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Jean_Lahure
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_151001797
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Jean_Lahure
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_151001797
+				cost = 150
+			}
+		}
+	}
+	BEL_167776930 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Charles_Osy
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_167776930
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Charles_Osy
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_167776930
+				cost = 150
+			}
+		}
+	}
+	BEL_167778088 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Alphonse_de_Labbeville
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Alphonse_de_Labbeville
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+		}
+	}
+	BEL_184555142 = {
+		name = LE_onard_Bethune
+		portraits = {
+			army = {
+				large = GFX_Portrait_Germany_Generic_land_2
+				small = GFX_Portrait_Germany_Generic_land_2_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	BEL_201328059 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Laurent_Jacques
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Laurent_Jacques
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_13
+				}
+			}
+		}
+	}
+	BEL_201328895 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Herman_Barthelemy
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_201328895
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Herman_Barthelemy
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_13
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_201328895
+				cost = 150
+			}
+		}
+	}
+	BEL_201333686 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Robert_van_Asseliers
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_201333686
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Robert_van_Asseliers
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_5
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_201333686
+				cost = 150
+			}
+		}
+	}
+	BEL_218109127 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Alexandre_de_Decker
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Alexandre_de_Decker
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+		}
+	}
+	BEL_218111176 = {
+		name = Jochem_Rutten
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Germany_Generic_navy_1
+				small = GFX_Portrait_Germany_Generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+}

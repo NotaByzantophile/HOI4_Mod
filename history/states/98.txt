@@ -1,0 +1,41 @@
+state = {
+	id = 98
+	name = "STATE_98"
+	manpower = 10023602
+	resources = {
+		steel = 70
+	}
+
+	state_category = vic3_industrial_30
+
+	history = {
+		owner = FRA
+		victory_points = {
+			4116 2
+		}
+		victory_points = {
+			4150 7
+		}
+		victory_points = {
+			7132 4
+		}
+		victory_points = {
+			12018 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 11
+			arms_factory = 6
+			dockyard = 3
+			7132 = {
+				naval_base = 10
+			}
+			air_base = 2
+		}
+		add_core_of = FRA
+	}
+
+	provinces = {
+		3991 4116 4150 7008 7132 10045 11923 12018 13074 
+	}
+}

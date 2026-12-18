@@ -1,0 +1,36 @@
+state = {
+	id = 753
+	name = "STATE_753"
+	manpower = 148271
+
+	state_category = metropolis
+
+	history = {
+		owner = ENG
+		victory_points = {
+			4861 1
+		}
+		victory_points = {
+			12674 3
+		}
+		victory_points = {
+			13267 1
+		}
+		victory_points = {
+			13271 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			13271 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = ENG
+	}
+
+	provinces = {
+		4861 12674 12689 13266 13267 13268 13271 
+	}
+}

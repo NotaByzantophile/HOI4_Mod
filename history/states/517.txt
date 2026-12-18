@@ -1,0 +1,27 @@
+state = {
+	id = 517
+	name = "STATE_517"
+	manpower = 1401067
+
+	state_category = megalopolis
+
+	history = {
+		owner = AUS
+		victory_points = {
+			6571 3
+		}
+		victory_points = {
+			11691 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+		add_core_of = AUS
+	}
+
+	provinces = {
+		3548 6571 9563 11536 11691 
+	}
+}

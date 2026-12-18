@@ -1,0 +1,40 @@
+state = {
+	id = 307
+	name = "STATE_307"
+	manpower = 6188066
+	resources = {
+		oil = 16
+		steel = 9
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = HOL
+		victory_points = {
+			6336 2
+		}
+		victory_points = {
+			9309 2
+		}
+		victory_points = {
+			9403 4
+		}
+		victory_points = {
+			11318 7
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 0
+			6336 = {
+				naval_base = 6
+			}
+		}
+		add_core_of = HOL
+	}
+
+	provinces = {
+		6286 6336 9309 9335 9403 11318 
+	}
+}

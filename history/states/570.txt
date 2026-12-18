@@ -1,0 +1,23 @@
+state = {
+	id = 570
+	name = "STATE_570"
+	manpower = 896094
+	resources = {
+		aluminium = 57
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = FRA
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+	}
+
+	provinces = {
+		12802 
+	}
+}

@@ -1,0 +1,27 @@
+state = {
+	id = 255
+	name = "STATE_255"
+	manpower = 1957867
+	resources = {
+		coal = 5
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = ROC
+		victory_points = {
+			8010 5
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 4
+		}
+		add_core_of = ROC
+	}
+
+	provinces = {
+		1116 1996 4435 7455 8010 10349 10810 12730 12860 
+	}
+}

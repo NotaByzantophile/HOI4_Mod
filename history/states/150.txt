@@ -1,0 +1,28 @@
+state = {
+	id = 150
+	name = "STATE_150"
+	manpower = 2124595
+	resources = {
+		steel = 55
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = ENG
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			2188 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = ENG
+	}
+
+	provinces = {
+		2188 
+	}
+}

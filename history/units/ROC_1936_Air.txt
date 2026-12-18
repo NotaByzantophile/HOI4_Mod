@@ -1,0 +1,233 @@
+# Carrier air groups: every carrier starts with a full deck
+air_wings = {
+	"Carrier 1" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 2" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 3" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 4" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 5" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 6" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 7" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 8" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 9" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 10" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 11" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 12" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 13" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 14" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 15" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 16" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 17" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 18" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 19" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 20" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 21" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 22" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+	"Carrier 23" = {
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Fighter" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+		cv_small_plane_naval_bomber_airframe_1 = { owner = ROC amount = 10 version_name = "Basic Carrier Naval Bomber" }
+	}
+}

@@ -1,0 +1,37 @@
+state = {
+	id = 552
+	name = "STATE_552"
+	manpower = 1275374
+	resources = {
+		coal = 1
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = POR
+		victory_points = {
+			924 3
+		}
+		victory_points = {
+			980 3
+		}
+		victory_points = {
+			11805 20
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			970 = {
+				naval_base = 3
+			}
+			air_base = 5
+		}
+		add_core_of = POR
+	}
+
+	provinces = {
+		924 970 980 3861 11805 
+	}
+}

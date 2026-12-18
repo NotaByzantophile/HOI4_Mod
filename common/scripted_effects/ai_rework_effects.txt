@@ -1,0 +1,170 @@
+############################################################################################################
+# AI rework: country updates (Vic3ToHoI4 blank mod, 2026-12-12). Design: drafts/ai_rework.md.
+# Called for AI countries only (ai_rework_on_actions.txt). Nothing here adds equipment, manpower, factories,
+# divisions or modifiers: the effects only set flags and variables that the strategies read.
+############################################################################################################
+
+# ---------------------------------------------------------------- weekly: crisis flags (with hysteresis) and the pause rhythm
+airw_weekly_update = {
+	# fielded equipment: the lower of the infantry-equipment and mechanised-equipment ratios in the armies
+	set_temp_variable = { airw_eq = 1 }
+	if = {
+		limit = { check_variable = { num_target_equipment_in_armies_k@infantry_equipment > 0 } }
+		set_temp_variable = { airw_r = num_equipment_in_armies_k@infantry_equipment }
+		divide_temp_variable = { airw_r = num_target_equipment_in_armies_k@infantry_equipment }
+		if = { limit = { check_variable = { airw_r < airw_eq } } set_temp_variable = { airw_eq = airw_r } }
+	}
+	if = {
+		limit = { check_variable = { num_target_equipment_in_armies_k@mechanized_equipment > 0 } }
+		set_temp_variable = { airw_r = num_equipment_in_armies_k@mechanized_equipment }
+		divide_temp_variable = { airw_r = num_target_equipment_in_armies_k@mechanized_equipment }
+		if = { limit = { check_variable = { airw_r < airw_eq } } set_temp_variable = { airw_eq = airw_r } }
+	}
+	set_variable = { airw_fielded_eq = airw_eq }
+
+	if = {
+		limit = { has_war = yes has_capitulated = no }
+		# equipment: hold under 75% fielded, resume over 85%
+		if = {
+			limit = { NOT = { has_country_flag = airw_eq_crisis } check_variable = { airw_fielded_eq < 0.75 } }
+			set_country_flag = airw_eq_crisis
+		}
+		else_if = {
+			limit = { has_country_flag = airw_eq_crisis check_variable = { airw_fielded_eq > 0.85 } }
+			clr_country_flag = airw_eq_crisis
+		}
+		# manpower: hold under 500 men per military factory, resume over 800
+		if = {
+			limit = { NOT = { has_country_flag = airw_manpower_crisis } manpower_per_military_factory < 500 }
+			set_country_flag = airw_manpower_crisis
+		}
+		else_if = {
+			limit = { has_country_flag = airw_manpower_crisis manpower_per_military_factory > 800 }
+			clr_country_flag = airw_manpower_crisis
+		}
+		# collapse: hold over 10% surrender progress, resume under 5%
+		if = {
+			limit = { NOT = { has_country_flag = airw_surrender_crisis } surrender_progress > 0.10 }
+			set_country_flag = airw_surrender_crisis
+		}
+		else_if = {
+			limit = { has_country_flag = airw_surrender_crisis surrender_progress < 0.05 }
+			clr_country_flag = airw_surrender_crisis
+		}
+		# pause rhythm: a 10-14 day pause, then no new pause for 60-90 days from its start. The first pause of a war
+		# comes 3-9 weeks in, never in the opening week (Frontline AI staggers its start the same way).
+		if = {
+			limit = { NOT = { has_country_flag = airw_war_rhythm } }
+			set_country_flag = airw_war_rhythm
+			random_list = {
+				34 = { set_country_flag = { flag = airw_pause_cooldown value = 1 days = 21 } }
+				33 = { set_country_flag = { flag = airw_pause_cooldown value = 1 days = 42 } }
+				33 = { set_country_flag = { flag = airw_pause_cooldown value = 1 days = 63 } }
+			}
+		}
+		else_if = {
+			limit = { NOT = { has_country_flag = airw_pause } NOT = { has_country_flag = airw_pause_cooldown } }
+			random_list = {
+				25 = { set_country_flag = { flag = airw_pause value = 1 days = 10 } set_country_flag = { flag = airw_pause_cooldown value = 1 days = 60 } }
+				25 = { set_country_flag = { flag = airw_pause value = 1 days = 11 } set_country_flag = { flag = airw_pause_cooldown value = 1 days = 70 } }
+				25 = { set_country_flag = { flag = airw_pause value = 1 days = 12 } set_country_flag = { flag = airw_pause_cooldown value = 1 days = 80 } }
+				25 = { set_country_flag = { flag = airw_pause value = 1 days = 14 } set_country_flag = { flag = airw_pause_cooldown value = 1 days = 90 } }
+			}
+		}
+	}
+	else = {
+		clr_country_flag = airw_eq_crisis
+		clr_country_flag = airw_manpower_crisis
+		clr_country_flag = airw_surrender_crisis
+		clr_country_flag = airw_war_rhythm
+	}
+}
+
+# ---------------------------------------------------------------- monthly: civilian or military construction
+# Pc = 2160 / (1 + b_c) days for one free civilian factory to build a civilian factory (10,800 at 5 a day),
+# Pm = 1440 / (1 + b_m) days to build a military factory (7,200), g = consumer goods share of all factories,
+# R = g Pc / ((1 - g) Pm). Civilian while days left > 6 Pc / ((1 - g) (3 + R)). Derivation: tools/civ_mil.py.
+airw_construction_update = {
+	set_country_flag = airw_construction_set
+	set_temp_variable = { airw_bc = 1 }
+	add_to_temp_variable = { airw_bc = modifier@production_speed_buildings_factor }
+	add_to_temp_variable = { airw_bc = modifier@production_speed_industrial_complex_factor }
+	set_temp_variable = { airw_bm = 1 }
+	add_to_temp_variable = { airw_bm = modifier@production_speed_buildings_factor }
+	add_to_temp_variable = { airw_bm = modifier@production_speed_arms_factory_factor }
+	set_temp_variable = { airw_g = 1 }
+	add_to_temp_variable = { airw_g = modifier@consumer_goods_factor }
+	multiply_temp_variable = { airw_g = modifier@consumer_goods_expected_value }
+	set_temp_variable = { airw_left = global.airw_horizon_days }
+	subtract_from_temp_variable = { airw_left = global.num_days }
+	# Two corrections of 2026-12-16, after the user's game ("China is building military factories at game start despite having a -60%
+	# construction penalty and continuing to build them despite making no progress building them due to the depression as well"): by
+	# 10 July 1936 China's queue held 65 arms factories and one civilian factory, the furthest at 5,837 of 7,200, none finished.
+	# (1) The Consumer Republic builds arms factories at -60% and civilian ones at +30%. The rule below reckons as if today's modifiers
+	#     lasted to 1945, and with 70% consumer goods it found no civilian factory worth building, so it chose arms factories at the
+	#     penalised speed. A country whose arms factories go up at under six tenths of the speed of its civilian ones is not on arms yet:
+	#     it builds civilian factories. In tools/civ_mil.py this takes China from 98.1% to 103.5% of the model's benchmark (civilian to
+	#     1940, when A Terrible Resolve turns the speeds round) and leaves the coalition (98.1%) and the United States (97.2%) as they were.
+	# (2) The Crisis Whist's construction penalty passes, and falls on both kinds alike: it is taken out of the reckoning.
+	set_temp_variable = { airw_slump = 0 }
+	if = { limit = { has_variable = ROC_cw_m_con } add_to_temp_variable = { airw_slump = ROC_cw_m_con } }
+	if = { limit = { has_variable = ROC_cw_d_con } add_to_temp_variable = { airw_slump = ROC_cw_d_con } }
+	subtract_from_temp_variable = { airw_bc = airw_slump }
+	subtract_from_temp_variable = { airw_bm = airw_slump }
+	set_temp_variable = { airw_gap = airw_bc }
+	multiply_temp_variable = { airw_gap = 0.6 }
+
+	if = {
+		limit = { check_variable = { airw_bc > 0.05 } check_variable = { airw_bm < airw_gap } }
+		set_country_flag = airw_build_civ
+	}
+	else_if = {
+		limit = {
+			check_variable = { airw_bc > 0.05 }
+			check_variable = { airw_bm > 0.05 }
+			check_variable = { airw_g < 0.95 }
+			check_variable = { airw_left > 0 }
+		}
+		set_temp_variable = { airw_pc = 2160 }
+		divide_temp_variable = { airw_pc = airw_bc }
+		set_temp_variable = { airw_pm = 1440 }
+		divide_temp_variable = { airw_pm = airw_bm }
+		set_temp_variable = { airw_1g = 1 }
+		subtract_from_temp_variable = { airw_1g = airw_g }
+		# R = g Pc / ((1 - g) Pm)
+		set_temp_variable = { airw_R = airw_g }
+		multiply_temp_variable = { airw_R = airw_pc }
+		divide_temp_variable = { airw_R = airw_1g }
+		divide_temp_variable = { airw_R = airw_pm }
+		# threshold = 6 Pc / ((1 - g) (3 + R))
+		set_temp_variable = { airw_den = airw_R }
+		add_to_temp_variable = { airw_den = 3 }
+		multiply_temp_variable = { airw_den = airw_1g }
+		set_temp_variable = { airw_thr = airw_pc }
+		multiply_temp_variable = { airw_thr = 6 }
+		divide_temp_variable = { airw_thr = airw_den }
+		set_variable = { airw_civ_threshold_days = airw_thr }
+		if = {
+			limit = { check_variable = { airw_left > airw_thr } }
+			set_country_flag = airw_build_civ
+		}
+		else = { clr_country_flag = airw_build_civ }
+	}
+	else = { clr_country_flag = airw_build_civ }
+}
+
+# ---------------------------------------------------------------- weekly: one game.log line per AI country at war (observer tests)
+airw_telemetry = {
+	set_temp_variable = { airw_t_pause = 0 }
+	if = { limit = { has_country_flag = airw_pause } set_temp_variable = { airw_t_pause = 1 } }
+	set_temp_variable = { airw_t_eq = 0 }
+	if = { limit = { has_country_flag = airw_eq_crisis } set_temp_variable = { airw_t_eq = 1 } }
+	set_temp_variable = { airw_t_mp = 0 }
+	if = { limit = { has_country_flag = airw_manpower_crisis } set_temp_variable = { airw_t_mp = 1 } }
+	set_temp_variable = { airw_t_civ = 0 }
+	if = { limit = { has_country_flag = airw_build_civ } set_temp_variable = { airw_t_civ = 1 } }
+	set_temp_variable = { airw_t_div = num_divisions }
+	set_temp_variable = { airw_t_mil = num_of_military_factories }
+	set_temp_variable = { airw_t_civs = num_of_civilian_factories }
+	log = "[AIRW] [GetDateText] [Root.GetTag] fielded_eq=[?airw_fielded_eq] eq_crisis=[?airw_t_eq] mp_crisis=[?airw_t_mp] pause=[?airw_t_pause] build_civ=[?airw_t_civ] civ_threshold_days=[?airw_civ_threshold_days] divisions=[?airw_t_div] mils=[?airw_t_mil] civs=[?airw_t_civs]"
+}

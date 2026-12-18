@@ -1,0 +1,30 @@
+state = {
+	id = 374
+	name = "STATE_374"
+	manpower = 4020989
+	resources = {
+		steel = 3
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = SPR
+		victory_points = {
+			13071 5
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 0
+			13071 = {
+				naval_base = 7
+			}
+		}
+		add_core_of = SPR
+	}
+
+	provinces = {
+		13071 
+	}
+}

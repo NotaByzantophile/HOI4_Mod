@@ -1,0 +1,352 @@
+characters = {
+	ALB_184549625 = {
+		name = Ibrahim_Toptani
+		portraits = {
+			civilian = {
+				large = GFX_portrait_yugoslavia_peter_ii_old
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	ALB_16777575 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Ramush_Konica
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_16777575
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Ramush_Konica
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_16777575
+				cost = 150
+			}
+		}
+	}
+	ALB_67112210 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Davud_Poga
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_67112210
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Davud_Poga
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_67112210
+				cost = 150
+			}
+		}
+	}
+	ALB_67113415 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Ahmet_Zogu
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { communist_revolutionary }
+				slot = political_advisor
+				idea_token = i_67113415
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Ahmet_Zogu
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+			advisor = {
+				traits = { communist_revolutionary }
+				slot = political_advisor
+				idea_token = i_67113415
+				cost = 150
+			}
+		}
+	}
+	ALB_83889668 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Vilhelm_ecchi_of_Wied
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_83889668
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Vilhelm_ecchi_of_Wied
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_83889668
+				cost = 150
+			}
+		}
+	}
+	ALB_100666069 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Petro_Dine
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { tenacious_negotiator }
+				slot = political_advisor
+				idea_token = i_100666069
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Petro_Dine
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+			advisor = {
+				traits = { tenacious_negotiator }
+				slot = political_advisor
+				idea_token = i_100666069
+				cost = 150
+			}
+		}
+	}
+	ALB_117440548 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Ahmet_Taushani
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_117440548
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Ahmet_Taushani
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_117440548
+				cost = 150
+			}
+		}
+	}
+	ALB_117440629 = {
+		name = Skender_Zogu
+		portraits = {
+			army = {
+				large = GFX_Portrait_yugoslavia_petar_kosic
+				small = GFX_Portrait_yugoslavia_petar_kosic_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 3
+		}
+	}
+	ALB_117442964 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Iliaz_Zogu
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Iliaz_Zogu
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+		}
+	}
+	ALB_134220946 = {
+		name = ecchi_Cerciz_ecchi_Topulli
+		portraits = {
+			army = {
+				large = GFX_portrait_TUR_mustafa_kemal_ataturk_military
+				small = GFX_idea_TUR_mustafa_kemal_ataturk
+			}
+		}
+		corps_commander = {
+			traits = { engineer_officer harsh_leader infantry_officer trait_mountaineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	ALB_151000728 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Behxhet_Toptani
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_151000728
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Behxhet_Toptani
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_151000728
+				cost = 150
+			}
+		}
+	}
+	ALB_184553308 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Qazim_Pashe_Tepelena
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Qazim_Pashe_Tepelena
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_10
+				}
+			}
+		}
+	}
+	ALB_201328689 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Enver_Vlora
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Enver_Vlora
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+		}
+	}
+	ALB_201333466 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Fejzi_Zogu
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Fejzi_Zogu
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+		}
+	}
+}

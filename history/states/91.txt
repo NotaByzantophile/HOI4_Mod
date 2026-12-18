@@ -1,0 +1,37 @@
+state = {
+	id = 91
+	name = "STATE_91"
+	manpower = 7216530
+	resources = {
+		steel = 3
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = ROC
+		victory_points = {
+			4581 1
+		}
+		victory_points = {
+			10148 5
+		}
+		victory_points = {
+			10366 4
+		}
+		victory_points = {
+			12329 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 0
+			air_base = 1
+		}
+		add_core_of = ROC
+	}
+
+	provinces = {
+		1243 1312 1382 4277 4300 4374 4389 4492 4578 4581 4595 4636 4638 4686 7243 7392 7486 7556 7597 7600 7657 7706 7777 10148 10179 10220 10275 10277 10353 10366 10452 10506 10508 10601 10603 12121 12177 12329 12340 12385 12397 12471 12487 12640 12658 
+	}
+}

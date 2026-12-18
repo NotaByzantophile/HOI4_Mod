@@ -1,0 +1,31 @@
+state = {
+	id = 514
+	name = "STATE_514"
+	manpower = 593637
+	resources = {
+		chromium = 35
+		steel = 1
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = AST
+		victory_points = {
+			1263 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			1263 = {
+				naval_base = 2
+			}
+		}
+		add_core_of = AST
+	}
+
+	provinces = {
+		1263 4268 
+	}
+}

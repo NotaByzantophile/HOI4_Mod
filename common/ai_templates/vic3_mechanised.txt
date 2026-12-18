@@ -1,0 +1,2 @@
+# Vic3ToHoI4: the mechanised role (vic3_mechanised) is defined in generic.txt with the decided 30-wide templates
+# (2026-12-12). This file is kept empty so no second, 18-wide entry targets the role.

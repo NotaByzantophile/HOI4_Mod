@@ -1,0 +1,30 @@
+state = {
+	id = 690
+	name = "STATE_690"
+	manpower = 1711638
+
+	state_category = metropolis
+
+	history = {
+		owner = ELS
+		victory_points = {
+			2031 3
+		}
+		victory_points = {
+			8017 1
+		}
+		victory_points = {
+			12865 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = ELS
+	}
+
+	provinces = {
+		2031 8017 12865 
+	}
+}

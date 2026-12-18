@@ -1,0 +1,44 @@
+state = {
+	id = 225
+	name = "STATE_225"
+	manpower = 8787730
+	resources = {
+		coal = 83
+		steel = 62
+	}
+
+	state_category = vic3_industrial_20
+
+	history = {
+		owner = SPR
+		victory_points = {
+			871 4
+		}
+		victory_points = {
+			962 2
+		}
+		victory_points = {
+			6817 2
+		}
+		victory_points = {
+			9896 5
+		}
+		victory_points = {
+			13222 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 5
+			arms_factory = 1
+			dockyard = 1
+			962 = {
+				naval_base = 8
+			}
+		}
+		add_core_of = SPR
+	}
+
+	provinces = {
+		871 962 3799 3873 4098 6817 6856 6906 6959 9896 13222 
+	}
+}

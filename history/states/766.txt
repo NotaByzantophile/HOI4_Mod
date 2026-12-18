@@ -1,0 +1,21 @@
+state = {
+	id = 766
+	name = "STATE_766"
+	manpower = 36244
+
+	state_category = metropolis
+
+	history = {
+		owner = CHL
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = CHL
+	}
+
+	provinces = {
+		1280 13294 
+	}
+}

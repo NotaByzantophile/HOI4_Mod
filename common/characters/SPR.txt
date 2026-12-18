@@ -1,0 +1,369 @@
+characters = {
+	SPR_1000 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = The_Council
+			portraits = {
+				civilian = {
+					large = GFX_portrait_unknown
+				}
+			}
+			country_leader = {
+				ideology = anti_revisionism
+				traits = {  }
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = The_Council
+			portraits = {
+				civilian = {
+					large = GFX_portrait_SPR_anarchist_commune
+				}
+			}
+			country_leader = {
+				ideology = anti_revisionism
+				traits = {  }
+			}
+		}
+	}
+	SPR_4421 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Maria_Cristina_de_Borbon
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { backroom_backstabber }
+				slot = political_advisor
+				idea_token = i_4421
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Maria_Cristina_de_Borbon
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_5
+				}
+			}
+			advisor = {
+				traits = { backroom_backstabber }
+				slot = political_advisor
+				idea_token = i_4421
+				cost = 150
+			}
+		}
+	}
+	SPR_33554515 = {
+		name = Francisco_Franco
+		portraits = {
+			army = {
+				large = GFX_portrait_spain_francisco_franco
+				small = GFX_portrait_spain_francisco_franco_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { career_officer desert_fox harsh_leader trait_cautious }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 1
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_33554515
+			cost = 150
+		}
+	}
+	SPR_33554598 = {
+		name = Manuel_Vilalta
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_2
+				small = GFX_Portrait_Europe_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = { battleship_adherent }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	SPR_33554720 = {
+		name = Jaime_de_AlO_s
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+	}
+	SPR_50331948 = {
+		name = Alfonso_Colon
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+	}
+	SPR_67109055 = {
+		name = Carlos_de_Godoy
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+		advisor = {
+			traits = { genial_anti_revolutionary }
+			slot = political_advisor
+			idea_token = i_67109055
+			cost = 150
+		}
+	}
+	SPR_83892203 = {
+		name = Pablo_Iglesias_Posse
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+		advisor = {
+			traits = { editor }
+			slot = political_advisor
+			idea_token = i_83892203
+			cost = 150
+		}
+	}
+	SPR_100670765 = {
+		name = Rafael_2_LO_pez_de_Haro
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+		advisor = {
+			traits = { fascist_demagogue }
+			slot = political_advisor
+			idea_token = i_100670765
+			cost = 150
+		}
+	}
+	SPR_117440528 = {
+		name = Gaspar_de_ZufI_a
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+	}
+	SPR_117446197 = {
+		name = Isidro_Munoz
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+	}
+	SPR_117446498 = {
+		name = Genaro_Villota
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_14
+				small = GFX_portrait_europe_generic_land_14_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	SPR_134217944 = {
+		name = Santiago_de_ZufI_a
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+	}
+	SPR_134221897 = {
+		name = Nicolas_Alcala_ecchi_Samora
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+		advisor = {
+			traits = { anti_communist }
+			slot = political_advisor
+			idea_token = i_134221897
+			cost = 150
+		}
+	}
+	SPR_134224996 = {
+		name = Pablo_ecchi_Picasso
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+		advisor = {
+			traits = { democratic_crusader }
+			slot = political_advisor
+			idea_token = i_134224996
+			cost = 150
+		}
+	}
+	SPR_150997466 = {
+		name = Baldomero_de_Carvajal
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+	}
+	SPR_150997596 = {
+		name = Damaso_de_Bago
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_3
+				small = GFX_Portrait_Europe_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = { arctic_water_expert bold }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	SPR_150999994 = {
+		name = Melquiades_Alvarez
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+		advisor = {
+			traits = { conservative_grandee }
+			slot = political_advisor
+			idea_token = i_150999994
+			cost = 150
+		}
+	}
+	SPR_167774512 = {
+		name = Mariano_de_Riquer
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_2
+				small = GFX_Portrait_Europe_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	SPR_167776241 = {
+		name = Santiago_del_Rosario_Vereterra
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_19
+				small = GFX_idea_europe_generic_land_19
+			}
+		}
+		corps_commander = {
+			traits = { career_officer infantry_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 5
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	SPR_167777350 = {
+		name = Gonzalo_PajarO_n
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_3
+				small = GFX_Portrait_Europe_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	SPR_167778530 = {
+		name = Gaspar_del_Rosario_FalcO_
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_2
+				small = GFX_Portrait_Europe_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = { caustic_personality chief_engineer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	SPR_184555697 = {
+		name = Diego_Gil
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_15
+				small = GFX_portrait_europe_generic_land_15_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	SPR_218110149 = {
+		name = Joaquin_JordA_n_de_UrrI_es
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+		advisor = {
+			traits = { great_war_hero }
+			slot = political_advisor
+			idea_token = i_218110149
+			cost = 150
+		}
+	}
+}

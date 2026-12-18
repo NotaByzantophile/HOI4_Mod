@@ -1,0 +1,22 @@
+ITA_unite_italy_effect = {
+            if = {
+                limit = { is_potential_friend_of_ROOT = yes }
+                if = {
+                    limit = {
+                        ROOT = { has_completed_focus = ITA_italian_ambitions }
+                    }
+                    country_event = { id = unification_italy.10 hours = 12 random_hours = 12 }
+                }
+            }
+            else_if = {
+                limit = { is_ally_with = ROOT }
+                custom_effect_tooltip = ITA_already_allied
+            }
+            else = {
+                every_state = {
+                    tooltip = ITA_claim_states
+                    limit = { has_state_flag = original_owner_@PREV is_owned_by_ROOT_or_ally = no }
+                    add_claim_by = ROOT
+                }
+            }
+        }

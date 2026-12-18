@@ -1,0 +1,41 @@
+state = {
+	id = 245
+	name = "STATE_245"
+	manpower = 3962401
+	resources = {
+		oil = 29
+		steel = 258
+	}
+
+	state_category = vic3_industrial_20
+
+	history = {
+		owner = PRE
+		victory_points = {
+			3368 2
+		}
+		victory_points = {
+			6389 5
+		}
+		victory_points = {
+			11331 4
+		}
+		victory_points = {
+			11366 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 4
+			dockyard = 1
+			11331 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = PRE
+	}
+
+	provinces = {
+		317 332 3231 3368 6257 6389 9320 11251 11331 11366 13258 
+	}
+}

@@ -1,0 +1,33 @@
+state = {
+	id = 726
+	name = "STATE_726"
+	manpower = 599816
+
+	state_category = metropolis
+
+	history = {
+		owner = TUR
+		victory_points = {
+			1204 1
+		}
+		victory_points = {
+			4151 1
+		}
+		victory_points = {
+			7139 1
+		}
+		victory_points = {
+			11954 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = TUR
+	}
+
+	provinces = {
+		1062 1127 1130 1186 1198 1204 4060 4063 4120 4133 4136 4151 4200 7063 7076 7082 7139 7206 9977 9992 10049 10120 10123 11954 12025 12079 12094 13078 
+	}
+}

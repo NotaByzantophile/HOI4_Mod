@@ -1,0 +1,39 @@
+# Vic3ToHoI4: Infantry Radios. Puts radios (Radio I-IV, from the radio techs) into infantry-type battalions.
+# Researching radio alone does not change divisions; this tech does.
+technologies = {
+	vic3_infantry_radios = {
+		research_cost = 1.5
+		start_year = 1940
+
+		# In the support tab below Radio, which leads to it (user, 2026-12-11: in the electronics tab it had no tree
+		# of its own and showed in atomic research's place).
+		folder = {
+			name = support_folder
+			position = { x = 11 y = 11 }
+		}
+
+		infantry = {
+			need = {
+				radio_equipment = 6
+			}
+		}
+		motorized = {
+			need = {
+				radio_equipment = 10
+			}
+		}
+		mechanized = {
+			need = {
+				radio_equipment = 10
+			}
+		}
+
+		categories = {
+			electronics
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

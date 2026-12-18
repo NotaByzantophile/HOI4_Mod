@@ -1,0 +1,35 @@
+state = {
+	id = 340
+	name = "STATE_340"
+	manpower = 2158360
+	resources = {
+		coal = 69
+		oil = 24
+		steel = 2
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = USA
+		victory_points = {
+			4865 5
+		}
+		victory_points = {
+			10582 1
+		}
+		victory_points = {
+			12699 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+		add_core_of = USA
+	}
+
+	provinces = {
+		1663 1740 1756 4668 4742 4865 7764 7818 10582 10651 10662 12573 12699 
+	}
+}

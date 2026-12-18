@@ -1,0 +1,45 @@
+state = {
+	id = 184
+	name = "STATE_184"
+	manpower = 3740938
+	resources = {
+		coal = 75
+		oil = 58
+		steel = 16
+	}
+
+	state_category = vic3_industrial_20
+
+	history = {
+		owner = NZL
+		victory_points = {
+			2197 5
+		}
+		victory_points = {
+			2211 4
+		}
+		victory_points = {
+			4819 3
+		}
+		victory_points = {
+			8241 3
+		}
+		victory_points = {
+			12632 3
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 0
+			2211 = {
+				naval_base = 10
+			}
+			air_base = 1
+		}
+		add_core_of = NZL
+	}
+
+	provinces = {
+		2197 2203 2211 4819 5195 7839 8204 8212 8232 8241 10650 12632 12966 12974 12980 12988 
+	}
+}

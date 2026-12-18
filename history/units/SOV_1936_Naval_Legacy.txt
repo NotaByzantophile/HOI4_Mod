@@ -1,0 +1,49 @@
+# Naval non-MTG OOB
+units = {
+	fleet = {
+		name = "1. Battle Squadron"
+		naval_base = 6445
+		task_force = {
+			name = "1. Battle Squadron"
+			location = 6445
+			ship = { name = "Battleship 1" definition = battleship equipment = { battleship_1 = {  amount = 1  owner = SOV  version_name = "Early Battleship" } } }
+			ship = { name = "Light Cruiser 1" definition = light_cruiser equipment = { light_cruiser_1 = {  amount = 1  owner = SOV  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Destroyer 1" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 2" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 3" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 4" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 5" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "1. Escort Group"
+		naval_base = 6445
+		task_force = {
+			name = "1. Escort Group"
+			location = 6445
+			ship = { name = "Destroyer 6" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 7" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 8" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 9" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 10" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 11" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 12" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 13" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "2. Escort Group"
+		naval_base = 6445
+		task_force = {
+			name = "2. Escort Group"
+			location = 6445
+			ship = { name = "Destroyer 14" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 15" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 16" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 17" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 18" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 19" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 20" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = SOV  version_name = "Early Destroyer" } } }
+		}
+	}
+}

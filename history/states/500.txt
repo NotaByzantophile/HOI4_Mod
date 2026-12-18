@@ -1,0 +1,16 @@
+state = {
+	id = 500
+	name = "STATE_500"
+	manpower = 358692
+
+	state_category = wasteland
+	impassable = yes
+
+	history = {
+		owner = TUR
+	}
+
+	provinces = {
+		1143 7216 10127 12764 
+	}
+}

@@ -1,0 +1,39 @@
+state = {
+	id = 48
+	name = "STATE_48"
+	manpower = 23098284
+	resources = {
+		coal = 33
+		oil = 34
+		steel = 1
+	}
+
+	state_category = vic3_industrial_50
+
+	history = {
+		owner = RAJ
+		victory_points = {
+			8007 11
+		}
+		victory_points = {
+			9084 3
+		}
+		victory_points = {
+			10173 3
+		}
+		victory_points = {
+			10843 7
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 32
+			arms_factory = 0
+			air_base = 2
+		}
+		add_core_of = RAJ
+	}
+
+	provinces = {
+		1107 4979 7903 8007 8106 9084 10066 10139 10173 10843 10887 10898 12005 12792 
+	}
+}

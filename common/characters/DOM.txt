@@ -1,0 +1,122 @@
+characters = {
+	DOM_184553162 = {
+		name = Benigno_Zayas
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_South_America_Generic_2
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	DOM_83893837 = {
+		name = Domingo_Laredo
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+	}
+	DOM_117445591 = {
+		name = Desiderio_Ogando
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+	}
+	DOM_134218195 = {
+		name = Ceferino_Colon
+		portraits = {
+			army = {
+				large = GFX_portrait_south_america_generic_land_8
+				small = GFX_portrait_south_america_generic_land_8_small
+			}
+		}
+		corps_commander = {
+			traits = { ranger }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	DOM_134224834 = {
+		name = Gregorio_Carmona
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { anti_communist }
+			slot = political_advisor
+			idea_token = i_134224834
+			cost = 150
+		}
+	}
+	DOM_150999258 = {
+		name = Jose_Celso_Morel
+		portraits = {
+			civilian = {
+				small = GFX_portrait_lib_edwin_barclay_small
+			}
+		}
+	}
+	DOM_151001178 = {
+		name = Anselmo_Guillermo
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_151001178
+			cost = 150
+		}
+	}
+	DOM_151001461 = {
+		name = Timoteo_Arrieta
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { anti_communist }
+			slot = political_advisor
+			idea_token = i_151001461
+			cost = 150
+		}
+	}
+	DOM_151002699 = {
+		name = Jacinto_Alfonso
+		portraits = {
+			army = {
+				large = GFX_portrait_south_america_generic_land_6
+				small = GFX_portrait_south_america_generic_land_6_small
+			}
+		}
+		corps_commander = {
+			traits = { desert_fox engineer_officer inflexible_strategist }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	DOM_167775183 = {
+		name = Rafael_2_de_Gordils
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+	}
+}

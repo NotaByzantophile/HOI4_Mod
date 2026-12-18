@@ -1,0 +1,279 @@
+characters = {
+	SWE_201332767 = {
+		name = Niklas_Svensson
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = {  }
+		}
+	}
+	SWE_33554763 = {
+		name = Hans_Bennich
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_aarne_juutilainen
+				small = GFX_portrait_FIN_aarne_juutilainen_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	SWE_83891271 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Niklas_Lagerbjelke
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Niklas_Lagerbjelke
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+		}
+	}
+	SWE_83893180 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Bo_Berggren
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_83893180
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Bo_Berggren
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_83893180
+				cost = 150
+			}
+		}
+	}
+	SWE_83893750 = {
+		name = Carl_Gustaf_Hammarskjold
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_matti_aarnio
+				small = GFX_portrait_FIN_matti_aarnio_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer trait_cautious }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 5
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			traits = { military_theorist }
+			slot = political_advisor
+			idea_token = i_83893750
+			cost = 150
+		}
+	}
+	SWE_117447985 = {
+		name = Fabian_Tamm
+		portraits = {
+			navy = {
+				large = GFX_portrait_FIN_ragnar_hakola
+				small = GFX_portrait_FIN_ragnar_hakola_small
+			}
+			civilian = {
+			}
+		}
+		navy_leader = {
+			traits = { craven gentlemanly }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 5
+		}
+		advisor = {
+			traits = { naval_theorist }
+			slot = political_advisor
+			idea_token = i_117447985
+			cost = 150
+		}
+	}
+	SWE_134222575 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Mattias_Malmsten
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Mattias_Malmsten
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+		}
+	}
+	SWE_134222650 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Jules_Palanger_af_Vega
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Jules_Palanger_af_Vega
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+		}
+	}
+	SWE_134223544 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Henrik_Casparsson
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Henrik_Casparsson
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+		}
+	}
+	SWE_151000359 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = Ernst_Linder
+			portraits = {
+				army = {
+					large = GFX_portrait_FIN_hjalmar_siilasvuo
+					small = GFX_portrait_FIN_hjalmar_siilasvuo_small
+				}
+				civilian = {
+				}
+			}
+			corps_commander = {
+				traits = { infantry_officer organizer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 1
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_151000359
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = Ernst_Linder
+			portraits = {
+				army = {
+					large = GFX_portrait_SWE_ernst_linder
+					small = GFX_portrait_SWE_ernst_linder_small
+				}
+				civilian = {
+				}
+			}
+			corps_commander = {
+				traits = { infantry_officer organizer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 1
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_151000359
+				cost = 150
+			}
+		}
+	}
+	SWE_201333667 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Carl_LilliehO_O_k
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_201333667
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Carl_LilliehO_O_k
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_201333667
+				cost = 150
+			}
+		}
+	}
+}

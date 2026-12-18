@@ -1,0 +1,40 @@
+state = {
+	id = 380
+	name = "STATE_380"
+	manpower = 2616734
+	resources = {
+		rubber = 46
+		steel = 1
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = BRA
+		victory_points = {
+			5168 5
+		}
+		victory_points = {
+			8143 1
+		}
+		victory_points = {
+			10345 4
+		}
+		victory_points = {
+			10967 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			8143 = {
+				naval_base = 2
+			}
+		}
+		add_core_of = BRA
+	}
+
+	provinces = {
+		1446 1524 5168 5182 8143 8227 10345 10939 10967 10998 
+	}
+}

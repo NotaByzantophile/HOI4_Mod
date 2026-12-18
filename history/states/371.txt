@@ -1,0 +1,38 @@
+state = {
+	id = 371
+	name = "STATE_371"
+	manpower = 5153842
+	resources = {
+		coal = 22
+		oil = 2
+		steel = 2
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = AUS
+		victory_points = {
+			662 1
+		}
+		victory_points = {
+			9606 5
+		}
+		victory_points = {
+			11592 3
+		}
+		victory_points = {
+			11608 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 0
+		}
+		add_core_of = AUS
+	}
+
+	provinces = {
+		646 662 3649 9606 11592 11608 
+	}
+}

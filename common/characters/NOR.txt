@@ -1,0 +1,290 @@
+characters = {
+	NOR_67112907 = {
+		name = Jacob_Hansen
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_08
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = {  }
+		}
+	}
+	NOR_33558747 = {
+		name = Jacob_Borresen
+		portraits = {
+			navy = {
+				large = GFX_portrait_FIN_ragnar_hakola
+				small = GFX_portrait_FIN_ragnar_hakola_small
+			}
+		}
+		navy_leader = {
+			traits = { bold naval_lineage navy_career_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 4
+		}
+	}
+	NOR_83892231 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Svante_Trolle
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { resistance_banker }
+				slot = political_advisor
+				idea_token = i_83892231
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Svante_Trolle
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+			advisor = {
+				traits = { resistance_banker }
+				slot = political_advisor
+				idea_token = i_83892231
+				cost = 150
+			}
+		}
+	}
+	NOR_100670708 = {
+		name = Christian_Theodor_Holtfodt
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_hannu_hannuksela
+				small = GFX_portrait_FIN_hannu_hannuksela_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer engineer_officer organizer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+		}
+	}
+	NOR_117445704 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Petter_M_Oller
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Petter_M_Oller
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+		}
+	}
+	NOR_134224033 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Ole_Gabriel_Johansen
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { socialite_connections }
+				slot = political_advisor
+				idea_token = i_134224033
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Ole_Gabriel_Johansen
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+			advisor = {
+				traits = { socialite_connections }
+				slot = political_advisor
+				idea_token = i_134224033
+				cost = 150
+			}
+		}
+	}
+	NOR_134224353 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Susanne_J_Orgensen
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_134224353
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Susanne_J_Orgensen
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_134224353
+				cost = 150
+			}
+		}
+	}
+	NOR_150995487 = {
+		name = Ivar_Bauck
+		portraits = {
+			army = {
+				large = GFX_portrait_Finland_Generic_land_3
+				small = GFX_portrait_Finland_Generic_land_3_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer infantry_officer war_hero }
+			skill = 3
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			traits = { naval_aviation_pioneer }
+			slot = political_advisor
+			idea_token = i_150995487
+			cost = 150
+		}
+	}
+	NOR_167779548 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Haakon_VII_von_Glucksborg
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { naval_theorist }
+				slot = political_advisor
+				idea_token = i_167779548
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Haakon_VII_von_Glucksborg
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+			advisor = {
+				traits = { naval_theorist }
+				slot = political_advisor
+				idea_token = i_167779548
+				cost = 150
+			}
+		}
+	}
+	NOR_184554370 = {
+		name = Carsten_Tank_Nielsen
+		portraits = {
+			navy = {
+				large = GFX_portrait_Finland_Generic_navy_2
+				small = GFX_portrait_Finland_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = { aviation_enthusiast craven spotter }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 5
+		}
+	}
+	NOR_184554839 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Birger_Vika
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Birger_Vika
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_10
+				}
+			}
+		}
+	}
+	NOR_184555305 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Arve_Weidemann
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_184555305
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Arve_Weidemann
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_184555305
+				cost = 150
+			}
+		}
+	}
+}

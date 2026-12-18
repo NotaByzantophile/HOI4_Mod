@@ -1,0 +1,37 @@
+state = {
+	id = 581
+	name = "STATE_581"
+	manpower = 6803391
+	resources = {
+		coal = 4
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = ROM
+		victory_points = {
+			818 1
+		}
+		victory_points = {
+			3663 15
+		}
+		victory_points = {
+			9617 3
+		}
+		victory_points = {
+			11588 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			air_base = 5
+		}
+		add_core_of = ROM
+	}
+
+	provinces = {
+		637 660 674 818 3630 3636 3639 3645 3663 6652 6658 6667 6677 6695 9617 9651 11588 11603 11605 11619 11636 11657 
+	}
+}

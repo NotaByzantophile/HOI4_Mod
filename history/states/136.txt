@@ -1,0 +1,37 @@
+state = {
+	id = 136
+	name = "STATE_136"
+	manpower = 13353900
+	resources = {
+		rubber = 144
+		steel = 15
+	}
+
+	state_category = vic3_industrial_20
+
+	history = {
+		owner = BRA
+		victory_points = {
+			5115 4
+		}
+		victory_points = {
+			5151 4
+		}
+		victory_points = {
+			5208 3
+		}
+		victory_points = {
+			12987 7
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 9
+			arms_factory = 1
+		}
+		add_core_of = BRA
+	}
+
+	provinces = {
+		2168 5115 5151 5208 8140 12959 12987 13281 13282 
+	}
+}

@@ -1,0 +1,32 @@
+ideas = {
+	country = {
+		ALB_Ibrahim_Toptani = {
+			allowed = {
+				original_tag = ALB
+			}
+
+			allowed_civil_war = {
+				original_tag = ALB
+				has_government = democratic
+			}
+
+			removal_cost = -1
+
+			traits = { popular_figurehead }
+		}
+		MEX_Rudolf_ecchi_von_Habsburg_Lothringen = {
+			allowed = {
+				original_tag = MEX
+			}
+
+			allowed_civil_war = {
+				original_tag = MEX
+				has_government = democratic
+			}
+
+			removal_cost = -1
+
+			traits = { popular_figurehead }
+		}
+	}
+}

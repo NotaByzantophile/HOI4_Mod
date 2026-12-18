@@ -1,0 +1,152 @@
+# Naval OOB
+units = {
+	fleet = {
+		name = "1. Carrier Group"
+		naval_base = 911
+		task_force = {
+			name = "1. Carrier Group"
+			location = 911
+			ship = { name = "Carrier 1" definition = carrier equipment = { ship_hull_carrier_1 = {  amount = 1  owner = FRA  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 2" definition = carrier equipment = { ship_hull_carrier_1 = {  amount = 1  owner = FRA  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 3" definition = carrier equipment = { ship_hull_carrier_1 = {  amount = 1  owner = FRA  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 4" definition = carrier equipment = { ship_hull_carrier_1 = {  amount = 1  owner = FRA  version_name = "1936 Carrier" } } }
+			ship = { name = "Battleship 1" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = FRA  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 2" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = FRA  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 3" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = FRA  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 4" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = FRA  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 5" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = FRA  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 6" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = FRA  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 7" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = FRA  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 8" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = FRA  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 1" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 2" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 3" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 4" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 5" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 6" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 7" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 8" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 9" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 10" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 11" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 12" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 13" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 14" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 15" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 16" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 17" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 18" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 19" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 20" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {  amount = 1  owner = FRA  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Light Cruiser 21" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {  amount = 1  owner = FRA  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Light Cruiser 22" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {  amount = 1  owner = FRA  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Light Cruiser 23" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {  amount = 1  owner = FRA  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Light Cruiser 24" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {  amount = 1  owner = FRA  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Light Cruiser 25" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {  amount = 1  owner = FRA  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Light Cruiser 26" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {  amount = 1  owner = FRA  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Light Cruiser 27" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {  amount = 1  owner = FRA  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Light Cruiser 28" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {  amount = 1  owner = FRA  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Light Cruiser 29" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {  amount = 1  owner = FRA  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Destroyer 1" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 2" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 3" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 4" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 5" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 6" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 7" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 8" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 9" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 10" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 11" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 12" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 13" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 14" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 15" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 16" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 17" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 30" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 18" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 19" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 20" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 21" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 22" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 23" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 24" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 25" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 31" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 26" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 27" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 28" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 29" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 30" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 31" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 32" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 33" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 32" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 34" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 35" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 36" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 37" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 33" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 38" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 39" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "2. Carrier Group"
+		naval_base = 911
+		task_force = {
+			name = "2. Carrier Group"
+			location = 911
+			ship = { name = "Carrier 5" definition = carrier equipment = { ship_hull_carrier_1 = {  amount = 1  owner = FRA  version_name = "1936 Carrier" } } }
+			ship = { name = "Battleship 9" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = FRA  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 10" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = FRA  version_name = "1936 Battleship" } } }
+			ship = { name = "Destroyer 40" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 41" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 42" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 43" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 44" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 45" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 34" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 46" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 47" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 48" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 49" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 50" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 51" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 52" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 53" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 35" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 54" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 55" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "1. Battle Squadron"
+		naval_base = 911
+		task_force = {
+			name = "1. Battle Squadron"
+			location = 911
+			ship = { name = "Battleship 11" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = FRA  version_name = "1936 Battleship" } } }
+			ship = { name = "Destroyer 56" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 57" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 58" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 59" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 60" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 61" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "1. Escort Group"
+		naval_base = 911
+		task_force = {
+			name = "1. Escort Group"
+			location = 911
+			ship = { name = "Light Cruiser 36" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = FRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 62" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 63" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 64" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 65" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = FRA  version_name = "1936 Destroyer" } } }
+		}
+	}
+}

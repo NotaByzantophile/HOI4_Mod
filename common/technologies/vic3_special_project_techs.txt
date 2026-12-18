@@ -1,0 +1,29 @@
+# Vic3ToHoI4: granted by the Advanced Infantry Anti-Tank Weapons special project.
+technologies = {
+	sp_vic3_advanced_infantry_anti_tank_weapons_tech = {
+		allow = {
+			always = no
+		}
+
+		is_special_project_tech = yes
+
+		research_cost = 1
+		start_year = 1936
+
+		# +100% hard attack for leg infantry (which starts at -50%) and +50% for mechanised infantry.
+		infantry = {
+			hard_attack = 1.0
+		}
+		mechanized = {
+			hard_attack = 0.5
+		}
+
+		categories = {
+			infantry_weapons
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

@@ -1,0 +1,222 @@
+characters = {
+	NZL_117444082 = {
+		name = Rowland_Acland
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Rajani_Palme_Dutt
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = {  }
+		}
+	}
+	NZL_50335277 = {
+		name = Jeremy_Bateson
+		portraits = {
+			army = {
+				large = GFX_CAN_bert_hoffmeister
+				small = GFX_CAN_bert_hoffmeister_small
+			}
+		}
+		corps_commander = {
+			traits = { harsh_leader inflexible_strategist }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	NZL_67108940 = {
+		name = Stuart_Robertson
+		portraits = {
+			navy = {
+				large = GFX_portrait_CAN_ht_bailliegrohman
+				small = GFX_portrait_CAN_ht_bailliegrohman_small
+			}
+			civilian = {
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer navy_career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_67108940
+			cost = 150
+		}
+	}
+	NZL_83890449 = {
+		name = Humphrey_Veitch
+		portraits = {
+			civilian = {
+				small = GFX_idea_ENG_palme_dutt
+			}
+		}
+		advisor = {
+			traits = { smooth_talking_charmer }
+			slot = political_advisor
+			idea_token = i_83890449
+			cost = 150
+		}
+	}
+	NZL_100669365 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Henry_Hiscock
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_100669365
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Henry_Hiscock
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_10
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_100669365
+				cost = 150
+			}
+		}
+	}
+	NZL_134220836 = {
+		name = Arthur_Dutton
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Britain_Generic_navy_3
+				small = GFX_Portrait_Britain_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer old_guard_navy }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	NZL_151001076 = {
+		name = Auberon_Dalway
+		portraits = {
+			civilian = {
+				small = GFX_idea_ENG_edward_halifax
+			}
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_151001076
+			cost = 150
+		}
+	}
+	NZL_167777566 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Guy_Wakefield
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Guy_Wakefield
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+		}
+	}
+	NZL_184553649 = {
+		name = Frederic_Willan
+		portraits = {
+			army = {
+				large = GFX_Portrait_Britain_Generic_land_4
+				small = GFX_Portrait_Britain_Generic_land_4_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer organizer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 1
+		}
+	}
+	NZL_218108866 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Evelyn_Abercromby
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_218108866
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Evelyn_Abercromby
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_5
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_218108866
+				cost = 150
+			}
+		}
+	}
+	NZL_218109936 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = George_Underwood
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = George_Underwood
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_5
+				}
+			}
+		}
+	}
+}

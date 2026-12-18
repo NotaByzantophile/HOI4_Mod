@@ -1,0 +1,43 @@
+state = {
+	id = 297
+	name = "STATE_297"
+	manpower = 3509168
+	resources = {
+		aluminium = 8
+		coal = 81
+		oil = 14
+		rubber = 5
+		steel = 12
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = FRA
+		victory_points = {
+			2200 2
+		}
+		victory_points = {
+			8246 3
+		}
+		victory_points = {
+			10993 5
+		}
+		victory_points = {
+			12956 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 0
+			dockyard = 1
+			12956 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		2200 5185 8180 8246 10993 11015 12956 
+	}
+}

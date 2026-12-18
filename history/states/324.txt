@@ -1,0 +1,36 @@
+state = {
+	id = 324
+	name = "STATE_324"
+	manpower = 3273969
+	resources = {
+		steel = 4
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = RAJ
+		victory_points = {
+			1199 5
+		}
+		victory_points = {
+			4106 1
+		}
+		victory_points = {
+			10807 4
+		}
+		victory_points = {
+			11995 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 0
+		}
+		add_core_of = RAJ
+	}
+
+	provinces = {
+		1199 1949 2036 2105 4106 7080 7205 8076 10807 10816 11993 11995 12080 
+	}
+}

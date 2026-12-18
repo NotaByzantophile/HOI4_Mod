@@ -1,0 +1,25 @@
+state = {
+	id = 101
+	name = "STATE_101"
+	manpower = 6106709
+
+	state_category = vic3_industrial_25
+
+	history = {
+		owner = RAJ
+		victory_points = {
+			9951 7
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 14
+			arms_factory = 0
+			air_base = 1
+		}
+		add_core_of = RAJ
+	}
+
+	provinces = {
+		1898 3989 4915 5002 5040 5055 5086 5157 7938 9951 10021 10794 11955 12137 
+	}
+}

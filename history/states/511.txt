@@ -1,0 +1,42 @@
+state = {
+	id = 511
+	name = "STATE_511"
+	manpower = 566069
+	resources = {
+		coal = 17
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = TUR
+		victory_points = {
+			3905 2
+		}
+		victory_points = {
+			3967 1
+		}
+		victory_points = {
+			6938 3
+		}
+		victory_points = {
+			9844 3
+		}
+		victory_points = {
+			11866 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			3967 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = TUR
+	}
+
+	provinces = {
+		890 904 979 3905 3919 3967 3982 6920 6938 6995 9844 11866 11883 
+	}
+}

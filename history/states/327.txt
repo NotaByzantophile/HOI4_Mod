@@ -1,0 +1,38 @@
+state = {
+	id = 327
+	name = "STATE_327"
+	manpower = 2181360
+	resources = {
+		oil = 163
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = ENG
+		victory_points = {
+			177 5
+		}
+		victory_points = {
+			379 3
+		}
+		victory_points = {
+			4155 1
+		}
+		victory_points = {
+			9377 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			177 = {
+				naval_base = 6
+			}
+		}
+	}
+
+	provinces = {
+		177 379 3284 4155 4450 7123 9377 11106 11350 13009 13012 13084 
+	}
+}

@@ -1,0 +1,45 @@
+state = {
+	id = 4
+	name = "STATE_4"
+	manpower = 133023225
+	resources = {
+		aluminium = 1315
+		coal = 1657
+		oil = 189
+		steel = 841
+		tungsten = 142
+	}
+
+	state_category = vic3_industrial_400
+
+	history = {
+		owner = AST
+		victory_points = {
+			1652 31
+		}
+		victory_points = {
+			7453 8
+		}
+		victory_points = {
+			8152 5
+		}
+		victory_points = {
+			8228 4
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 188
+			arms_factory = 40
+			dockyard = 37
+			8152 = {
+				naval_base = 10
+			}
+			air_base = 10
+		}
+		add_core_of = AST
+	}
+
+	provinces = {
+		1498 1511 1526 1540 1652 2157 2191 2201 4630 4645 5125 5170 5175 5207 7453 7579 7608 8130 8152 8200 8209 8228 8243 8247 10937 10949 10950 10958 10969 10971 10983 10997 11011 11016 12323 12948 12962 12976 12990 12993 
+	}
+}

@@ -1,0 +1,38 @@
+state = {
+	id = 137
+	name = "STATE_137"
+	manpower = 5383610
+	resources = {
+		aluminium = 25
+		chromium = 104
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = ROC
+		victory_points = {
+			1521 1
+		}
+		victory_points = {
+			1888 4
+		}
+		victory_points = {
+			5029 4
+		}
+		victory_points = {
+			5073 5
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 0
+			air_base = 1
+		}
+		add_core_of = ROC
+	}
+
+	provinces = {
+		1521 1888 1957 2000 5029 5073 7573 7990 8009 10351 10759 10806 10873 10890 12739 12852 
+	}
+}

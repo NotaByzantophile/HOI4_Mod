@@ -1,0 +1,55 @@
+############################################################################################################
+# AI rework: construction (Vic3ToHoI4 blank mod, 2026-12-12). Design: drafts/ai_rework.md.
+# The phase flag comes from airw_construction_update (scripted effect, monthly): build civilian factories while the
+# days left to 1 January 1945 exceed 6 Pc / ((1 - g) (3 + R)), else military factories (tools/civ_mil.py:
+# 97-98% of the perfect-foresight optimum for China, the coalition and the US; the base AI's assumed split, 75-88%).
+# added_military_to_civilian_factory_ratio is undocumented; its direction is clear from the name and from use
+# (base game +15 to +50; Better AI's early-game rule -100). The observer test (ai_rework.md) must confirm that the
+# construction queue follows the flag. building_target and untargeted build_building are not used on purpose:
+# an untargeted build_building on a convertible building converts factories instead of building new ones
+# (_documentation.md), and arms_factory and industrial_complex are both convertible (00_buildings.txt).
+############################################################################################################
+
+airw_build_civilian = {
+	enable = {
+		has_country_flag = airw_build_civ
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = added_military_to_civilian_factory_ratio
+		value = -100
+	}
+}
+
+airw_build_military = {
+	enable = {
+		has_country_flag = airw_construction_set
+		NOT = { has_country_flag = airw_build_civ }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = added_military_to_civilian_factory_ratio
+		value = 100
+	}
+}
+
+# ---------------------------------------------------------------- what the AI builds (user, 2026-12-12)
+# No cavalry ("the AI should not *want* to produce cavalry"), and no garrison, suppression, motorised or mobile divisions:
+# no brigades (the base game's garrison role is a 4-infantry brigade) and no motorised divisions (decided 2026-12-12).
+# -100 cancels any other strategy's want (the base game uses -100 to stop cavalry, ai_strategy/doctrines.txt).
+# The suppression role still has a template (the Garrison Division, 15 cavalry + military police): occupation garrisons
+# are abstract and only use the template, so none need fielding (user 2026-12-12; ai_templates/generic.txt).
+# old_artillery holds the starting Assault and Mechanised Assault templates, remnants of an antiquated artillery doctrine
+# the AI must never build (user 2026-12-12).
+airw_army_roles = {
+	enable = { always = yes }
+	abort_when_not_enabled = yes
+	ai_strategy = { type = role_ratio id = cavalry value = -100 }
+	ai_strategy = { type = role_ratio id = garrison value = -100 }
+	ai_strategy = { type = role_ratio id = suppression value = -100 }
+	ai_strategy = { type = role_ratio id = motorized value = -100 }
+	ai_strategy = { type = role_ratio id = mobile value = -100 }
+	ai_strategy = { type = role_ratio id = old_artillery value = -100 }
+}

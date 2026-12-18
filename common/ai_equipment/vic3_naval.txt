@@ -1,0 +1,340 @@
+# The battlefleet's screens and capitals for every AI (scenario_design/tools/mp_fleet.py and start_ships.py, 2026-12-18; the
+# user: "Cruisers are usually better than destroyers because you can light-attack stack on them as well as add copious
+# amounts of AA to them. Adding armour also increases HP [...] Super-heavy Battleships are better than normal Battleships
+# so the AI should try research Super-Heavy Battleships in special projects, and they should have the best guns possible
+# and be outfitted with as many dual-purpose secondary batteries as is possible to maximise their air-attack").
+#
+# In fleet battles at equal IC (mp_fleet.py: ships break off to repair below 60% of their strength, capitals at 30%, so a
+# ship is lost only to a blow that sinks it; carrier fighters stop bombers; land-based naval bombers), destroyers as the
+# whole screen did worst in every case, and the anti-air cruiser with cruiser armour 2 did best in 1940 and level with the
+# light-attack cruiser in 1936. Armour 2 stopped the cruisers' losses in gun battles; heavier armour cost too many hulls.
+# Eight super-heavy battleships with three 46 cm guns and dual-purpose secondaries beat eight battleships in every case.
+#
+# Both groups outrank Road to 56's (destroyers 2,500, light cruisers 1,000, battleships 500), so an AI builds these once it
+# has the hull: anti-air cruisers fill the screen and light cruiser roles (destroyers remain the convoy escorts, the
+# naval_escort role), and super-heavies the battleship role once the special project has given it the hull. Each hull has a
+# design with dual-purpose secondaries (from 1939) and one with the quick-firing kind; a hull's designs retire when the
+# next cruiser hull is researched.
+
+vic3_aa_cruisers = {
+	category = naval
+
+	roles = {
+		naval_screen
+		naval_cruiser_light
+	}
+
+	priority = {
+		factor = 10000
+	}
+
+	vic3_aa_cruiser_2_dp = {
+		priority = {
+			factor = 120
+			modifier = {
+				factor = 0
+				has_tech = improved_ship_hull_cruiser
+			}
+		}
+		role_icon_index = 2
+		target_variant = {
+			match_value = 4000.0
+			type = ship_hull_cruiser_2
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				fixed_ship_armor_slot = ship_armor_cruiser_2
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_anti_air
+				mid_2_custom_slot = ship_anti_air
+				rear_1_custom_slot = ship_light_medium_battery
+			}
+		}
+		allowed_modules = {
+			ship_radar
+			ship_anti_air
+		}
+	}
+	vic3_aa_cruiser_2 = {
+		priority = {
+			factor = 100
+			modifier = {
+				factor = 0
+				has_tech = improved_ship_hull_cruiser
+			}
+		}
+		role_icon_index = 2
+		target_variant = {
+			match_value = 4000.0
+			type = ship_hull_cruiser_2
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_secondaries
+				fixed_ship_armor_slot = ship_armor_cruiser_2
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_anti_air
+				mid_2_custom_slot = ship_anti_air
+				rear_1_custom_slot = ship_light_medium_battery
+			}
+		}
+		allowed_modules = {
+			ship_radar
+			ship_anti_air
+		}
+	}
+	vic3_aa_cruiser_3_dp = {
+		priority = {
+			factor = 120
+			modifier = {
+				factor = 0
+				has_tech = advanced_ship_hull_cruiser
+			}
+		}
+		role_icon_index = 2
+		target_variant = {
+			match_value = 4500.0
+			type = ship_hull_cruiser_3
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				fixed_ship_armor_slot = ship_armor_cruiser_2
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_anti_air
+				mid_2_custom_slot = ship_anti_air
+				rear_1_custom_slot = ship_light_medium_battery
+				rear_2_custom_slot = ship_light_medium_battery
+			}
+		}
+		allowed_modules = {
+			ship_radar
+			ship_anti_air
+		}
+	}
+	vic3_aa_cruiser_3 = {
+		priority = {
+			factor = 100
+			modifier = {
+				factor = 0
+				has_tech = advanced_ship_hull_cruiser
+			}
+		}
+		role_icon_index = 2
+		target_variant = {
+			match_value = 4500.0
+			type = ship_hull_cruiser_3
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_secondaries
+				fixed_ship_armor_slot = ship_armor_cruiser_2
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_anti_air
+				mid_2_custom_slot = ship_anti_air
+				rear_1_custom_slot = ship_light_medium_battery
+				rear_2_custom_slot = ship_light_medium_battery
+			}
+		}
+		allowed_modules = {
+			ship_radar
+			ship_anti_air
+		}
+	}
+	vic3_aa_cruiser_4_dp = {
+		priority = {
+			factor = 120
+			modifier = {
+				factor = 0
+				has_tech = modern_ship_hull_cruiser
+			}
+		}
+		role_icon_index = 2
+		target_variant = {
+			match_value = 5000.0
+			type = ship_hull_cruiser_4
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				fixed_ship_armor_slot = ship_armor_cruiser_2
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_anti_air
+				mid_2_custom_slot = ship_anti_air
+				rear_1_custom_slot = ship_light_medium_battery
+				rear_2_custom_slot = ship_light_medium_battery
+			}
+		}
+		allowed_modules = {
+			ship_radar
+			ship_anti_air
+		}
+	}
+	vic3_aa_cruiser_4 = {
+		priority = {
+			factor = 100
+			modifier = {
+				factor = 0
+				has_tech = modern_ship_hull_cruiser
+			}
+		}
+		role_icon_index = 2
+		target_variant = {
+			match_value = 5000.0
+			type = ship_hull_cruiser_4
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_secondaries
+				fixed_ship_armor_slot = ship_armor_cruiser_2
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_anti_air
+				mid_2_custom_slot = ship_anti_air
+				rear_1_custom_slot = ship_light_medium_battery
+				rear_2_custom_slot = ship_light_medium_battery
+			}
+		}
+		allowed_modules = {
+			ship_radar
+			ship_anti_air
+		}
+	}
+	vic3_aa_cruiser_5_dp = {
+		priority = {
+			factor = 120
+		}
+		role_icon_index = 2
+		target_variant = {
+			match_value = 5500.0
+			type = ship_hull_cruiser_5
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				fixed_ship_armor_slot = ship_armor_cruiser_2
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_anti_air
+				mid_2_custom_slot = ship_anti_air
+				rear_1_custom_slot = ship_light_medium_battery
+				rear_2_custom_slot = ship_light_medium_battery
+			}
+		}
+		allowed_modules = {
+			ship_radar
+			ship_anti_air
+		}
+	}
+	vic3_aa_cruiser_5 = {
+		priority = {
+			factor = 100
+		}
+		role_icon_index = 2
+		target_variant = {
+			match_value = 5500.0
+			type = ship_hull_cruiser_5
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_engine_slot = cruiser_ship_engine
+				fixed_ship_secondaries_slot = ship_secondaries
+				fixed_ship_armor_slot = ship_armor_cruiser_2
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_anti_air
+				mid_2_custom_slot = ship_anti_air
+				rear_1_custom_slot = ship_light_medium_battery
+				rear_2_custom_slot = ship_light_medium_battery
+			}
+		}
+		allowed_modules = {
+			ship_radar
+			ship_anti_air
+		}
+	}
+}
+
+vic3_super_heavy_battleships = {
+	category = naval
+
+	roles = {
+		naval_capital_bb
+	}
+
+	priority = {
+		factor = 10000
+	}
+
+	vic3_super_heavy_dp = {
+		priority = {
+			factor = 120
+		}
+		role_icon_index = 1
+		target_variant = {
+			match_value = 6000.0
+			type = ship_hull_super_heavy_1
+			modules = {
+				fixed_ship_battery_slot = ship_super_heavy_battery
+				front_1_custom_slot = ship_super_heavy_battery
+				front_2_custom_slot = ship_super_heavy_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_engine_slot = heavy_ship_engine
+				fixed_ship_armor_slot = ship_armor_shbb
+				fixed_ship_secondaries_slot = ship_dp_secondaries
+				mid_1_custom_slot = ship_dp_secondaries
+				mid_2_custom_slot = ship_dp_secondaries
+				mid_3_custom_slot = ship_dp_secondaries
+				rear_1_custom_slot = ship_dp_secondaries
+				rear_2_custom_slot = ship_dp_secondaries
+			}
+		}
+		allowed_modules = {
+			ship_radar
+			ship_anti_air
+		}
+	}
+	vic3_super_heavy = {
+		priority = {
+			factor = 100
+		}
+		role_icon_index = 1
+		target_variant = {
+			match_value = 6000.0
+			type = ship_hull_super_heavy_1
+			modules = {
+				fixed_ship_battery_slot = ship_super_heavy_battery
+				front_1_custom_slot = ship_super_heavy_battery
+				front_2_custom_slot = ship_super_heavy_battery
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_engine_slot = heavy_ship_engine
+				fixed_ship_armor_slot = ship_armor_shbb
+				fixed_ship_secondaries_slot = ship_secondaries
+				mid_1_custom_slot = ship_secondaries
+				mid_2_custom_slot = ship_secondaries
+				mid_3_custom_slot = ship_secondaries
+				rear_1_custom_slot = ship_secondaries
+				rear_2_custom_slot = ship_secondaries
+			}
+		}
+		allowed_modules = {
+			ship_radar
+			ship_anti_air
+		}
+	}
+}

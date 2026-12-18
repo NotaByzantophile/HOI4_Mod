@@ -1,0 +1,43 @@
+state = {
+	id = 222
+	name = "STATE_222"
+	manpower = 4093715
+	resources = {
+		oil = 130
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = PRE
+		victory_points = {
+			3395 1
+		}
+		victory_points = {
+			6377 5
+		}
+		victory_points = {
+			11360 2
+		}
+		victory_points = {
+			11388 3
+		}
+		victory_points = {
+			11493 4
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 0
+			arms_factory = 0
+			11360 = {
+				naval_base = 7
+			}
+			air_base = 1
+		}
+		add_core_of = PRE
+	}
+
+	provinces = {
+		241 247 309 336 526 3234 3395 6377 9281 11233 11264 11360 11388 11493 
+	}
+}

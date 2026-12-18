@@ -1,0 +1,33 @@
+state = {
+	id = 526
+	name = "STATE_526"
+	manpower = 1136309
+	resources = {
+		oil = 5
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = CHL
+		victory_points = {
+			10944 2
+		}
+		victory_points = {
+			11001 2
+		}
+		victory_points = {
+			13308 4
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+		add_core_of = CHL
+	}
+
+	provinces = {
+		2224 10944 10965 11001 13304 13308 13310 13311 
+	}
+}

@@ -1,0 +1,27 @@
+state = {
+	id = 406
+	name = "STATE_406"
+	manpower = 3655072
+	resources = {
+		coal = 5
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = AUS
+		victory_points = {
+			11689 9
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+		add_core_of = AUS
+	}
+
+	provinces = {
+		577 6761 9548 11689 
+	}
+}

@@ -1,0 +1,21 @@
+state = {
+	id = 763
+	name = "STATE_763"
+	manpower = 12532
+
+	state_category = metropolis
+
+	history = {
+		owner = SOV
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = SOV
+	}
+
+	provinces = {
+		6012 6183 9140 11142 
+	}
+}

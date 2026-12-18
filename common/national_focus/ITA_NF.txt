@@ -1,0 +1,278 @@
+focus_tree = {
+	id = ITA_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = ITA
+		}
+	}
+	
+	default = no
+	reset_on_civilwar = no
+
+	shared_focus = army_effort
+	shared_focus = aviation_effort
+	shared_focus = naval_effort
+	shared_focus = industrial_effort
+	shared_focus = political_effort
+	focus = {
+		id = ITA_italian_ambitions
+		icon = GFX_goal_generic_construction
+		text = italian_ambitions
+		x = 50
+		y = 0
+		cost = 10
+		completion_reward = {
+                custom_effect_tooltip = ITA_italian_ambitions.tt
+                for_each_scope_loop = {
+                    array = global.north_italian_states_array
+                    if = {
+                        limit = {
+                            NOT = {
+                                is_owned_by = root
+                                is_claimed_by = root
+                                is_core_of = root
+                            }
+                        }
+                        add_claim_by = root
+                    }
+                }
+            }
+		ai_will_do = {
+                factor = 5
+            }
+	}
+	focus = {
+		id = ITA_unite_north_italians
+		icon = GFX_goal_generic_construction
+		text = unite_north_italian
+		prerequisite = { focus = ITA_italian_ambitions }
+		bypass = {
+                NOT = {
+                    any_country = {
+                        NOT = { tag = ROOT }
+                        is_in_array = { global.north_italian_countries_array = THIS }
+                    }
+                }
+            }
+		x = -1
+		y = 1
+		relative_position_id = ITA_italian_ambitions
+		cost = 10
+		completion_reward = {
+                custom_effect_tooltip = ITA_unite_north_italians.tt
+                hidden_effect = {
+                    every_country = {
+                        limit = {
+                            is_in_array = { global.north_italian_countries_array = THIS }
+                        }
+                        set_country_flag = ITA_italian_region_integration_started
+                    }
+                }
+                set_country_flag = {
+                    flag = negotiation_in_progress
+                    days = 7
+                    value = 1
+                }
+                for_each_scope_loop = {
+                    array = global.north_italian_countries_array
+                    if = {
+                        limit = {
+                            NOT = { tag = ROOT }
+                        }
+                        ITA_unite_italy_effect = yes
+                    }
+                }
+            }
+		ai_will_do = {
+                factor = 5
+            }
+	}
+	focus = {
+		id = ITA_expel_others_from_north_italian_states
+		icon = GFX_goal_generic_construction
+		text = expel_others_from_north_italian_states
+		prerequisite = { focus = ITA_italian_ambitions }
+		bypass = {
+                NOT = {
+                    any_country = {
+                        NOT = { is_in_array = { global.north_italian_countries_array = THIS } }
+                        any_of_scopes = { array = global.north_italian_states_array is_owned_by = PREV }
+                    }
+                }
+            }
+		x = 1
+		y = 1
+		relative_position_id = ITA_italian_ambitions
+		cost = 10
+		completion_reward = {
+                custom_effect_tooltip = ITA_expel_others_from_north_italian_states.tt
+                hidden_effect = {
+                    every_country = {
+                        limit = {
+                            NOT = { is_in_array = { global.north_italian_countries_array = THIS } }
+                            any_of_scopes = { array = global.north_italian_states_array is_owned_by = PREV }
+                        }
+                        set_country_flag = ITA_italian_region_acquisition_started
+                    }
+                }
+                set_country_flag = {
+                    flag = negotiation_in_progress
+                    days = 7
+                    value = 1
+                }
+            }
+		ai_will_do = {
+                factor = 5
+            }
+	}
+	focus = {
+		id = ITA_united_north_italian_states
+		icon = GFX_goal_generic_construction
+		text = united_north_italian_states
+		prerequisite = { focus = ITA_unite_north_italians focus = ITA_expel_others_from_north_italian_states }
+		bypass = {
+                all_of_scopes = {
+                    array = global.north_italian_states_array
+                    is_core_of = ROOT
+                }
+            }
+		x = -1
+		y = 1
+		relative_position_id = ITA_expel_others_from_north_italian_states
+		cost = 10
+		available = {
+                all_of_scopes = {
+                    array = global.north_italian_states_array
+                    is_fully_controlled_by = ROOT
+                }
+            }
+		completion_reward = {
+                for_each_scope_loop = {
+                    array = global.north_italian_states_array
+                    add_core_of = ROOT
+                }
+            }
+		ai_will_do = {
+                factor = 5
+            }
+	}
+	focus = {
+		id = ITA_unite_south_italians
+		icon = GFX_goal_generic_construction
+		text = unite_south_italian
+		prerequisite = { focus = ITA_united_north_italian_states }
+		bypass = {
+                NOT = {
+                    any_other_country = {
+                        is_in_array = { global.south_italian_countries_array = THIS }
+                    }
+                }
+            }
+		x = -1
+		y = 1
+		relative_position_id = ITA_united_north_italian_states
+		cost = 10
+		completion_reward = {
+                custom_effect_tooltip = ITA_unite_south_italians.tt
+                hidden_effect = {
+                    every_other_country = {
+                        limit = {
+                            is_in_array = { global.south_italian_countries_array = THIS }
+                        }
+                        set_country_flag = ITA_italian_region_integration_started
+                    }
+                }
+                set_country_flag = {
+                    flag = negotiation_in_progress
+                    days = 7
+                    value = 1
+                }
+                for_each_scope_loop = {
+                    array = global.south_italian_countries_array
+                    if = {
+                        limit = {
+                            NOT = { tag = ROOT }
+                        }
+                        ITA_unite_italy_effect = yes
+                    }
+                }
+            }
+		ai_will_do = {
+                factor = 5
+            }
+	}
+	focus = {
+		id = ITA_expel_others_from_south_italian_states
+		icon = GFX_goal_generic_construction
+		text = expel_others_from_south_italian_states
+		prerequisite = { focus = ITA_united_north_italian_states }
+		bypass = {
+                NOT = {
+                    any_other_country = {
+                        NOT = { is_in_array = { global.south_italian_countries_array = THIS } }
+                        any_of_scopes = { array = global.south_italian_states_array is_owned_by = PREV }
+                    }
+                }
+            }
+		x = 1
+		y = 1
+		relative_position_id = ITA_united_north_italian_states
+		cost = 10
+		completion_reward = {
+                custom_effect_tooltip = ITA_expel_others_from_south_italian_states.tt
+                hidden_effect = {
+                    every_country = {
+                        limit = {
+                            NOT = { is_in_array = { global.south_italian_countries_array = THIS } }
+                            any_of_scopes = { array = global.south_italian_states_array is_owned_by = PREV }
+                        }
+                        set_country_flag = ITA_italian_region_acquisition_started
+                    }
+                }
+                set_country_flag = {
+                    flag = negotiation_in_progress
+                    days = 7
+                    value = 1
+                }
+            }
+		ai_will_do = {
+                factor = 5
+            }
+	}
+	focus = {
+		id = ITA_united_south_italian_states
+		icon = GFX_goal_generic_construction
+		text = united_south_italian_states
+		prerequisite = { focus = ITA_unite_south_italians focus = ITA_expel_others_from_south_italian_states }
+		bypass = {
+                all_of_scopes = {
+                    array = global.south_italian_states_array
+                    is_core_of = ROOT
+                }
+            }
+		x = -1
+		y = 1
+		relative_position_id = ITA_expel_others_from_south_italian_states
+		cost = 10
+		available = {
+                all_of_scopes = {
+                    array = global.south_italian_states_array
+                    is_fully_controlled_by = ROOT
+                }
+            }
+		completion_reward = {
+                for_each_scope_loop = {
+                    array = global.south_italian_states_array
+                    add_core_of = ROOT
+                }
+            }
+		ai_will_do = {
+                factor = 5
+            }
+	}
+
+}

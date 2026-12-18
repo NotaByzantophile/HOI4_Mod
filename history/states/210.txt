@@ -1,0 +1,44 @@
+state = {
+	id = 210
+	name = "STATE_210"
+	manpower = 2539904
+	resources = {
+		oil = 13
+		steel = 24
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = AST
+		victory_points = {
+			5211 1
+		}
+		victory_points = {
+			7567 1
+		}
+		victory_points = {
+			10927 1
+		}
+		victory_points = {
+			12906 4
+		}
+		victory_points = {
+			12910 5
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 0
+			7567 = {
+				naval_base = 9
+			}
+			air_base = 1
+		}
+		add_core_of = AST
+	}
+
+	provinces = {
+		1773 2219 5138 5183 5197 5211 5225 7567 7623 8165 8186 8220 10925 10927 12906 12910 12918 12924 
+	}
+}

@@ -1,0 +1,578 @@
+characters = {
+	CAN_134223208 = {
+		name = Robert_McIsaac
+		portraits = {
+			civilian = {
+				large = GFX_portrait_BRM_archibald_cochrane
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = {  }
+		}
+	}
+	CAN_50331743 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "By Blood Alone" } }
+			name = Peter_Parke
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "By Blood Alone" }
+			name = Peter_Parke
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SWI_rudolf_roessler_small
+				}
+			}
+		}
+	}
+	CAN_50331819 = {
+		name = James_Shaver_Woodsworth
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_4
+			}
+		}
+		advisor = {
+			traits = { anti_communist }
+			slot = political_advisor
+			idea_token = i_50331819
+			cost = 150
+		}
+	}
+	CAN_50335622 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Jonas_Hanna
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Jonas_Hanna
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+		}
+	}
+	CAN_67112488 = {
+		name = Donald_Hogarth
+		portraits = {
+			civilian = {
+				small = GFX_idea_DEN_erik_scavenius
+			}
+		}
+		advisor = {
+			traits = { agricultural_capitalist }
+			slot = political_advisor
+			idea_token = i_67112488
+			cost = 150
+		}
+	}
+	CAN_67112937 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Donald_Thomson
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_67112937
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Donald_Thomson
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_67112937
+				cost = 150
+			}
+		}
+	}
+	CAN_67113959 = {
+		name = Mackenzie_King
+		portraits = {
+			civilian = {
+				small = GFX_idea_CAN_mackenzie_king
+			}
+		}
+		advisor = {
+			traits = { silent_workhorse }
+			slot = political_advisor
+			idea_token = i_67113959
+			cost = 150
+		}
+	}
+	CAN_83886131 = {
+		name = Arthur_Currie
+		portraits = {
+			army = {
+				large = GFX_NZL_robert_row
+				small = GFX_NZL_robert_row_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer career_officer engineer_officer infantry_officer organizer trait_cautious }
+			skill = 7
+			attack_skill = 6
+			defense_skill = 5
+			planning_skill = 8
+			logistics_skill = 3
+		}
+	}
+	CAN_83890712 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Wyndham_Bertie
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+			advisor = {
+				traits = { headstrong }
+				slot = political_advisor
+				idea_token = i_83890712
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Wyndham_Bertie
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+			advisor = {
+				traits = { headstrong }
+				slot = political_advisor
+				idea_token = i_83890712
+				cost = 150
+			}
+		}
+	}
+	CAN_100668913 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = William_Antrobus_Griesbach
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_5
+					small = GFX_Portrait_France_Generic_land_5_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer infantry_officer politically_connected }
+				skill = 4
+				attack_skill = 5
+				defense_skill = 1
+				planning_skill = 4
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = William_Antrobus_Griesbach
+			portraits = {
+				army = {
+					large = GFX_portrait_AST_gwynydd_meredith
+					small = GFX_portrait_AST_gwynydd_meredith_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer infantry_officer politically_connected }
+				skill = 4
+				attack_skill = 5
+				defense_skill = 1
+				planning_skill = 4
+				logistics_skill = 3
+			}
+		}
+	}
+	CAN_100669325 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "By Blood Alone" } }
+			name = John_Thomson
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_100669325
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "By Blood Alone" }
+			name = John_Thomson
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SWI_carl_stucki_small
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_100669325
+				cost = 150
+			}
+		}
+	}
+	CAN_117441081 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = David_Harrison
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_117441081
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = David_Harrison
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_117441081
+				cost = 150
+			}
+		}
+	}
+	CAN_117445339 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = Alfred_MacNab
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = Alfred_MacNab
+			portraits = {
+				civilian = {
+					small = GFX_portrait_DEN_christmas_moller_small
+				}
+			}
+		}
+	}
+	CAN_117445496 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = William_Okell_Holden_Dodds
+			portraits = {
+				army = {
+					large = GFX_AST_leslie_morshead
+					small = GFX_AST_leslie_morshead_small
+				}
+			}
+			field_marshal = {
+				traits = { engineer_officer infantry_officer inflexible_strategist logistics_wizard organizer unyielding_defender }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 4
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = William_Okell_Holden_Dodds
+			portraits = {
+				army = {
+					large = GFX_portrait_AST_leslie_morshead
+					small = GFX_portrait_AST_leslie_morshead_small
+				}
+			}
+			field_marshal = {
+				traits = { engineer_officer infantry_officer inflexible_strategist logistics_wizard organizer unyielding_defender }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 4
+			}
+		}
+	}
+	CAN_134219503 = {
+		name = Herbert_Cyril_Thacker
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_7
+				small = GFX_portrait_europe_generic_land_7_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer engineer_officer infantry_officer organizer }
+			skill = 5
+			attack_skill = 6
+			defense_skill = 2
+			planning_skill = 7
+			logistics_skill = 3
+		}
+	}
+	CAN_134220430 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = James_Harold_Elmsley
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_1
+					small = GFX_Portrait_France_Generic_land_1_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer infantry_officer inflexible_strategist }
+				skill = 3
+				attack_skill = 4
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = James_Harold_Elmsley
+			portraits = {
+				army = {
+					large = GFX_portrait_SWE_archibald_douglas
+					small = GFX_portrait_SWE_archibald_douglas_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer infantry_officer inflexible_strategist }
+				skill = 3
+				attack_skill = 4
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 2
+			}
+		}
+	}
+	CAN_134223220 = {
+		name = Jonas_Cumming
+		portraits = {
+			army = {
+				large = GFX_Portrait_europe_generic_land_6
+				small = GFX_Portrait_europe_generic_land_6_small
+			}
+		}
+		corps_commander = {
+			traits = { inflexible_strategist }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	CAN_150996841 = {
+		name = Archibald_Hayes_Macdonell
+		portraits = {
+			army = {
+				large = GFX_CAN_charles_foulkes
+				small = GFX_CAN_charles_foulkes_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer politically_connected }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			traits = { tenacious_negotiator }
+			slot = political_advisor
+			idea_token = i_150996841
+			cost = 150
+		}
+	}
+	CAN_150997105 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "By Blood Alone" } }
+			name = Samuel_Newhall
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_150997105
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "By Blood Alone" }
+			name = Samuel_Newhall
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SWI_giuseppe_motta_small
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_150997105
+				cost = 150
+			}
+		}
+	}
+	CAN_150997969 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Solomon_Brown
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Solomon_Brown
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+		}
+	}
+	CAN_150998414 = {
+		name = David_Bennett
+		portraits = {
+			navy = {
+				large = GFX_portrait_europe_generic_navy_5
+				small = GFX_portrait_europe_generic_navy_5_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	CAN_150999186 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Nicholas_Norton
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_3
+					small = GFX_Portrait_France_Generic_land_3_small
+				}
+			}
+			corps_commander = {
+				traits = { organizer }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Nicholas_Norton
+			portraits = {
+				army = {
+					large = GFX_portrait_AST_ivan_dougherty
+					small = GFX_portrait_AST_ivan_dougherty_small
+				}
+			}
+			corps_commander = {
+				traits = { organizer }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 1
+			}
+		}
+	}
+	CAN_167779557 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = David_FitzGibbon
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = David_FitzGibbon
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+		}
+	}
+	CAN_201332419 = {
+		name = Randolph_Perry
+		portraits = {
+			navy = {
+				large = GFX_NZL_peter_phipps
+				small = GFX_NZL_peter_phipps_small
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer gentlemanly }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+}

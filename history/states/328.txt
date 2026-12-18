@@ -1,0 +1,41 @@
+state = {
+	id = 328
+	name = "STATE_328"
+	manpower = 1916183
+	resources = {
+		oil = 62
+		steel = 35
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = NOR
+		victory_points = {
+			14 3
+		}
+		victory_points = {
+			53 3
+		}
+		victory_points = {
+			122 2
+		}
+		victory_points = {
+			9296 5
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			122 = {
+				naval_base = 7
+			}
+		}
+		add_core_of = NOR
+	}
+
+	provinces = {
+		14 53 65 100 122 137 144 188 199 3049 3059 3090 3094 3114 3129 3180 3188 3192 6072 6080 6145 6151 6176 6184 6216 9036 9047 9096 9103 9170 9174 9196 9204 9296 11029 11101 11176 11198 11367 
+	}
+}

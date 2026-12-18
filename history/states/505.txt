@@ -1,0 +1,33 @@
+state = {
+	id = 505
+	name = "STATE_505"
+	manpower = 3207067
+	resources = {
+		rubber = 10
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = CHL
+		victory_points = {
+			10924 5
+		}
+		victory_points = {
+			12916 2
+		}
+		victory_points = {
+			12979 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = CHL
+	}
+
+	provinces = {
+		2160 5179 5229 10924 10987 12902 12916 12973 12979 
+	}
+}

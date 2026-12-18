@@ -1,0 +1,28 @@
+# Naval non-MTG OOB
+units = {
+	fleet = {
+		name = "1. Escort Group"
+		naval_base = 10999
+		task_force = {
+			name = "1. Escort Group"
+			location = 10999
+			ship = { name = "Light Cruiser 1" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = BRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 2" definition = light_cruiser equipment = { light_cruiser_1 = {  amount = 1  owner = BRA  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Destroyer 1" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = BRA  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 2" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = BRA  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 3" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = BRA  version_name = "Early Destroyer" } } }
+			ship = { name = "Light Cruiser 3" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = BRA  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 4" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = BRA  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 5" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = BRA  version_name = "Early Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "2. Escort Group"
+		naval_base = 10999
+		task_force = {
+			name = "2. Escort Group"
+			location = 10999
+			ship = { name = "Destroyer 6" definition = destroyer equipment = { destroyer_1 = {  amount = 1  owner = BRA  version_name = "Early Destroyer" } } }
+		}
+	}
+}

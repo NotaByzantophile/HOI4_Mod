@@ -1,0 +1,45 @@
+state = {
+	id = 77
+	name = "STATE_77"
+	manpower = 19956810
+	resources = {
+		coal = 27
+		steel = 39
+	}
+
+	state_category = vic3_industrial_40
+
+	history = {
+		owner = JAP
+		victory_points = {
+			993 3
+		}
+		victory_points = {
+			1182 30
+		}
+		victory_points = {
+			4100 5
+		}
+		victory_points = {
+			4184 2
+		}
+		victory_points = {
+			9998 4
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 14
+			arms_factory = 2
+			dockyard = 3
+			9998 = {
+				naval_base = 7
+			}
+			air_base = 6
+		}
+		add_core_of = JAP
+	}
+
+	provinces = {
+		993 1097 1182 4000 4100 4184 4188 7016 9998 11908 
+	}
+}

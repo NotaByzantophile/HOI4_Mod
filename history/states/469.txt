@@ -1,0 +1,36 @@
+state = {
+	id = 469
+	name = "STATE_469"
+	manpower = 1567248
+	resources = {
+		coal = 17
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = TUR
+		victory_points = {
+			919 3
+		}
+		victory_points = {
+			921 4
+		}
+		victory_points = {
+			11784 1
+		}
+		victory_points = {
+			11844 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+		add_core_of = TUR
+	}
+
+	provinces = {
+		804 919 921 933 960 961 3807 3862 3870 3903 3907 3935 3950 3964 6808 6871 6888 6908 6925 6950 6977 6978 9761 9777 9806 9830 9871 9900 9901 9915 11747 11784 11797 11826 11839 11844 11897 
+	}
+}

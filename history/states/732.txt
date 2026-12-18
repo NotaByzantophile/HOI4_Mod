@@ -1,0 +1,30 @@
+state = {
+	id = 732
+	name = "STATE_732"
+	manpower = 163249
+
+	state_category = metropolis
+
+	history = {
+		owner = PHI
+		victory_points = {
+			2489 3
+		}
+		victory_points = {
+			13032 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			13027 = {
+				naval_base = 2
+			}
+		}
+		add_core_of = PHI
+	}
+
+	provinces = {
+		2489 13027 13028 13029 13030 13031 13032 13033 13034 
+	}
+}

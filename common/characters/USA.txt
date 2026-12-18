@@ -1,0 +1,1258 @@
+characters = {
+	USA_150995119 = {
+		name = Quincy_Pershing
+		portraits = {
+			civilian = {
+				large = GFX_portrait_NZL_peter_fraser
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	USA_16777546 = {
+		name = Leonard_Gurney
+		portraits = {
+			navy = {
+				large = GFX_Portrait_USA_Generic_navy_3
+				small = GFX_Portrait_USA_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = { caustic_personality }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	USA_33558593 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Wilbur_Wright
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { technocrat }
+				slot = political_advisor
+				idea_token = i_33558593
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Wilbur_Wright
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+			advisor = {
+				traits = { technocrat }
+				slot = political_advisor
+				idea_token = i_33558593
+				cost = 150
+			}
+		}
+	}
+	USA_50331855 = {
+		name = Josiah_Sickles
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_1
+				small = GFX_Portrait_France_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	USA_50334152 = {
+		name = ecchi_George_S_Patton
+		portraits = {
+			army = {
+				large = GFX_portrait_USA_george_s_patton
+				small = GFX_idea_USA_george_s_patton
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer harsh_leader }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			traits = { permanent_revolutionary }
+			slot = political_advisor
+			idea_token = i_50334152
+			cost = 150
+		}
+	}
+	USA_50336973 = {
+		name = Robert_Alexander
+		portraits = {
+			army = {
+				large = GFX_Portrait_USA_Generic_land_7
+				small = GFX_Portrait_USA_Generic_land_7_small
+			}
+		}
+		field_marshal = {
+			traits = { armor_officer infantry_officer war_hero }
+			skill = 3
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	USA_67109230 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Leonard_Fuller
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Europe_Generic_navy_3
+					small = GFX_Portrait_Europe_Generic_navy_3_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Leonard_Fuller
+			portraits = {
+				navy = {
+					large = GFX_portrait_USA_generic_navy_4
+					small = GFX_portrait_USA_generic_navy_4_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 2
+			}
+		}
+	}
+	USA_67111370 = {
+		name = James_Carpenter
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_3
+				small = GFX_Portrait_France_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	USA_67113482 = {
+		name = Charles_ecchi_Lindbergh
+		portraits = {
+			army = {
+				large = GFX_portrait_USA_charles_lindbergh
+				small = GFX_portrait_USA_charles_lindbergh_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer inflexible_strategist naval_invader }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	USA_67113529 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = Hugh_Lenox_Scott
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_2
+					small = GFX_Portrait_France_Generic_land_2_small
+				}
+			}
+			corps_commander = {
+				traits = { trait_cautious }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = Hugh_Lenox_Scott
+			portraits = {
+				army = {
+					large = GFX_portrait_DEN_erik_with
+					small = GFX_portrait_DEN_erik_with_small
+				}
+			}
+			corps_commander = {
+				traits = { trait_cautious }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+	}
+	USA_67115330 = {
+		name = ecchi_Franklin_D_Roosevelt
+		portraits = {
+			civilian = {
+				small = GFX_idea_USA_franklin_roosevelt
+			}
+		}
+		advisor = {
+			traits = { backroom_backstabber }
+			slot = political_advisor
+			idea_token = i_67115330
+			cost = 150
+		}
+	}
+	USA_83888505 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = James_Franklin_Bell
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_2
+					small = GFX_Portrait_France_Generic_land_2_small
+				}
+			}
+			corps_commander = {
+				traits = { organizer trait_cautious }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 4
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = James_Franklin_Bell
+			portraits = {
+				army = {
+					large = GFX_portrait_DEN_carl_jacobsen
+					small = GFX_portrait_DEN_carl_jacobsen_small
+				}
+			}
+			corps_commander = {
+				traits = { organizer trait_cautious }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 4
+			}
+		}
+	}
+	USA_83890216 = {
+		name = Orville_Penhallow
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_5
+				small = GFX_Portrait_France_Generic_land_5_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	USA_83891476 = {
+		name = John_Ryan
+		portraits = {
+			civilian = {
+				small = GFX_portrait_holland_hendrikus_colijn_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_83891476
+			cost = 150
+		}
+	}
+	USA_83893522 = {
+		name = ecchi_Warren_G_ecchi_Harding
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_arab_1
+			}
+		}
+		advisor = {
+			traits = { socialite_connections }
+			slot = political_advisor
+			idea_token = i_83893522
+			cost = 150
+		}
+	}
+	USA_83893530 = {
+		name = Elton_Lodge
+		portraits = {
+			army = {
+				large = GFX_Portrait_Britain_Generic_land_8
+				small = GFX_Portrait_Britain_Generic_land_8_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer harsh_leader }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	USA_100663412 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Montgomery_Sedgwick
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_100663412
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Montgomery_Sedgwick
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_100663412
+				cost = 150
+			}
+		}
+	}
+	USA_100663551 = {
+		name = Dwight_McCallum
+		portraits = {
+			army = {
+				large = GFX_Portrait_Britain_Generic_land_9
+				small = GFX_Portrait_Britain_Generic_land_9_small
+			}
+		}
+		corps_commander = {
+			traits = { trait_mountaineer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	USA_100666878 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = ecchi_William_Z_Foster
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { tenacious_negotiator }
+				slot = political_advisor
+				idea_token = i_100666878
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = ecchi_William_Z_Foster
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+			advisor = {
+				traits = { tenacious_negotiator }
+				slot = political_advisor
+				idea_token = i_100666878
+				cost = 150
+			}
+		}
+	}
+	USA_100667500 = {
+		name = Earl_ecchi_Browder
+		portraits = {
+			civilian = {
+				small = GFX_portrait_USA_earl_browder_small
+			}
+		}
+		advisor = {
+			traits = { fascist_demagogue }
+			slot = political_advisor
+			idea_token = i_100667500
+			cost = 150
+		}
+	}
+	USA_100667778 = {
+		name = Pinckney_Pruet
+		portraits = {
+			army = {
+				large = GFX_Portrait_USA_Generic_land_8
+				small = GFX_Portrait_USA_Generic_land_8_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	USA_100667808 = {
+		name = ecchi_Katharine_Lee_Bates
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_female_europe
+			}
+		}
+		advisor = {
+			traits = { democratic_crusader }
+			slot = political_advisor
+			idea_token = i_100667808
+			cost = 150
+		}
+	}
+	USA_100668005 = {
+		name = Alwyn_Waller
+		portraits = {
+			army = {
+				large = GFX_Portrait_USA_Generic_land_5
+				small = GFX_Portrait_USA_Generic_land_5_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer engineer_officer }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 4
+		}
+	}
+	USA_100668311 = {
+		name = Judah_Ladson
+		portraits = {
+			navy = {
+				large = GFX_Portrait_USA_Generic_navy_2
+				small = GFX_Portrait_USA_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	USA_100668667 = {
+		name = Douglas_ecchi_MacArthur
+		portraits = {
+			army = {
+				large = GFX_portrait_USA_douglas_macarthur
+				small = GFX_idea_douglas_macarthur
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer engineer_officer fortress_buster politically_connected }
+			skill = 5
+			attack_skill = 7
+			defense_skill = 1
+			planning_skill = 5
+			logistics_skill = 5
+		}
+	}
+	USA_100669752 = {
+		name = Roger_Sears
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_1
+				small = GFX_Portrait_France_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	USA_100670117 = {
+		name = John_Pershing
+		portraits = {
+			army = {
+				large = GFX_Portrait_USA_Generic_land_9
+				small = GFX_Portrait_USA_Generic_land_9_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer engineer_officer infantry_officer inflexible_strategist trait_cautious }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 3
+		}
+	}
+	USA_100670264 = {
+		name = Norman_Thomas
+		portraits = {
+			civilian = {
+				small = GFX_idea_ICE_sveinn_bjornsson
+			}
+		}
+		advisor = {
+			traits = { anti_communist }
+			slot = political_advisor
+			idea_token = i_100670264
+			cost = 150
+		}
+	}
+	USA_100671016 = {
+		name = ecchi_William_Randolph_ecchi_Hearst
+		portraits = {
+			civilian = {
+				small = GFX_idea_ROM_constantin_parhon
+			}
+		}
+		advisor = {
+			traits = { democratic_crusader }
+			slot = political_advisor
+			idea_token = i_100671016
+			cost = 150
+		}
+	}
+	USA_117440579 = {
+		name = Lloyd_Byrd
+		portraits = {
+			army = {
+				large = GFX_Portrait_USA_Generic_land_3
+				small = GFX_Portrait_USA_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer career_officer commando ranger }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	USA_117442017 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Robert_E_Lee_Wilson
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_117442017
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Robert_E_Lee_Wilson
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_117442017
+				cost = 150
+			}
+		}
+	}
+	USA_117442260 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Robert_Watts
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_117442260
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Robert_Watts
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_117442260
+				cost = 150
+			}
+		}
+	}
+	USA_117442553 = {
+		name = Marcellus_Sewall
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_3
+				small = GFX_Portrait_France_Generic_land_3_small
+			}
+		}
+		field_marshal = {
+			traits = { armor_officer }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	USA_117443231 = {
+		name = Orville_Wright
+		portraits = {
+			civilian = {
+				small = GFX_idea_HOL_dirk_jan_de_geer
+			}
+		}
+		advisor = {
+			traits = { technocrat }
+			slot = political_advisor
+			idea_token = i_117443231
+			cost = 150
+		}
+	}
+	USA_117447248 = {
+		name = Herbert_ecchi_Hoover
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_latvia_karlis_ulmanis_small
+			}
+		}
+		advisor = {
+			traits = { genial_anti_revolutionary }
+			slot = political_advisor
+			idea_token = i_117447248
+			cost = 150
+		}
+	}
+	USA_117448032 = {
+		name = Edwin_Kittredge
+		portraits = {
+			army = {
+				large = GFX_portrait_Luis_Rastrollo
+				small = GFX_idea_europe_generic_land_19
+			}
+		}
+		corps_commander = {
+			traits = { commando infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	USA_134221237 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = Shubael_Lodge
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Europe_Generic_navy_2
+					small = GFX_Portrait_Europe_Generic_navy_2_small
+				}
+			}
+			navy_leader = {
+				traits = { arctic_water_expert caustic_personality }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = Shubael_Lodge
+			portraits = {
+				navy = {
+					large = GFX_portrait_PHI_thomas_hart
+					small = GFX_portrait_PHI_thomas_hart_small
+				}
+			}
+			navy_leader = {
+				traits = { arctic_water_expert caustic_personality }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+	}
+	USA_134222763 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = Phineas_Andrews
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Europe_Generic_navy_3
+					small = GFX_Portrait_Europe_Generic_navy_3_small
+				}
+			}
+			navy_leader = {
+				traits = { chief_engineer }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 2
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = Phineas_Andrews
+			portraits = {
+				navy = {
+					large = GFX_portrait_PHI_john_wilkes
+					small = GFX_portrait_PHI_john_wilkes_small
+				}
+			}
+			navy_leader = {
+				traits = { chief_engineer }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 2
+				coordination_skill = 1
+			}
+		}
+	}
+	USA_134223060 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = Peyton_Conway_March
+			portraits = {
+				army = {
+					large = GFX_portrait_Wilhelm_Wain_Prior
+					small = GFX_portrait_Wilhelm_Wain_Prior_small
+				}
+			}
+			field_marshal = {
+				traits = { armor_officer naval_invader organizer thorough_planner }
+				skill = 3
+				attack_skill = 1
+				defense_skill = 3
+				planning_skill = 4
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = Peyton_Conway_March
+			portraits = {
+				army = {
+					large = GFX_portrait_DEN_william_wain_prior
+					small = GFX_portrait_DEN_william_wain_prior_small
+				}
+			}
+			field_marshal = {
+				traits = { armor_officer naval_invader organizer thorough_planner }
+				skill = 3
+				attack_skill = 1
+				defense_skill = 3
+				planning_skill = 4
+				logistics_skill = 2
+			}
+		}
+	}
+	USA_134225337 = {
+		name = Levi_Boyle
+		portraits = {
+			navy = {
+				large = GFX_Portrait_USA_Generic_navy_1
+				small = GFX_Portrait_USA_Generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer craven }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	USA_150994948 = {
+		name = William_Minot
+		portraits = {
+			army = {
+				large = GFX_Portrait_Britain_Generic_land_10
+				small = GFX_Portrait_Britain_Generic_land_10_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer trait_cautious }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	USA_150997780 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Lucius_Willcox
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_150997780
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Lucius_Willcox
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_150997780
+				cost = 150
+			}
+		}
+	}
+	USA_150997971 = {
+		name = Henry_Graves
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_5
+				small = GFX_Portrait_France_Generic_land_5_small
+			}
+		}
+		field_marshal = {
+			traits = { armor_officer }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	USA_150999023 = {
+		name = Palmetus_Croman
+		portraits = {
+			army = {
+				large = GFX_portrait_nicaragua_portrait_anastasio_somoza_garcia
+				small = GFX_portrait_nicaragua_portrait_anastasio_somoza_garcia_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	USA_150999102 = {
+		name = Benedict_Abercrombie
+		portraits = {
+			army = {
+				large = GFX_Portrait_USA_Generic_land_6
+				small = GFX_Portrait_USA_Generic_land_6_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		advisor = {
+			traits = { mobile_warfare_expert }
+			slot = political_advisor
+			idea_token = i_150999102
+			cost = 150
+		}
+	}
+	USA_151001614 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Woodrow_Wilson
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_151001614
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Woodrow_Wilson
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_151001614
+				cost = 150
+			}
+		}
+	}
+	USA_151001832 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Peter_Thruston
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_151001832
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Peter_Thruston
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_151001832
+				cost = 150
+			}
+		}
+	}
+	USA_167776866 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = James_Quincy
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = James_Quincy
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+		}
+	}
+	USA_167779278 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = William_Jennings_Bryan
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { propaganda_expert }
+				slot = political_advisor
+				idea_token = i_167779278
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = William_Jennings_Bryan
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+			advisor = {
+				traits = { propaganda_expert }
+				slot = political_advisor
+				idea_token = i_167779278
+				cost = 150
+			}
+		}
+	}
+	USA_184550951 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = Orville_Beeman
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_2
+					small = GFX_Portrait_France_Generic_land_2_small
+				}
+			}
+			corps_commander = {
+				traits = { engineer_officer }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = Orville_Beeman
+			portraits = {
+				army = {
+					large = GFX_portrait_DEN_paul_ramm
+					small = GFX_portrait_DEN_paul_ramm_small
+				}
+			}
+			corps_commander = {
+				traits = { engineer_officer }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 2
+			}
+		}
+	}
+	USA_184554975 = {
+		name = Zadok_Coburn
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_5
+				small = GFX_Portrait_France_Generic_land_5_small
+			}
+		}
+		field_marshal = {
+			traits = { inflexible_strategist }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	USA_184554987 = {
+		name = Ormsby_Blaine
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_1
+				small = GFX_Portrait_France_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	USA_184555688 = {
+		name = Calvin_ecchi_Coolidge
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_estonia_konstantin_pats_small
+			}
+		}
+		advisor = {
+			traits = { democratic_crusader }
+			slot = political_advisor
+			idea_token = i_184555688
+			cost = 150
+		}
+	}
+	USA_184556004 = {
+		name = ecchi_Huey_Long
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_1
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_184556004
+			cost = 150
+		}
+	}
+	USA_201327777 = {
+		name = Elihu_Thorndike
+		portraits = {
+			army = {
+				large = GFX_Portrait_France_Generic_land_3
+				small = GFX_Portrait_France_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	USA_218106394 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = Allen_McKinstry
+			portraits = {
+				army = {
+					large = GFX_Portrait_France_Generic_land_1
+					small = GFX_Portrait_France_Generic_land_1_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer engineer_officer }
+				skill = 2
+				attack_skill = 3
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = Allen_McKinstry
+			portraits = {
+				army = {
+					large = GFX_portrait_DEN_erik_leschly
+					small = GFX_portrait_DEN_erik_leschly_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer engineer_officer }
+				skill = 2
+				attack_skill = 3
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 2
+			}
+		}
+	}
+	USA_218109718 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Phineas_Fairbanks
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Phineas_Fairbanks
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+		}
+	}
+}

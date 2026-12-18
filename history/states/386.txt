@@ -1,0 +1,16 @@
+state = {
+	id = 386
+	name = "STATE_386"
+	manpower = 445751
+
+	state_category = wasteland
+	impassable = yes
+
+	history = {
+		owner = BRA
+	}
+
+	provinces = {
+		5008 8172 13277 13338 
+	}
+}

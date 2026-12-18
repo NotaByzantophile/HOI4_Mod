@@ -1,0 +1,40 @@
+state = {
+	id = 278
+	name = "STATE_278"
+	manpower = 4127391
+	resources = {
+		coal = 1
+		rubber = 79
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = PHI
+		victory_points = {
+			1311 3
+		}
+		victory_points = {
+			4373 2
+		}
+		victory_points = {
+			10302 2
+		}
+		victory_points = {
+			12118 6
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 0
+			4373 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = PHI
+	}
+
+	provinces = {
+		1224 1261 1311 1340 1368 4269 4373 7307 7385 7423 10186 10302 12112 12118 12153 
+	}
+}

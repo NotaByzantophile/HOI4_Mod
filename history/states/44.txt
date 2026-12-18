@@ -1,0 +1,31 @@
+state = {
+	id = 44
+	name = "STATE_44"
+	manpower = 5491380
+	resources = {
+		coal = 29
+		oil = 6
+		steel = 23
+	}
+
+	state_category = vic3_industrial_30
+
+	history = {
+		owner = ROC
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 14
+			arms_factory = 0
+			dockyard = 2
+			1399 = {
+				naval_base = 1
+			}
+			air_base = 1
+		}
+		add_core_of = ROC
+	}
+
+	provinces = {
+		1399 1515 13037 
+	}
+}

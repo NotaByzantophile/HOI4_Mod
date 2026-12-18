@@ -1,0 +1,5 @@
+﻿l_french:
+ ALB_Ibrahim_Toptani:0 "Roi Ibrahim Toptani"
+ ALB_Ibrahim_Toptani_desc:0 "Rassemblant autour du Roi de [ALB.GetName] et des colonies [ALB.GetAdjective]s, la nation [ALB.GetAdjective] est unie et fière de son héritage impérial."
+ MEX_Rudolf_ecchi_von_Habsburg_Lothringen:0 "Roi Rudolf Feng Habsburg Lorraine"
+ MEX_Rudolf_ecchi_von_Habsburg_Lothringen_desc:0 "Rassemblant autour du Roi de [MEX.GetName] et des colonies [MEX.GetAdjective]s, la nation [MEX.GetAdjective] est unie et fière de son héritage impérial."

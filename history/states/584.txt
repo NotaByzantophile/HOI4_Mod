@@ -1,0 +1,33 @@
+state = {
+	id = 584
+	name = "STATE_584"
+	manpower = 616200
+
+	state_category = metropolis
+
+	history = {
+		owner = SOV
+		victory_points = {
+			520 1
+		}
+		victory_points = {
+			757 3
+		}
+		victory_points = {
+			6516 2
+		}
+		victory_points = {
+			11429 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = SOV
+	}
+
+	provinces = {
+		498 520 618 757 3435 3461 3475 3487 3503 3517 3518 3529 3555 3582 6486 6506 6516 6527 6539 6541 6563 6575 6602 6620 9440 9455 9474 9475 9504 9530 9592 9735 9753 11395 11429 11447 11474 11484 11579 11706 11736 
+	}
+}

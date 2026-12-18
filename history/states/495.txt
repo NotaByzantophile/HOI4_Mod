@@ -1,0 +1,31 @@
+state = {
+	id = 495
+	name = "STATE_495"
+	manpower = 803655
+	resources = {
+		chromium = 10
+		coal = 34
+		steel = 10
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = TUR
+		victory_points = {
+			9849 1
+		}
+		victory_points = {
+			9890 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+	}
+
+	provinces = {
+		6940 9849 9874 9890 11832 
+	}
+}

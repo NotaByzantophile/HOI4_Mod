@@ -1,0 +1,1941 @@
+AFS = {
+	male = {
+		names = {
+			"García" "Kenje" "Kivuzi" "Loembe" "Mfutila" "M’voudoukousala" "M’voumbe" "Nteve" "N’Gangue" "Poaty" "Pratt" 
+		}
+	}
+	female = {
+		names = {
+			"Beatriz" "Isabel" "Kimpa Vita" "Maria" 
+		}
+	}
+	surnames = {
+			"Kimpanzu" "Kinlaza" "Mankala" "Nobrega" 
+	}
+}
+ALB = {
+	male = {
+		names = {
+			"Ahmet" "Ali" "Azem" "Bajram" "Behxhet" "Davud" "Ekrem" "Elez" "Enver" "Eqrem" "Esad" 
+			"Fatmir" "Fejzi" "Fiqri" "Gjergj" "Gjon" "Hasan" "Hashim" "Ibrahim" "Idhomene" "Iliaz" "Ishak" "Ismail" 
+			"Izet" "Kara" "Kastriot" "Kostaq" "Koçi" "Köpryly" "Lekë" "Maliq" "Marin" "Mehdi" "Musa" "Mustafa" 
+			"Pandeli" "Petro" "Qamil" "Qazim" "Ramush" "Rexhep" "Shefqet" "Skënder" "Sulejman" "Tewfik" "Theofan" "Turhan" 
+			"Vasil" "Veton" "Xhafer" 
+		}
+	}
+	female = {
+		names = {
+			"Adile" "Anjezë" "Antoneta" "Esma" "Julika" "Kaje" "Kristina" "Lenka" "Margarita" "Marigo" "Melpomeni" 
+			"Ruhije" "Sadije" "Senije" "Valentina" 
+		}
+	}
+	surnames = {
+			"Alizoti" "Alltuni" "Begolli" "Bushati" "Frashëri" "Kryeziu" "Mjeda" "Taushani" "Toptani" "Vlora" "Vrioni" 
+			"Zogu" 
+	}
+}
+AST = {
+	male = {
+		names = {
+			"Adrián" "Alf" "Arthur" "Bob" "Brian" "Bruce" "Charles" "Edmund" "Edwin" "Frederick" "George" 
+			"Guy" "Hallam" "Henry" "James" "John" "Lawrence" "Louis" "Ray" "Ronald" "Scott" "Shane" "Stafford" 
+			"Stuart" "Thomas" "William" 
+		}
+	}
+	female = {
+		names = {
+			"Ada" "Agnes" "Alexina" "Annie" "Barbara" "Bertha" "Bridgetena" "Caroline" "Catherine" "Charlotte" "Clarice" 
+			"Cordelia" "Edith" "Elisabeth" "Eliza" "Ellen" "Emily" "Emma" "Euphemia" "Frances" "Georgiana" "Geraldine" "Grace" 
+			"Harriet" "Henrietta" "Janet" "Mary" "Matilda" "Maybanke" "Serena" "Theodosia" "Zara" "Zillah" 
+		}
+	}
+	surnames = {
+			"Anderson" "Baird" "Cathcart" "Cobcroft" "Cook" "Cowhig" "Davis" "Denman" "Duggan" "Fisher" "Forlonge" 
+			"Forster" "Garling" "Gooseberry" "Hatch" "Hiscock" "Hope" "Howson" "Issac" "Jeffcott" "Knowles" "MacKenzie" "Mitchell" 
+			"Northcote" "Piddington" "Stewart" "Tennyson" "Thesinger" "Underwood" "War" "Yeamans" 
+	}
+}
+AUS = {
+	male = {
+		names = {
+			"Alajos" "Albert" "Anasztáz" "András" "Arisztid" "Artúr" "Aurél" "Benedek" "Bertalan" "Béla" "Béni" 
+			"Dániel" "Dávid" "Edvárd" "Erno" "Ferencz" "Gedeon" "Gyula" "György" "Gábor" "Gábriel" "Gáspár" "Ignác" 
+			"Imre" "István" "Izidor" "Jenő" "János" "József" "József Manes" "Kelemen" "Kornél" "Krisztian" "Kálmán" "Károly" 
+			"Kázmér" "Lajos" "Lipót" "Loránd" "László" "Manó" "Menyhért" "Mihály" "Miklós" "Mór" "Ottokár" "Ottó" 
+			"Péter" "Rafael" "Simon" "Sámuel" "Sándor" "Tivadar" "Vilmos" "Xavér" "Zsigmond" "Ádám" "Álmos" "Éliás" 
+			"Ödön" 
+		}
+	}
+	female = {
+		names = {
+			"Amália" "Anna" "Bertha" "Brigitta" "Emilia" "Emma" "Erzsébet" "Flora" "Fruzina" "Judit" "Katalin" 
+			"Kornélia" "Maria" "Milena" "Nina" "Polixénia" "Riza" "Rozália" "Teréz" "Vilma" "Virág" "Zsuzsanna" 
+		}
+	}
+	surnames = {
+			"Aldinger" "Auerbach" "Bachmann" "Bantlin" "Barchet" "Bassermann" "Baum" "Bech" "Beck-Rzikowsky" "Beckmund" "Bedall" 
+			"Bissing" "Bleidorn" "Blos" "Carové" "Cella" "Christmann" "Correck" "Dankl" "Dauer" "Dennig" "Denzler" "Deppert" 
+			"Depre" "Deuringer" "Deusch" "Doll" "Dollmann" "Edel" "Eder" "Ehrensberger" "Eisenmann" "Eisner" "Eppelsheim" "Eppelsheimer" 
+			"Ermarth" "Exter" "Fallenstein" "Fasbender" "Federer" "Fetzer" "Frauendorfer" "Frech" "Friedel" "Frommknecht" "Frueth" "Förderreuther" 
+			"Geiss" "Gerber" "Gervinus" "Gloß" "Goering" "Gollwitzer" "Graff" "Groeschel" "Grohe" "Groth" "Gruny" "Gätschenberger" 
+			"Hagen" "Hainisch" "Haus" "Hebberling" "Hecker" "Helbing" "Held" "Hellpach" "Helmerich" "Helmreich" "Hepp" "Hinzler" 
+			"Hitzen" "Hoff" "Hoffmann" "Homberger" "Hopffer" "Horadam" "Hummel" "Hägelin" "Häusser" "Högenstaller" "Ipfelkofer" "Junghannß" 
+			"Kapp" "Keil" "Kemmer" "Kessler" "Kießling" "Killermann" "Klüber" "Kolb" "Krazeisen" "Köhler" "Kölliker" "Lakner" 
+			"Langhäuser" "Lehmkühl" "Mack" "Margreither" "Mathy" "Mergenthaler" "Mez" "Miklas" "Mittermaier" "Mohl" "Murschel" "Mögling" 
+			"Nebenius" "Neuffer" "Neumann" "Obermair" "Olbers" "Orff" "Pauer" "Pesenecker" "Pfaff" "Pfluegl" "Platner" "Prand" 
+			"Prang" "Press" "Quitzmann" "Rahl" "Rau" "Reisterer" "Remmele" "Reyscher" "Richter" "Riedl" "Rosenhaupt" "Ruoff" 
+			"Rödinger" "Sachs" "Sailer" "Schaaff" "Scheffold" "Schmauß" "Schmidtler" "Schmitt" "Schobber" "Schott" "Schweickhardt" "Schübler" 
+			"Seeger" "Seekirchner" "Seitz" "Seltzam" "Siegler" "Solger" "Spatz" "Speyerer" "Steeb" "Stierlen" "Stolzer" "Strauss" 
+			"Tafel" "Teutsch" "Titus" "Trient" "Trunk" "Uhland" "Ullrich" "Unglaub" "Usselmann" "Veiel" "Völcker" "Wagner" 
+			"Walchner" "Weiß-Jonak" "Welcker" "Weller" "Welte" "Werner" "Wiedmann" "Willich" "Winter" "Wittmann" "Wolf" "Zeller" 
+			"Zenger" "Zentner" "Zerreiß" "Zink" "Zittel" 
+	}
+}
+BEL = {
+	male = {
+		names = {
+			"Adolf" "Adolphe" "Adriaan" "Albert" "Alexander" "Alexandre" "Alfons" "Alphonse" "Andries" "Antoine" "Auguste" 
+			"Bonifaas" "Boudewijn" "Camille" "Charles" "Constant" "David" "Diederik" "Désiré" "Edmond" "Emmanuel" "Etienne" "Eugène" 
+			"Ferdinand" "Filip" "Frans" "François" "Frederik" "Félix" "Guillaume" "Gustave" "Hendrik" "Henri" "Herman" "Ignaas" 
+			"Ignace" "Jan" "Jean" "Jean-Baptiste" "Jean-François" "Jean-Jacques" "Jean-Louis" "Jochem" "Joseph" "Josse" "Jozef" "Jules" 
+			"Karel" "Laurens" "Leopold" "Louis" "Lucien" "Léon" "Léonard" "Manfred" "Mathias" "Nicolas" "Nikolaas" "Olivier" 
+			"Paul" "Philippe" "Philippe-Joseph" "Pierre" "Pieter" "Robert" "Sylvain" "Theodoor" "Victor" "Vincent" "Werner" "Willem" 
+		}
+	}
+	female = {
+		names = {
+			"Charlotte" "Christine" "Clementine" "Hendrika" "Henriëtte" "Josepha" "Josephine" "Louise" "Léocadie" "Marie" "Mathilde" 
+			"Nathalie" "Stefanie" 
+		}
+	}
+	surnames = {
+			"Allard" "Barbanson" "Barthélémy" "Baugniet" "Beaucarne" "Berger" "Berthels" "Beyts" "Biver" "Blargnies" "Bredart" 
+			"Brialmont" "Cauvin" "Claus" "Clerix" "Collet" "Cols" "Coquilhat" "David" "Davignon" "Defacqz" "Deguise" "Delacroix" 
+			"Desmanet de Biesme" "Destriveaux" "Dethier" "Devaux" "Deville" "Dewandre" "Dhanis" "Dreze" "Dumont" "Fallon" "Fendius" "Figeys" 
+			"Fleury-Dubay" "Fleussu" "Forgeur" "Frison" "Fuchs" "Gendebien" "Goffint" "Henry" "Heusghem" "Huysman d’Annecroix" "Jacques" "Joos" 
+			"Jottrand" "Lahure" "Lardinois" "Lebeau" "Leclercq" "Lefebvre" "Leman" "Malou" "Marcq" "Marlet" "Masbourg" "Nagelmackers" 
+			"Nalinne" "Nothomb" "Orban" "Picquet" "Pirmez" "Pirson" "Pétillon" "Raikem" "Roeser" "Rogier" "Rouen" "Rouppe" 
+			"Seron" "Thonus" "Thorn" "Tiberghien" "Wahis" "Wangermée" "Wyvekens" "Zoude" "de Baillet" "de Beaufort" "de Behr" "de Bocarmé" 
+			"de Bousies" "de Broqueville" "de Brouckère" "de Burlet" "de Celles" "de Chasteler" "de Decker" "de Dixmude" "de Gerlache" "de Grez" "de Hemptinne" "de Labbeville" 
+			"de Lannoy" "de Leuze" "de Ligne" "de Melin" "de Mérode" "de Pelichy" "de Quarre" "de Riquet" "de Robaulx" "de Rouille" "de Sauvage" "de Stassart" 
+			"de Stockem" "de Sécus" "de Trazegnies" "de Trooz" "de Viron" "de Waha" "du Bois" "du Bus" "du Pont" "d’Arenberg" "d’Huart" "d’Omalius" 
+			"d’Oreye" "d’Oultremont" "le Cocq" "le Hon" "van Snick" 
+	}
+}
+BRA = {
+	male = {
+		names = {
+			"Afonso" "Antônio" "Artur" "Augusto" "Aurélio" "Benjamin" "Carlos" "Celso" "Custódio" "Cândido" "Delfim" 
+			"Deodoro" "Eduardo" "Emílio" "Epitácio" "Ernesto" "Federico" "Fernando" "Filipe" "Floriano" "Francisco Xavier" "Francisco de Paula" "Fábio" 
+			"Gaspar" "Gastão" "Getúlio" "Henrique" "Hermes" "Humberto" "Isaías" "Jesuíno" "Joaquim" "José" "João" "Juscelino" 
+			"Júlio" "Luís" "Manuel" "Marco Antônio" "Miguel" "Mário" "Nereu" "Nilo" "Paulo" "Pedro" "Prudente" "Silviano" 
+			"Tancredo" "Urbano" "Venceslau" "Vital" 
+		}
+	}
+	female = {
+		names = {
+			"Adélia" "Amália" "Beatriz" "Carmen" "Cristina" "Domitila" "Emilia" "Francisca" "Isabel" "Josefina" "Julia" 
+			"Maria" "Mariana" "Narcisa" "Teresa" "Veridiana" "Violanta" 
+		}
+	}
+	surnames = {
+			"Barreto" "Bernardes" "Bittencourt" "Brandão" "Bras" "Cabral da Silva" "Caldwell" "Constant" "Costa" "Dutra" "Fragoso" 
+			"Frontin" "Galvão" "Jordão" "Labatut" "Lopes" "Maciel" "Mallet" "Marques" "Marques de Sousa" "Maurity" "Moreira" "Osório" 
+			"Peixoto" "Pena" "Pessoa" "Pinto" "Rondon" "Saldanha da Gama" "Santos" "Soares" "Tavares" "Vargas" "Wandenkolk" 
+	}
+}
+CAN = {
+	male = {
+		names = {
+			"Absalom" "Albert" "Alexander" "Alfred" "Angus" "Archibald" "Arthur" "Bartholomew" "Benjamin" "Charles" "Christopher" 
+			"Colin" "David" "Donald" "Edmund" "Ely" "Emerson" "Francis" "Frederick" "George" "Gordon" "Hamilton" "Herbert" 
+			"Hiram" "Hugh" "James" "John" "Jonas" "Joseph" "Mackenzie" "Mark" "Marshall" "Matthew" "Michael" "Milo" 
+			"Nicholas" "Norman" "Oliver" "Oscar" "Patrick" "Paul" "Peter" "Randolph" "Reuben" "Robert" "Samuel" "Simon" 
+			"Solomon" "Sydney" "Thomas" "William" "Zacheus" 
+		}
+	}
+	female = {
+		names = {
+			"Agnes" "Alice" "Amelia" "Anne" "Berengera" "Caroline" "Charlotte" "Clara" "Clementina" "Constance" "Edith" 
+			"Eleanor" "Eliza" "Ellen" "Emily" "Ethelwyn" "Florence" "Frances" "Georgina" "Grizelda" "Harriet" "Helena" "Henriette" 
+			"Hortense" "Jane" "Josephine" "Julia" "Katie" "Lily" "Louisa" "Lucy" "Margaret" "Martha" "Mary" "Matilda" 
+			"Pamelia" "Pauline" "Pearl" "Rebecca" "Rhoda" "Rosanna" "Sarah" "Victoria" "Virna" 
+		}
+	}
+	surnames = {
+			"Alleyn" "Angers" "Archambeault" "Asselin" "Babineau" "Bachand" "Beaubien" "Beaudreau" "Belleau" "Bellerose" "Benoit" 
+			"Bergevin" "Bessette" "Biroleau" "Blais" "Blanchet" "Brosseau" "Béchard" "Catudal" "Cauchon" "Chapais" "Chapleau" "Chauveau" 
+			"Clément" "Coupal" "Coursol" "Coutlée" "Craig" "David" "Desaulniers" "Dorion" "Dufresne" "Dugal" "Dugas" "Dumouchel" 
+			"Dumoulin" "Duval" "Désilet" "Faucher" "Fortier" "Fortin" "Fremont" "Gallant" "Garneau" "Garon" "Gaudet" "Gault" 
+			"Gendron" "Goyer" "Gélinas" "Hamel" "Hébert" "Jalbert" "Jetté" "Jodoin" "Laberge" "Lacerte" "Lafontaine" "Lanctot" 
+			"Langelier" "Langevin" "Larue" "Lavallée" "Laviolette" "Leblanc" "Lecavalier" "Lemesurier" "Loughry" "Lépine" "Mailloux" "Major" 
+			"Manseau" "Marchand" "Masson" "Mauvide" "Meloche" "Mercier" "Merrill" "Moll" "Molleur" "Monet" "Morin" "Morrin" 
+			"Nadeau" "Nantel" "Ouimet" "Painchaud" "Panneton" "Paradis" "Parent" "Pellerin" "Pelletier" "Poirier" "Poupore" "Pozer" 
+			"Péladeau" "Rhéaume" "Robert" "Robitaille" "Rodier" "Roque" "Ross" "Roy" "Sainte-Marie" "Senécal" "Simard" "Sénécal" 
+			"Taché" "Taillon" "Tanguay" "Tessier" "Thibeault" "Thérien" "Tremblay" "Turcotte" "Vallières" "Verreault" "Viger" "Áchim" 
+	}
+}
+CHL = {
+	male = {
+		names = {
+			"Abdón" "Abraham" "Agustín" "Alejandro" "Alfredo" "Alonso" "Anacleto" "Antonio" "Aníbal" "Arturo" "Arístides" 
+			"Bartolomé" "Belisario" "Bernardino" "Bernardo" "Camilo" "Carlos" "Casimiro" "Claudio" "Crescente" "Cristóbal" "Diego" "Domingo" 
+			"Domingo José" "Eduardo" "Eliodoro" "Elías" "Emiliano" "Emilio" "Enrique" "Estanislao" "Eulogio" "Federico" "Fernando" "Filiberto" 
+			"Francisco" "Félix" "Gaspar" "Germán" "Gregorio" "Hermógenes" "Humberto" "Ignacio" "Isidoro" "Ismael" "Javier" "Joaquín" 
+			"Jorge" "José" "José Joaquin" "Juan" "Justo" "Leoncio" "Liborio" "Luis" "Manuel" "Marcial" "Mariano" "Martín" 
+			"Mateo" "Maximiano" "Melchor" "Miguel" "Nemesio" "Nicolás" "Osvaldo" "Pablo" "Pedro" "Prudencio" "Rafaël" "Ramón" 
+			"Raymundo" "Rodolfo" "Rolando" "Santiago" "Silvestre" "Tomáš" "Vicente" "Zorobabel" "Ángel" 
+		}
+	}
+	female = {
+		names = {
+			"Amalia" "Candelaria" "Delfina" "Dolores" "Emilia" "Enriqueta" "Ester" "Eulogia" "Florencia" "Francisca" "Garmendia" 
+			"Gertrudis" "Graciela" "Isabel" "Javiera" "Josefa" "Juana" "Leonor" "Luisa" "Manuela" "Maria" "Maria Luisa" "Mariana" 
+			"Marta" "Mercedes" "Micaela" "Nicolasa" "Rafaela" "Rosa" "Sara" "Teresa" "Trinidad" "Tránsito" 
+		}
+	}
+	surnames = {
+			"Abarca" "Albano" "Aldunate" "Alegría" "Alessandri" "Altamirano" "Alurralde" "Araoz" "Arteaga" "Aróstegui" "Astaburuaga" 
+			"Astorga" "Ballesteros" "Baquedano" "Bascuñán" "Benavente" "Bezanilla" "Blest Gana" "Borgoño" "Bulnes" "Calderón" "Campillo" "Campino" 
+			"Casanova" "Castillo" "Castro" "Cifuentes" "Codesido" "Concha" "Correa" "Cotapos" "Cuadra" "Cuevas" "Dolarea" "Donoso" 
+			"Echaurren" "Echevers" "Echeñique" "Eitel" "Elizondo" "Errázuriz" "Eyzaguirre" "Fabres" "Fariñas" "Figueroa" "Fontecilla" "Freire" 
+			"Frutos" "Gallo" "Gandarillas" "Gimpert" "Godoy" "Gormaz" "Guerrero" "Gutiérrez" "Guzmán" "Henríquez" "Hurtado" "Isirarri" 
+			"Jaraquemada" "Jorquera" "Lamas" "Larraín" "Lastarria" "Latorre" "Lazcano" "Lecaros" "Ledesma" "Lira" "Luco" "López" 
+			"Martinez" "Marán" "Mascayano" "Matta" "Mattes" "Medina" "Mena" "Mendiburi" "Meneses" "Miranda" "Montes" "Montt" 
+			"Novoa" "Ochagavia" "Ortúzar" "Ossa" "Ovalle" "Palma" "Pereira" "Pinto" "Portales" "Prieto" "Puga" "Pérez" 
+			"Recabarren" "Rencoret" "Rengifo" "Reyes" "Riesco" "Riquelme" "Rodríguez" "Rojas" "Rozas" "Ruíz" "Salas" "Salinas" 
+			"Sanfuentes" "Santa María" "Santelices" "Silva" "Solar" "Sotomayor" "Subercaseaux" "Sánchez" "Tagle" "Tocornal" "Trujillo" "Ugarte" 
+			"Urmeneta" "Urrutia" "Usaveaga" "Valderrama" "Valenzuela" "Valledor" "Varas" "Vargas" "Velasco" "Vergara" "Vial" "Vivanco" 
+			"Vásquez" "Yrarrázaval" "Yáñez" "Zañartu" "Zorrilla" "Zumelzú" "de Benavides" "de Dios Arlegui" "de Toro Herrera" "de Torres" "de Valdés" "de la Sierra Mercado" 
+			"del Campo Yávar" "del Río" "Álvarez" 
+	}
+}
+COL = {
+	male = {
+		names = {
+			"Agustín" "Ambrosio" "Antonio" "Aníbal" "Aquileo" "Bartolomé" "Benjamín" "Buenaventura" "Carlos" "Celedonio" "Cipriano" 
+			"Domingo" "Eduardo" "Enrique" "Eugénio" "Eustorgio" "Eusébio" "Ezequiel" "Felipe" "Florentino" "Francisco" "Gonzalo" "Gregorio" 
+			"Guillermo" "Hilario" "Ignacio" "Javier" "Joaquín" "José" "José María" "Julián" "Justo" "Luis" "Manuel" "Marceliano" 
+			"Marco" "Mariano" "Narcisco" "Nicolás" "Pablo" "Pastor" "Pedro" "Rafaël" "Ricardo" "Rufino" "Santiago" "Santos" 
+			"Sergio" "Silvio" "Solón" "Tomáš" "Vicente" "Victor" "Wenceslao" 
+		}
+	}
+	female = {
+		names = {
+			"Alicia" "Amalia" "Ana" "Antonia" "Benvenuta" "Blasina" "Carmen" "Carolina" "Concepción" "Cruzana" "Dolores" 
+			"Engracia" "Enriqueta" "Ignacia" "Isabel" "Juana" "Manuela" "Margarita" "Maria" "Mariana" "Matea" "Matilde" "Micaela" 
+			"Nina" "Sofía" "Susana" "Teodulia" "Teófila" "Tulia" 
+		}
+	}
+	surnames = {
+			"Acevedo" "Agudelo" "Alcántara" "Angulo" "Arborleda" "Arroyo" "Azuero" "Baena" "Barreneche" "Barreto" "Barrientos" 
+			"Barriga" "Barrios" "Bernal" "Berrio" "Borrero" "Buendía" "Burgos" "Bustillo" "Cabo" "Calderón" "Calvo" "Camacho" 
+			"Camargo" "Campuzano" "Carazo" "Carbonell" "Caro" "Casas" "Castro" "Caycedo" "Cobo" "Concha" "Corrales" "Cuervo" 
+			"Escobar" "Esguerra" "García" "Gil" "González" "Gori" "Gutiérrez" "Gómez" "Güell" "Herrera" "Herrán" "Hoyos" 
+			"Jaramilla" "Jiménez" "Largacha" "Lemus" "Lombana" "Lorenzana" "López" "Mallarino" "Mangones" "Manosalva" "Marroquin" "Marroquín" 
+			"Martinez" "Mateus" "Moledo" "Moreno" "Mosquera" "Murillo" "Márquez" "Méndez" "Nel" "Nieto" "Noguera" "Núñez" 
+			"Obando" "Olaya" "Ospina" "Parra" "Pasos" "Piedrahíta" "Plata" "Pombo" "Ponce" "Prestán" "Prieto" "Pumarejo" 
+			"Pérez" "Quijano" "Quintero" "Reinales" "Rengifo" "Restrepo" "Reyes" "Ripoll" "Rodríguez" "Roldán" "Romay" "Rosano" 
+			"Salgar" "Samper" "Sanclemente" "Santodomingo" "Serrano" "Silva" "Soto" "Tagle" "Tanco" "Tiscar" "Tobar" "Torices" 
+			"Toro" "Trujillo" "Téllez-Girón" "Urueta" "Valdés" "Valencia" "Velez" "Vila" "Villamizar" "Vázquez" "Wilches" "Zaldúa" 
+			"de Alcázar" "de La Espriella" "de Mosquera" "de Márquez" "de Porras" "de Rivas" "de Ureña" "de Vivero" "del Río" 
+	}
+}
+COO = {
+	male = {
+		names = {
+			"Ahmad" "Alauddin" "Alivardi" "Hasan" "Mansur" "Mir Muhammad" "Mubarak" "Murshid" "Najimuddin" "Quli" "Reza" 
+			"Saifuddaula" "Shivendra" "Shujauddin" "Sirajuddaula" "Waris" "Wasif" "Zainul" 
+		}
+	}
+	female = {
+		names = {
+			"Iffat" "Indrani" "Laila" "Rahima" "Rama" "Raya" "Razia" "Selima" "Sitara" "Syeda" "Tarana" 
+			"Zohra" 
+		}
+	}
+	surnames = {
+			"Ali" "Chaudhury" "Ganguly" "Jafar" "Lahiri" "Muhammad" "Najabut" "Parvin" "Qasim Ali" "Sarfaraz" "Sarkar" 
+			"Singh" "Tajuddin" 
+	}
+}
+CRO = {
+	male = {
+		names = {
+			"Aleksandar" "Alojzije" "Ambroz" "Andrija" "Antun" "August" "Baltazar" "Bartol" "Bazilije" "Bernard" "Bogdan" 
+			"Breno" "Dimitrije" "Dionizij" "Dragutin" "Dzivo" "Filip" "Franjo" "Gašpar" "Ilija" "Ivan" "Janko" "Jero" 
+			"Jerolim" "Josip" "Juraj" "Karlo" "Koloman" "Krešimir" "Krsto" "Ladislav" "Ljudevit" "Lucijan" "Luka" "Lázár" 
+			"Léon" "Marijan" "Marin" "Marko" "Matej" "Matko" "Maximilian" "Mihajlo" "Milutin" "Mirko" "Miroslav" "Niko" 
+			"Nikola" "Ognjeslav" "Orsat" "Oskar" "Paskoje" "Pavle" "Petar" "Rikard" "Sebastijan" "Sismundo" "Slavko" "Srdjan" 
+			"Stjepan" "Svetoslav" "Svetozar" "Teodor" "Teodozije" "Toma" "Tomislav" "Valter" "Vatroslav" "Velimir" "Viktor" "Vincencije" 
+			"Vinko" "Vladimir" "Vlaho" "Zlatan" "Zlatko" 
+		}
+	}
+	female = {
+		names = {
+			"Aleksandra" "Ana" "Dragojla" "Ivana" "Jelica" "Julka" "Marija" "Marijana" "Tereza" 
+		}
+	}
+	surnames = {
+			"Abjanić" "Alapić" "Amruš" "Andrijević" "Aranicki" "Badaj" "Badovinac" "Bakarić" "Baloković" "Bartolović" "Bedeković" 
+			"Bettera" "Bilic" "Bizza" "Blazević" "Blažević" "Bonači" "Bondic" "Boroević" "Bosnajk" "Broschan" "Budicki" "Budisavljević" 
+			"Bunic" "Carić" "Cekuš" "Crnković" "Cuvaj" "Dabac" "Delić" "Delišimunović" "Derenčin" "Dežman" "Dinarić" "Dmitrović" 
+			"Dobrila" "Drasković" "Dzamanjić" "Elegović" "Eltz" "Evetović" "Flapp" "Folnegović" "Frigan" "Gaj" "Georgiević" "Getaldić" 
+			"Gradic" "Grahovac" "Gregorić" "Gršković" "Gucetić" "Gundulić" "Harambašić" "Hatz" "Haulik" "Heinzel" "Holjac" "Homotarić" 
+			"Horvat" "Hranilović" "Hrvoj" "Iskrić" "Ivandekić" "Ivanišević" "Ivić" "Ivčević" "Jambrišak" "Jančarić" "Jelačić" "Jerković" 
+			"Kabuzic" "Kamauf" "Kamenarović" "Keglević" "Klaić" "Kostrencić" "Kovačić" "Krbek" "Krišković" "Križić" "Kronja" "Krstulović" 
+			"Kubin" "Kušević" "Lagimja" "Ljubibratić" "Lorković" "Lukarević" "Mahnić" "Mandić" "Martić" "Maček" "Mažuranić" "Mihailović" 
+			"Mihalić" "Miošić" "Mohorovičić" "Mrazović" "Natali" "Nazor" "Nežić" "Njegovan" "Nodilo" "Novak" "Oršić" "Ožegović" 
+			"Palecek" "Parmać" "Pavlić" "Pavlišić" "Pejačević" "Pernar" "Petrović" "Philippović" "Podkapelski" "Poljak" "Pomper" "Prelog" 
+			"Preradović" "Pribićević" "Prica" "Prodan" "Pucic" "Radić" "Rajić" "Ranjina" "Rittig" "Rojc" "Sieber" "Sintić" 
+			"Smodlaka" "Sorkocević" "Sorkočević" "Srebrnić" "Srkulj" "Stankovaci" "Sterk" "Stupar" "Supilo" "Tartaglia" "Terzić" "Tomac" 
+			"Tomašić" "Tomlejnović" "Tončić" "Toroš" "Trnski" "Tunić" "Vakanović" "Vlašić" "Vončina" "Vrabčević" "Zazinović" "Zorn" 
+			"Čingrija" "Đurđević" "Škorpik" "Štedimlija" "Šupljikac" "Župan" 
+	}
+}
+CUB = {
+	male = {
+		names = {
+			"Alberto" "Alejandro" "Alfredo" "Ambrosio" "Anselmo" "Antonio" "Arturo" "Benigno" "Buenaventura" "Calixto" "Carlos" 
+			"Ceferino" "Cesáreo" "Demetrio" "Desiderio" "Dionisio" "Domingo" "Emilio" "Eugenio" "Fecundo" "Federico" "Felipe" "Fernando" 
+			"Fidel" "Fulgencio" "Gaspar" "Gerardo" "Gregorio" "Guillermo" "Horacio" "Ignacio" "Jacinto" "Jacobo" "Jesús" "Joaquín" 
+			"José" "José Miguel" "Juan" "Juan Bautista" "Julio" "Luis" "Manuel" "Mariano" "Mario" "Modesto" "Máximo" "Osvaldo" 
+			"Pablo" "Pedro" "Rafael" "Ramón" "Raúl" "Salvador" "Timoteo" "Tomàs" "Ulises" "Wenceslao" 
+		}
+	}
+	female = {
+		names = {
+			"Ana" "Angelamaria" "Enriqueta" "Isabel" "Josefina" "Luz" "Maria" "Mercedes" "Milagros" "Olivia" "Palmira" 
+			"Paula" "Pilar" "Trinidad" "Ulpiana" "Victoria" "Vilma" 
+		}
+	}
+	surnames = {
+			"Acosta" "Aguilera" "Alfau" "Bayo" "Báez" "Cabral" "Carmona" "Castellanos" "Castillo" "Castro" "Cisneros" 
+			"Duarte" "Días" "Espaillat" "Espín" "Estrada" "Estrella" "Fernández" "Figuereo" "García" "Gil" "Gonzáles" "González" 
+			"Grau" "Guillermo" "Gómez" "Henríquez" "Herrera" "Hevia" "Laredo" "Lobo" "Luperón" "Machado" "Marcano" "Martí" 
+			"Mella" "Mendieta" "Menocal" "Moncada" "Morales" "Mota" "Márquez" "Méndez" "Ogando" "Pelletier" "Pimentel" "Polanco" 
+			"Puello" "Santana" "Sosa" "Trujillo" "Valverde" "Vásquez" "Vázquez" "Zayas" 
+	}
+}
+DAK = {
+	male = {
+		names = {
+			"Bakar" "Essomba" "Fifen" "Monjou" "Ndengue" "Ngapna" "Ngouhouno" "Nsangou" "Ntsama" "Omgba" 
+		}
+	}
+	female = {
+		names = {
+			"Aissa" "Assiga" "Djaili" "Edzimbi" "Nizpah" "Soukda" 
+		}
+	}
+	surnames = {
+			"Badl" "Bakri" "Dinar" "El-Fadl" "Ibrahim" "Khalid" "Madyan" "Tayrab" 
+	}
+}
+DOM = {
+	male = {
+		names = {
+			"Antonio" "Armando" "Arsenio" "Arturo" "Bartolomé" "Carlos" "Dámaso" "Enrique" "Francisco" "Generoso" "Guillermo" 
+			"Gumersindo" "Ignacio" "Israel" "Jacinto" "Jaime" "José Celso" "Juan" "Luciano" "Mario" "Máximo" "Nelson" "Nicolás" 
+			"Orestes" "Orlando" "Pedro" "Pío" "Ramón" "Rubén" "Wifredo" 
+		}
+	}
+	female = {
+		names = {
+			"Ana" "Angelamaria" "Carlota" "Isabel" "Josefina" "Luz" "Maria" "Mercedes" "Milagros" "Olivia" "Palmira" 
+			"Paula" "Trinidad" "Ulpiana" "Victoria" 
+		}
+	}
+	surnames = {
+			"Acosta" "Aguilera" "Alfau" "Bayo" "Báez" "Cabral" "Carmona" "Castellanos" "Castillo" "Castro" "Cisneros" 
+			"Duarte" "Días" "Espaillat" "Espín" "Estrada" "Estrella" "Fernández" "Figuereo" "García" "Gil" "Gonzáles" "González" 
+			"Grau" "Guillermo" "Gómez" "Henríquez" "Herrera" "Hevia" "Laredo" "Lobo" "Luperón" "Machado" "Marcano" "Martí" 
+			"Mella" "Mendieta" "Menocal" "Moncada" "Morales" "Mota" "Márquez" "Méndez" "Ogando" "Pelletier" "Pimentel" "Polanco" 
+			"Puello" "Santana" "Sosa" "Trujillo" "Valverde" "Vásquez" "Vázquez" "Zayas" 
+	}
+}
+ELS = {
+	male = {
+		names = {
+			"Alejandro" "Andrés" "Aniceto" "Arturo" "Bartolomé" "Basilio" "Benito" "Benjamín" "Bernardo" "Carlos" "Daniel" 
+			"Diego" "Doroteo" "Eduardo" "Eugenio" "Felipe" "Fermín" "Fernando" "Francisco" "Fruto" "Félix" "Jacobo" "Jesús" 
+			"Joaquín" "Jorge" "José Francisco" "José María" "Juan" "Juan Antonio" "Juan Pablo" "Julio" "Justo" "Lisandro" "Lorenzo" "Manuel" 
+			"Marcelino" "Maximiliano" "Máximo" "Pedro" "Ponciano" "Próspero" "Rafael" "Ramón" "Santiago" "Sebastián" "Tiburcio" "Tomáš" 
+			"Toribio" "Victoriano" "Óscar" 
+		}
+	}
+	female = {
+		names = {
+			"Alba" "Amanda" "Angela" "Bertha" "Clementina" "Consuelo" "Graciela" "Juana" "Julieta" "Leticia" "Lucila" 
+			"Miriam" "Paula" "Rigoberta" 
+		}
+	}
+	surnames = {
+			"Aguilar" "Andino" "Araújo" "Arbenz" "Barahona" "Barillas" "Barrios" "Cabañas" "Carrera" "Castellanos" "Chamorro" 
+			"Chávez" "Corral" "Cárdenas" "Esquivel" "Estrada" "Ezeta" "Fernández" "Ferrera" "Figueroa" "Garrigó" "Guzmán" "Güell" 
+			"Hernández" "Jerez" "Jiménez" "Leiva" "López" "Machado" "Martínez" "Medina" "Mejía" "Montes" "Montiel" "Palacios" 
+			"Peralta" "Quiros" "Rosales" "Sevilla" "Sinibaldi" "Soto" "Terán" "Ubico" "Vasconcelos" "Vigil" "Zelaya" "Zeledón" 
+	}
+}
+ENG = {
+	male = {
+		names = {
+			"Abel" "Acton" "Adam" "Adolphus" "Adrián" "Alan" "Albert" "Alexander" "Alfred" "Algernon" "Allen" 
+			"Alphonse" "Ambrose" "Andrew" "Anthony" "Archibald" "Arnold" "Arthur" "Auberon" "Augustus" "Austen" "Aylmer" "Barnaby" 
+			"Bartholomew" "Basil" "Beauchamp" "Benedict" "Benjamin" "Bertram" "Bertrand" "Bruce" "Byron" "Caleb" "Cecil" "Charles" 
+			"Chichester" "Christopher" "Clarence" "Claude" "Collingwood" "Cornelius" "Daniel" "David" "Donald" "Dudley" "Ebenezer" "Edgar" 
+			"Edmund" "Edward" "Edwin" "Egerton" "Eric" "Eustace" "Evelyn" "Fairfax" "Francis" "Frederick" "Frédéric" "Garnet" 
+			"Gathorne" "Geoffrey" "George" "Gipps" "Godfrey" "Gonville" "Granville" "Gregory" "Guildford" "Gérard" "Harcourt" "Harold" 
+			"Hedley" "Hedworth" "Henry" "Herbert" "Horatio" "Hugh" "Humphrey" "Isaac" "Isambard" "Jacob" "James" "Jeremy" 
+			"John" "Joseph" "Joshua" "Josslyn" "Julian" "Kenelm" "Laurence" "Leonard" "Lewis" "Lionel" "Lyon" "Mark" 
+			"Martin" "Massey" "Matthew" "Maurice" "Maxwell" "Michael" "Montague" "Murrough" "Myles" "Nathaniel" "Neville" "Nicholas" 
+			"Nigel" "Octavius" "Oliver" "Oscar" "Oswald" "Patrick" "Paul" "Percy" "Peter" "Philip" "Poulett" "Redvers" 
+			"Reginald" "Richard" "Robert" "Roger" "Ross" "Roundell" "Rowland" "Rudyard" "Rufus" "Rupert" "Sackville" "Samuel" 
+			"Sewallis" "Simon" "Spencer" "Stafford" "Stanley" "Stephen" "Sutherland" "Teignmouth" "Terence" "Theobald" "Theodore" "Thomas" 
+			"Timothy" "Tristan" "Valentine" "Victor" "Walter" "Watkin" "Weetman" "Wellwood" "Wentworth" "Weston" "Wilbraham" "Wilfred" 
+			"William" "Winston" "Wyndham" "Zachary" 
+		}
+	}
+	female = {
+		names = {
+			"Ada" "Adela" "Adelaide" "Agnes" "Alethea" "Alice" "Amabel" "Amelia" "Anne" "Annot" "Arabella" 
+			"Augusta" "Barbara" "Barbarina" "Beatrice" "Bertha" "Camilla" "Caroline" "Catherine" "Cecilia" "Charlotte" "Christabel" "Christina" 
+			"Clara" "Clementina" "Constance" "Diana" "Dorothea" "Edith" "Eleanor" "Eliza" "Elizabeth" "Ella" "Emma" "Emmeline" 
+			"Esther" "Euphemia" "Favell" "Felicia" "Flora" "Florence" "Frances" "Georgia" "Georgiana" "Geraldine" "Gertrude" "Grace" 
+			"Grisell" "Hannah" "Harriet" "Harriette" "Henrietta" "Isabella" "Ivy" "Jane" "Janet" "Jeanette" "Joanna" "Josephine" 
+			"Julia" "Laetitia" "Laura" "Lillian" "Louisa" "Lucy" "Lydia" "Madeleine" "Margaret" "Marian" "Mariana" "Marianne" 
+			"Mary" "Mathilde" "May" "Menella" "Nona" "Nora" "Olivia" "Pauline" "Phoebe" "Rachel" "Regina" "Rhoda" 
+			"Rosaline" "Rosina" "Ruth" "Sarah" "Selina" "Sibella" "Sophia" "Susan" "Theodora" "Victoria" "Violet" "Virginia" 
+			"Wilhelmine" 
+		}
+	}
+	surnames = {
+			"Abercrombie" "Adamson" "Aitchison" "Aitken" "Allan" "Almon" "Annandale" "Arnott" "Asher" "Baikie" "Baildon" 
+			"Baird" "Ballantyne" "Ballingall" "Barbour" "Barclay" "Barnes" "Beatson" "Begbie" "Bell" "Beugo" "Black" "Blair" 
+			"Bonnar" "Bovell" "Boyd" "Bramwell" "Brightwen" "Brogan" "Brown" "Bruce" "Brunton" "Bryce" "Burn" "Burnet" 
+			"Burt" "Cadell" "Campbell" "Cantlie" "Carmichael" "Carne-Ross" "Carruthers" "Carson" "Chalmers" "Chapman" "Chesser" "Cheyne" 
+			"Chisholm" "Christie" "Christison" "Clark" "Cleghorn" "Clerk" "Clouston" "Cockburn" "Coghill" "Coldstream" "Colledge" "Collie" 
+			"Combe" "Connor" "Copland" "Cormack" "Corson" "Cousin" "Cowie" "Craig" "Crawfurd" "Cream" "Crichton" "Cumin" 
+			"Cunningham" "Davidson" "Deas" "Dewar" "Dickie" "Dickson" "Dixon" "Douglas" "Doyle" "Drummond" "Dudeon" "Dumbreck" 
+			"Dunbar" "Dunlop" "Dunsmure" "Dyce" "Dyer" "Edington" "Edmondston" "Elmslie" "Ennis" "Ewing" "Fairbairn" "Fairlie" 
+			"Farquharson" "Faulds" "Fellowes" "Fenton" "Ferrier" "Ferusson" "Finlay" "Finlayson" "Fleming" "Flett" "Foggo" "Forbes" 
+			"Fraiser" "Fulton" "Fyfe" "Gairdner" "Gibson" "Gilchrist" "Gildard" "Gillespie" "Glenie" "Goodsir" "Gowans" "Graham" 
+			"Grant" "Gray" "Gregan" "Greig" "Grieve" "Gunn" "Guy" "Haldane" "Halliday" "Hamilton" "Handyside" "Hare" 
+			"Harley" "Hastie" "Hay" "Henderson" "Hepburn" "Higgins" "Holmes" "Hume" "Hunter" "Hutchison" "Imlach" "Inglis" 
+			"Irving" "Jackson" "Jameson" "Jamieson" "Johnston" "Kalley" "Keiller" "Keith" "Kennedy" "Keppie" "Kerr" "Kinnear" 
+			"Kirk" "Lambie" "Lauder" "Lessels" "Liddell" "Lindsay" "Littlejohn" "Lochead" "Lorimer" "Lovi" "Lugar" "MacAlister" 
+			"MacGillivray" "MacGregor" "MacKintosh" "MacLaren" "MacLaurin" "MacNair" "MacPhail" "Macartney" "Macaulay" "Macdonald" "Macewen" "Macfie" 
+			"Machlan" "Macintyre" "Mackay" "Mackenzie" "Mackie" "Mackinnon" "Maclae" "Maclagan" "Maclean" "Macleod" "Macnish" "Main" 
+			"Mair" "Manson" "Marshall" "Matheson" "Maule" "McAldowie" "McGill" "McGrigor" "McIntosh" "McKellar" "McKendrick" "McLachlan" 
+			"McNab" "McNeill" "McRae" "McVail" "McWilliam" "Millar" "Milroy" "Mitchell" "Moir" "Monro" "Montgomery" "Moorhead" 
+			"Morham" "Morison" "Mouat" "Muir" "Murchison" "Murdoch" "Nasmuth" "Neale" "Newlands" "Nicholson" "Nisbet" "Niven" 
+			"Oliphant" "Oswald" "Oudney" "Pagan" "Parker" "Paterson" "Paton" "Peddie" "Pettigrew" "Philip" "Pilkington" "Pirie" 
+			"Pitcairn" "Poole" "Prentice" "Pringle" "Rae" "Raeburn" "Reid" "Rhind" "Riddell" "Ritchie" "Roberton" "Robertson" 
+			"Robson" "Rochead" "Ross" "Russell" "Rutherford" "Saunders" "Selkirk" "Sellars" "Seller" "Shaw" "Shepherd" "Shortt" 
+			"Sibbald" "Simpson" "Skae" "Skirving" "Smart" "Smellie" "Smith" "Somerville" "Souttar" "Speirs" "Spittal" "Steell" 
+			"Stevenson" "Stewart" "Stirling" "Struthers" "Sturrock" "Sutherland" "Swanwick" "Tait" "Talbert" "Taylor" "Thom" "Thomson" 
+			"Tod" "Todd" "Tosh" "Towers" "Traill" "Traquair" "Trotter" "Tweedie" "Underhill" "Ure" "Urie" "Usher" 
+			"Walker" "Wardrop" "Watson" "Whigham" "Wilson" "Wise" "Wood" "Wright" "Young" 
+	}
+}
+EST = {
+	male = {
+		names = {
+			"Aadu" "Alar" "Aleksander" "Andrus" "Artur" "August" "Bernard" "Dmitri" "Eduard" "Eerik" "Elmar" 
+			"Ernst" "Georg" "Gustav" "Haman" "Harri" "Heino" "Hendrik" "Hjalmar" "Ivari" "Jaan" "Jakob" "Johannes" 
+			"Joosep" "Juhan" "Julius" "Jüri" "Kaarel" "Kalev" "Konstantin" "Lennart" "Ludvig" "Madis" "Mart" "Mikhel" 
+			"Nigul" "Olev" "Paavo" "Peeter" "Pent" "Ragnar" "Siiri" "Sven" "Tarmo" "Toomas" "Tõnis" "Uno" 
+			"Valmar" "Villwm" "Voldemar" 
+		}
+	}
+	female = {
+		names = {
+			"Aino" "Anna" "Astrid" "Caroline" "Doris" "Dorothea" "Jutta" "Mari" "Marta" 
+		}
+	}
+	surnames = {
+			"Aamisepp" "Aavik" "Adams" "Anvel" "Barbarus" "Bornhöhe" "Eenpalu" "Hint" "Hurt" "Irv" "Jaakson" 
+			"Jekelius" "Jervan" "Kalm" "Kangro" "Kint" "Klaasen" "Klumberg" "Koern" "Kogerman" "Kotli" "Kranig" "Kumari" 
+			"Kupine" "Kuulmata" "Kuusik" "Kõiv" "Laidoner" "Laretei" "Leppik" "Lipping" "Lohk" "Moora" "Mäe" "Männil" 
+			"Natus" "Nurkse" "Nurmekund" "Orkivu" "Perna" "Piiper" "Poopuu" "Poska" "Puusepp" "Päts" "Rei" "Reinman" 
+			"Ränk" "Siinmaa" "Sikkar" "Sirk" "Strandman" "Tõnisson" "Uluots" "Vaga" "Veske" "Vilbaste" "Vilms" "Warma" 
+			"von Uexküll" "Õkva" "Öpik" 
+	}
+}
+FRA = {
+	male = {
+		names = {
+			"Abel" "Achille" "Adolphe" "Adrien" "Aimable" "Albéric" "Alcide" "Alexandre" "Alexis" "Alphonse" "Ambroise" 
+			"Amédée" "André" "Antoine" "Archambaud" "Aristide" "Armand" "Athanase" "Auguste" "Augustin" "Barthélémy" "Bernard" "Bernardin" 
+			"Bertrand" "Camille" "Charles" "Christophe" "Claude" "Constant" "Cyprien" "Célestin" "Daniel" "Denis" "Dominique" "Donat" 
+			"Elzéar" "Emmanuel" "Eugène" "Ferdinand" "Fernand" "Firmin" "François" "Frédéric" "Félicien" "Félix" "Gaston" "Georges" 
+			"Germain" "Guillaume" "Gustave" "Guy" "Henri" "Hercule" "Hippolyte" "Hubert" "Hugo" "Hugues" "Hyacinthe" "Jacques" 
+			"Jean" "Jeremie" "Joseph" "Jules" "Julien" "Just" "Jérôme" "Laurent" "Lazare" "Louis" "Lucien" "Léon" 
+			"Léonce" "Léonide" "Léopold" "Marcel" "Matthieu" "Maurice" "Maxime" "Maximilien" "Michel" "Moïse" "Napoléon" "Nicolas" 
+			"Octave" "Odilon" "Olivier" "Oscar" "Pascal" "Patrice" "Paul" "Philippe" "Pierre" "Prosper" "Quentin" "Raymond" 
+			"René" "Robert" "Rodolphe" "Roland" "Rémy" "Simon" "Sébastien" "Thibaut" "Thierry" "Thomas" "Théobald" "Théodore" 
+			"Théophile" "Ulysse" "Victor" "Vincent" "Xavier" "Yves" "Édouard" "Élie" "Émile" "Étienne" "Évrard" 
+		}
+	}
+	female = {
+		names = {
+			"Adèle" "Adélaïde" "Alexandrine" "Amélie" "Angélique" "Anne" "Antoinette" "Athénaïs" "Augustine" "Beatrice" "Blanche" 
+			"Camille" "Caroline" "Catherine" "Charlotte" "Claire" "Clotilde" "Clémence" "Delphine" "Desirée" "Diane" "Ernestine" "Eugénie" 
+			"Eulalie" "Françoise" "Gabrielle" "Henriette" "Hortense" "Jeanne" "Julie" "Juliette" "Justine" "Louise" "Louise-Victorine" "Léontine" 
+			"Léopoldine" "Marcelle" "Marguerite" "Marie" "Marie-Anne" "Marie-Félix" "Marthe" "Mathilde" "Mélanie" "Paule" "Pauline" "Sibylle" 
+			"Sophie" "Stéphanie" "Suzanne" "Séraphine" "Thérèse" "Victoire" "Victorine" "Virginie" "Éléonore" 
+		}
+	}
+	surnames = {
+			"Achard" "Alavoine" "Anthoine" "Archinard" "Astaix" "Astouin" "Aucouturier" "Augereau" "Avond" "Bac" "Baraguey" 
+			"Baudet" "Bavoux" "Bazaine" "Beaugendre" "Beslay" "Bezanson" "Bidard" "Billot" "Bière" "Bodinier" "Bonnin" "Bosquet" 
+			"Bougueret" "Bouillet" "Boulanger" "Bourbaki" "Boussingault" "Bouzique" "Boué de Lapeyrère" "Bouët-Willaumez" "Bronchard" "Bugeaud" "Buvignier" "Caillard" 
+			"Canrobert" "Carrere" "Caudrelier" "Cauvry" "Charron" "Chartier" "Chaude" "Chaudé" "Chauvet" "Cibiel" "Cloué" "Colas" 
+			"Colin" "Collet" "Combelles" "Combes" "Coquerel" "Cornet" "Cottrel" "Courbet" "Courcelles" "Cousin-Mountauban" "Coutenceau" "Cruchon" 
+			"Daime" "Daix" "Darche" "Dargassies" "Dartigue" "Daumain" "Davout" "Debrotonne" "Decaup" "Degy" "Delaire" "Delcassé" 
+			"Delespaul" "Deloffre" "Delpech" "Demortreux" "Denissel" "Denizot" "Depre" "Desaincthorent" "Desbordes" "Desgrange" "Devilly" "Dhers" 
+			"Dortignacq" "Dozol" "Dubail" "Duboc" "Dubois" "Duchêne" "Ducluzeau" "Dudouyt" "Dufour" "Dupetit-Thouars" "Dutiron" "Dégousée" 
+			"Emmery" "Esquirou" "Exelmans" "Faidherbe" "Farconnet" "Favand" "Favart" "Ferrouillat" "Figuet" "Fily" "Fleury" "Foch" 
+			"Forestier" "Forey" "Foucqueteau" "Franchet d'Espèrey" "Freslon" "Fresneau" "Freycinet" "Gabory" "Gain" "Gallieni" "Gardent" "Garrigou" 
+			"Genin" "Georget" "Germain" "Godivier" "Gonnor" "Goujon" "Gouraud" "Guillarme" "Guillaumat" "Guyon" "Géraud" "Habierre" 
+			"Hamelin" "Harispe" "Harquet" "Herbelin" "Hoche" "Humbert" "Jamais" "Jaurès" "Jauréguiberry" "Joffre" "Jousselin" "Lachaise" 
+			"Lacroix" "Lafourcade" "Lagagner" "Lallement" "Langlade" "Lannelongue" "Lapize" "Le Bars" "Lebelleguy" "Leblanc" "Lebon" "Lebouef" 
+			"Lecointe" "Leman" "Leroy" "Leygoute" "Lherbette" "Lignon" "Lorillon" "Lortet" "Lubbert" "Luminais" "Luneau" "Lyautey" 
+			"Madesclaire" "Maitron" "Malbois" "Marmontel" "Marrast" "Mathonat" "Mazel" "Meili" "Milhoux" "Mispoulet" "Moutou" "Murat" 
+			"Ménager" "Nachet" "Nadaud" "Nancy" "Neboux" "Nempon" "Niboyet" "Nivelle" "Normant" "Nourry" "Ory" "Osmont" 
+			"Oudin" "Pardon" "Pasquier" "Passerieu" "Paullian" "Paulmier" "Pautrat" "Payan" "Perrenet" "Pigeon" "Piétrois" "Pleignard" 
+			"Plocq" "Ponson" "Pothier" "Péllissier" "Pétain" "Quenon" "Quinet" "Rabot" "Radoing" "Regembal" "Reibell" "Repellin" 
+			"Ricaux" "Ringeval" "Riou" "Riviere" "Roche" "Roquebert" "Rottie" "Rouher" "Roux" "Royannez" "Royol" "Saget" 
+			"Saint-Beuve" "Saint-Romme" "Signard" "Simiot" "Sobrier" "Soubigou" "Soulié" "Stoecklé" "Stévenot" "Tanchard" "Taschereau" "Tassel" 
+			"Teulon" "Tixier" "Totain" "Trinchan" "Trousselier" "Trébutien" "Tuvache" "Vaidis" "Vaillant" "Valladier" "Vavin" "Vendois" 
+			"Ventresque" "Vergnes" "Vernhette" "Vignerte" "Vilain" "Vilette" "Villette" "Vinoy" "Viox" "Vivier" "Voilquin" "Walferdin" 
+			"Warnet" "Wattelier" "Winant" "de Castellane" "de Gaulle" "de Montaignac" "de Saint Arnaud" "d’Hilliers" 
+	}
+}
+GRE = {
+	male = {
+		names = {
+			"Adam" "Agamemnon" "Alexandros" "Alexios" "Anagnostis" "Anastasios" "Andreas" "Angelos" "Anthimos" "Antonios" "Aristidis" 
+			"Aristovoulos" "Avgoustos" "Beniamin" "Charilaos" "Christodoulos" "Christoforos" "Christos" "Dimitrios" "Diomidis" "Dionysios" "Efstathios" "Eleftherios" 
+			"Emmanouil" "Epameinontas" "Evangelos" "Filippos" "Frangiskos" "Georgios" "Gerasimos" "Germanos" "Gregorios" "Iakovos" "Iason" "Ilias" 
+			"Ioannis" "Iraklis" "Konstantinos" "Kostas" "Kyriakos" "Lambros" "Lazaros" "Leonidas" "Lykourgos" "Léon" "Makarios" "Markos" 
+			"Menelaos" "Merkourios" "Militiadis" "Nikolaos" "Nikos" "Odysseas" "Panagiotis" "Panos" "Panoutsos" "Pantaléon" "Pantelis" "Pavlos" 
+			"Periklis" "Petros" "Skarlatos" "Sofoklis" "Sokratis" "Sotiros" "Spyridon" "Stamatios" "Stelios" "Stephanos" "Stylianos" "Themistoklis" 
+			"Theodorakis" "Theodoros" "Theophilos" "Thomas" "Thrasyvoulos" "Tilemachos" "Trifon" "Vasilios" "Viktor" "Xenon" "Zacharias" 
+		}
+	}
+	female = {
+		names = {
+			"Aganiki" "Aikaterini" "Akrivi" "Alexandra" "Amalia" "Anastasia" "Angeliki" "Anna" "Asimina" "Despina" "Domna" 
+			"Domnitsa" "Eirini" "Eleftheria" "Eleni" "Eliza" "Elpida" "Evanthia" "Evfrosini" "Ilektra" "Kalliopi" "Kalliroi" "Kiriakoula" 
+			"Konstantina" "Laskarina" "Lena" "Loukia" "Manto" "Maria" "Marianna" "Marika" "Photini" "Sevasti" "Sofia" "Soteria" 
+			"Thaleia" "Vassiliki" "Virginia" "Zacharati" 
+		}
+	}
+	surnames = {
+			"Akratopoulos" "Andreou" "Andriakopoulos" "Anninos" "Antonpoulos" "Asimakopoulos" "Aspiotis" "Athanasiou" "Athanasopoulos" "Axiotis" "Baltatzis" 
+			"Belokas" "Benardis" "Chalkokondylis" "Charalambis" "Chazapis" "Chorafas" "Chrysafis" "Chrysafos" "Dalezios" "Damaskos" "Deligiannis" "Diamantis" 
+			"Diamantopoulos" "Dontis" "Douros" "Drivas" "Eftaxias" "Farmakidis" "Fetsios" "Fetsis" "Fotilas" "Foustanos" "Frangopoulos" "Frangoudis" 
+			"Freris" "Gaitanos" "Gazis" "Gennimatas" "Georgiadis" "Gerakeris" "Gneftos" "Golemis" "Gouskos" "Grigoriadis" "Grigoriou" "Hatzidakis" 
+			"Iatridis" "Iatrou" "Kafetzis" "Kallisperi" "Kanaris" "Karagiannis" "Karagiannopoulos" "Karakalos" "Karakatsanis" "Karasevdas" "Karousou" "Karvelas" 
+			"Kasdaglis" "Katravas" "Khatzis" "Koletis" "Konstantas" "Konstantinou" "Kontos" "Kostantinidis" "Koukoudakis" "Kourkoulas" "Lagoudakis" "Lamprakis" 
+			"Langakis" "Laskaridis" "Lavrentis" "Lerias" "Levidis" "Liapis" "Logothetis" "Loundras" "Loverdos" "Malokinis" "Mangourakis" "Mansolas" 
+			"Markou" "Marnezos" "Masouris" "Mavrogenes" "Mavrommatis" "Mazoukas" "Merkatis" "Mikhailidis" "Mikhalopoulos" "Mitropoulos" "Morakis" "Mouratis" 
+			"Moustakopoulos" "Nastos" "Negris" "Neroutsos" "Nikolopoulos" "Orlandos" "Orphanidis" "Pantazidis" "Papadiamantopoulos" "Papafingos" "Papailiopoulos" "Papaioannou" 
+			"Papasideris" "Papasymeon" "Paraskevopoulos" "Paspatis" "Patsouris" "Pavlidis" "Pepanos" "Peppas" "Persakis" "Petmezas" "Petrokokkinos" "Petrou" 
+			"Pierrakos-Mavromichalis" "Platis" "Pothitos" "Poulos" "Printezis" "Psychas" "Pyrgos" "Rallis" "Romantzas" "Roussos" "Salouros" "Sanidis" 
+			"Santanis" "Siganous" "Skaltsogiannis" "Skandalidis" "Stais" "Stournaras" "Theodoropoulos" "Theofilakis" "Tombazis" "Triantafyllakos" "Trikoupis" "Tryfiatis-Tripiaris" 
+			"Tsiklitiras" "Vakondios" "Valetsiotis" "Varthalitis" "Vasilakos" "Vavis" "Versis" "Vikhos" "Vlachos" "Vlassis" "Vourakis" "Vouros" 
+			"Vourvoulis" "Voustinos" "Vrasivanopoulos" "Vrettos" "Xenakis" "Xenopoulos" "Xydras" "Xylinakos" "Zacharopoulos" "Zafyropoulos" "Zanos" "Zarifi" 
+			"Zervinis" "Zoumis" 
+	}
+}
+HAI = {
+	male = {
+		names = {
+			"Alexis" "Alphonse" "André" "Antoine" "Anténor" "Augustin" "Balthazar" "Beaubrun" "Carméleau" "Charlemagne" "Charles" 
+			"Cincinnatus" "Céligny" "César" "Dantès" "Darius" "Demesvar" "Denys" "Duverneau" "Désormes" "Emmanuel" "Eugène" "Fabre" 
+			"Faustin" "Florvil" "Fonroë" "François" "Guillaume" "Hannibal" "Henri" "Hugon" "Hérard" "Jacques" "Jean" "Jean-Baptiste" 
+			"Jean-Louis" "Jean-Pierre" "Jonathas" "Joseph" "Larouchel" "Linstant" "Louis" "Louis-Eugène" "Louis-Joseph" "Lysius" "Léon" "Michel" 
+			"Monpoint" "Nissage" "Noël" "Oreste" "Ovide" "Philippe" "Pierre" "Simon" "Sténio" "Sylvain" "Tancrede" "Thimogène" 
+			"Thomas" "Timoleón" "Tirésias" "Vilbrum" 
+		}
+	}
+	female = {
+		names = {
+			"Adélina" "Améthyste" "Anne" "Argentine" "Athénaïs" "Cecile" "Claire" "Célestina" "Elisabeth" "Euphémie" "Françoise" 
+			"Hersilie" "Jeanne" "Marie" "Marie-Claire" "Marie-Louise" "Marie-Madeleine" "Marie-Rose" "Olive" "Paulette" "Pauline" "Simone" "Suzanne" 
+			"Timemenne" 
+		}
+	}
+	surnames = {
+			"Albizu" "Barbosa" "Barreto" "Bauzá" "Díaz" "Egües" "Estupiñán" "Garay" "González" "Guillén" "Gutiérrez" 
+			"Hurtado" "Jiménez" "Jorrín" "Lam" "Leyva" "López" "Maceo" "Morel" "Moré" "Peraza" "Piñeiro" "Pozo" 
+			"Pérez" "Repilado" "Rodríguez" "Santamaría" "Schomburg" "Valdés" "Villa" 
+	}
+}
+HAW = {
+	male = {
+		names = {
+			"Aberahama" "Beniamina" "Dani’ela" "Ehu" "Hairama" "Hekekia" "Hugo" "Ieremia" "Ioane" "Iona" "Iosepa" 
+			"Iosua" "Io’ela" "Isaac" "Kawika" "Keoki" "Keoni" "Kepano" "Kimo" "Kolomona" "Lakalo" "Lewi" "Luka" 
+			"Makini" "Mareko" "Mataio" "Mika’ele" "Mose" "Noah" "Paulo" "Petero" "Pilipo" "Samuel" "Timoteo" "Toma" 
+			"Zakaria" "’Alika" "’Anederea" "’Enoka" 
+		}
+	}
+	female = {
+		names = {
+			"Abigail" "Ahia" "Ana" "Analea" "Elizabeth" "Haleloke" "Hana" "Haupa" "Inaina" "Kaha" "Kahiliopua" 
+			"Kala" "Kaliko" "Kalukuna" "Kamaikui" "Kamamalu" "Kauwa" "Kauwahine" "Kekahili" "Kekelaokalani" "Kina’u" "Kipa" "Lanihau" 
+			"Laura" "Lucy" "Maile" "Mareta" "Maria" "Mele" "Miriama" "Namahana" "Namokuelua" "Naomi" "Na’awa" "Pane" 
+			"Papapaunauapu" "Pauahi" "Rahela" 
+		}
+	}
+	surnames = {
+			"Abbot" "Abercrombie" "Agassiz" "Akerman" "Aldrich" "Alger" "Allen" "Andrews" "Armstrong" "Arthur" "Atherton" 
+			"Ayres" "Baldwin" "Ballou" "Barker" "Barnum" "Beeman" "Belknap" "Bell" "Bennett" "Berger" "Bitgood" "Black" 
+			"Blaine" "Blair" "Blinn" "Blodgett" "Bogy" "Boyce" "Boyle" "Briggs" "Brinsmade" "Brodhead" "Brown" "Brushwiller" 
+			"Bryan" "Buchanan" "Buckingham " "Buford" "Burleigh" "Burling" "Burnside" "Butler" "Cambreleng" "Cameron" "Campbell" "Carpenter" 
+			"Carr" "Casey" "Cass" "Catlin" "Chamberlain" "Chandler" "Chetwood" "Childs" "Claflin" "Claggett" "Clark" "Clarkson" 
+			"Clay" "Cleveland" "Clevenger" "Cobb" "Coburn" "Coffey" "Coffinberry" "Colfax" "Conk" "Cook" "Cooper" "Corbin" 
+			"Cortelyou" "Cox" "Coyle" "Craig" "Crittenden" "Crocker" "Croman" "Crouch" "Culver" "Custer" "Dana" "Daniels" 
+			"Davies" "Dayton" "Depre" "Dewel" "Dodge" "Doolittle" "Dornblaser" "Doty" "Doubleday" "Douglas" "Draper" "Dumont" 
+			"Dunn" "Dussean" "Dyer" "Eaton" "Egan" "Elliott" "English" "Everett" "Ewing" "Fairbanks" "Fairchild" "Farnsworth" 
+			"Faxon" "Fesler" "Fess" "Fifield" "Fillmore" "Fiske" "Fitts" "Fletcher" "Floyd" "Foss" "Foster" "Fowler" 
+			"Fraser" "Frelinghuysen" "French" "Fry" "Fuller" "Garcelon" "Garfield" "Garrison" "Gibbs" "Gilbert" "Glascock" "Goldrick" 
+			"Goldsborough" "Gooding" "Goodwin" "Gould" "Granger" "Grannis" "Grant" "Greeley" "Green" "Griffin" "Grimes" "Grinstead" 
+			"Gurney" "Hackleman" "Hagaman" "Hall" "Halleck" "Hamblen" "Hammatt" "Hammer" "Hammerslough" "Hancock" "Hanna" "Harris" 
+			"Harrison" "Hawkins" "Hawley" "Hayes" "Hazeltine" "Heckman" "Heffernan" "Hendricks" "Herrick" "Hitchcock" "Hoag" "Hobart" 
+			"Hodgeman" "Holden" "Hollingsworth" "Hooker" "Huldy" "Humphreys" "Hunt" "Hunter" "Hurlbutt" "Hutling" "Ingalls" "Irion" 
+			"Isbell" "Jackson" "Jewell" "Johnson" "Jones" "Judkins" "Kane" "Kearny" "Kelley" "Kennon" "Kern" "Keyes" 
+			"Kiddoo" "Kilpatrick" "Kimball" "King" "Kinnard" "Kirk" "Kittredge" "Kneeland" "Knowlton" "Lacey" "Lane" "Lasaliere" 
+			"Leavitt" "Leggett" "Lightburn" "Lightner" "Littlejohn" "Livermore" "Lockwood" "Logan" "Long" "Loverin" "Lytle" "Macomber" 
+			"Mansfield" "Manson" "Marsh" "Martindale" "Mattingly" "McArthur" "McCall" "McClellan" "McClernand" "McIntosh" "McKeon" "McKinley" 
+			"McLaren" "McMahon" "McPherson" "Meacham" "Meade" "Meigs" "Meloon" "Meredith" "Merritt" "Miles" "Miller" "Morris" 
+			"Morton" "Murray" "Nagle" "Naglee" "Napire" "Negley" "Neill" "Newkirk" "Nickerson" "Niquette" "Norris" "Nowlin" 
+			"Noyes" "Nudd" "Nugen" "Ochiltree" "Oglesby" "Oglevee" "Olds" "Orme" "Osborn" "Owen" "Palmer" "Parker" 
+			"Parsons" "Payne" "Pearson" "Peck" "Pendleton" "Penhallow" "Pennypacker" "Pershing" "Peterson" "Pettengill" "Philbrick" "Phillips" 
+			"Pierce" "Pile" "Pingree" "Pomerene" "Porter" "Potter" "Prentiss" "Price" "Prince" "Prindle" "Quay" "Quinby" 
+			"Quiner" "Rafferty" "Raiser" "Ramsay" "Ransom" "Rawlins" "Reid" "Reynolds" "Rice" "Richardson" "Ricketts" "Ripley" 
+			"Rix" "Rosewater" "Ross" "Russell" "Sabin" "Sadler" "Sanborn" "Saxton" "Scammon" "Schenck" "Seaver" "Sedgwick" 
+			"Seitz" "Semple" "Sewall" "Seward" "Shackelford" "Shepard" "Shepley" "Sheridan" "Sherman" "Shields" "Shinn" "Sickles" 
+			"Sinclair" "Sissons" "Slocum" "Snodgrass" "Stanford" "Stanley" "Stannard" "Stanton" "Stevens" "Stevenson" "Stolworthy" "Sturgis" 
+			"Suddaby" "Sykes" "Tallmadge" "Tandy" "Taylor" "Thatcher" "Thompson" "Thorndike" "Thruston" "Tilden" "Todd" "Torbert" 
+			"Totten" "Troucey" "Truesdale" "Tubbs" "Turchin" "Turner" "Tuttle" "Tyndale" "Ullman" "Van Buren" "Vanderveer" "Vandever" 
+			"Viele" "Vincent" "Vogdes" "Vogel" "Wad" "Wadsworth" "Walker" "Wallace" "Walley" "Ward" "Washburn" "Weaver" 
+			"Webb" "Weber" "Webster" "Weed" "Wells" "Wenk" "West" "Wheaton" "Wheeler" "Whipple" "Whitcomb" "Whitman" 
+			"Whittlesey" "Wibird" "Willcox" "Wingate" "Winkler" "Wood" "Woodbridge" "Woodbury" "Woodward" "Young" "Zook" 
+	}
+}
+HOL = {
+	male = {
+		names = {
+			"Abraham" "Adolf" "Adriaan" "Alexander" "Andreas" "Andries" "Antonius" "Antoon" "Balthazar" "Barthout" "Casimir" 
+			"Christiaan" "Christoffel" "Constantijn" "Cornelis" "Daniel" "Daniël" "David" "Dirk" "Dominicus" "Drikus" "Eduardus" "Eise" 
+			"Elias" "Ernst" "Erwin" "Frans" "Frederik" "Gabriel" "Gaspar" "Gerben" "Gijsbert" "Godfried" "Gualtherus" "Gustaaf" 
+			"Gérard" "Hans" "Hendrik" "Hugo" "Isaac" "Jacob" "Jan" "Jeroen" "Johan" "Joost" "Jurgen" "Karel" 
+			"Kasper" "Laurens" "Lodewijk" "Luuk" "Marius" "Matthijs" "Maurits" "Maximiliaan" "Merkus" "Moritz" "Nikolaas" "Paul" 
+			"Pauwel" "Pieter" "Quinten" "Rafaël" "Richardus" "Roeland" "Rogier" "Ruben" "Rudolf" "Rutger" "Sebald" "Simon" 
+			"Stefan" "Thomas" "Victor" "Vincent" "Willem" "Zacharias" 
+		}
+	}
+	female = {
+		names = {
+			"Aletta" "Anna" "Anna Louisa" "Annewies" "Beatrix" "Catharina" "Christina" "Constantia" "Cornélie" "Diderika" "Emma" 
+			"Eufemia" "Felicia" "Goverdine" "Henriëtte" "Hester" "Ida" "Jacoba" "Jannetje" "Johanna" "Juliana" "Lessina" "Louise" 
+			"Margaretha" "Maria" "Martha" "Pauline" "Petronella" "Roosje" "Sara" "Sjoukje" "Suzanna" "Wilhelmina" 
+		}
+	}
+	surnames = {
+			"Asser" "Batenburg" "Bentinck" "Boetge" "Boreel" "Borgesius" "Boumeester" "Brandt" "Broekhof" "Brouwer" "Bruggink" 
+			"Brugmans" "Buyskes" "Chassé" "Cleerens" "Cochius" "Coehoorn" "Coen" "Coops" "Cort-Heyligers" "Crijnssen" "Daendels" "Deijkerhoff" 
+			"Duycker" "Ellis" "Engels" "Engelvaart" "Esser" "Evertzen" "Fabius" "Gunning" "Hugenholtz" "Immink" "Jacobs" "Janssens" 
+			"Kater" "Kool" "Kortenaer" "Kruys" "Kuiper" "Köhler" "List" "Lucas" "Martena" "Michiels" "Nachtegaal" "Nahuys" 
+			"Nepveu" "Ongerboer" "Reijersen" "Rijk" "Rugge" "Röell" "Sabron" "Schenk" "Schouten" "Spiegel" "Staal" "Steltman" 
+			"Stokhuyzen" "Stuyvesant" "Tasman" "Trip" "Uiterwijk" "Verspijck" "Vetter" "Walravens" "Weitzel" "Wolterbeek" "de Casembroot" "de Constant Rebecque" 
+			"de Eerens" "de Grouwe" "de Houtman" "de Jongh" "de Kock" "de Meester" "de Moor" "de Rijk" "de Sitter" "de Winter" "den Beer Poortugael" "van Assendelft" 
+			"van Braam Houckgeest" "van Brederode" "van Bronkhorst" "van Culemborg" "van Dambenoy" "van Diemen" "van Duivenvoorde" "van Galen" "van Geen" "van Ham" "van Haren" "van Heemskerck" 
+			"van Heutsz" "van Hoensbroeck" "van Huchtenbroek" "van Ilpendam" "van Keppel" "van Marnix" "van Nieuwenaar" "van Noort" "van Pallandt" "van Raephorst" "van Rechteren" "van Renesse" 
+			"van Riebeeck" "van Roijen" "van Rossum" "van Spilbergen" "van Swieten" "van Troyen" "van Utenhove" "van Vredenburch" "van Walbeeck" "van Wesembeke" "van Wijngaarden" "van Wingle" 
+			"van den Bosch" "van der Aa" "van der Capellen" "van der Does" "van der Heijden" "van der Hoop" "van der Werff" "van der Wijck" 
+	}
+}
+IRE = {
+	male = {
+		names = {
+			"Alexander" "Arthur" "Brian" "Cathal" "Christopher" "Con" "Daniel" "Denis" "Desmond" "Edward" "Ernes" 
+			"Fionán" "Frank" "George" "Harry" "Jack" "James" "John" "Joseph" "Kevin" "Liam" "Michael" "Murrough" 
+			"Patrick" "Peter" "Richard" "Robert" "Séan" "Thomas" "William" "Éamon" 
+		}
+	}
+	female = {
+		names = {
+			"Adela" "Anne" "Bithia" "Bridget" "Catherine" "Charlotte" "Clotilde" "Edith" "Ellen" "Ellice" "Emily" 
+			"Ethel" "Gertrude" "Honora" "Ida" "Ismania" "Isobel" "Jane" "Josephine" "Laura" "Letitia" "Louisa" "Margaret" 
+			"Mary" "Melesina" "Mildred" "Nora" "Olivia" "Rachel" "Rose" "Sarah" "Sophie" 
+		}
+	}
+	surnames = {
+			"Aiken" "Ashe" "Boyle" "Brady" "Breen" "Brennan" "Brown" "Brugha" "Burke" "Byrne" "Campbell" 
+			"Carroll" "Clarke" "Collins" "Connolly" "Connor" "Cosgrave" "Cowhig" "Craig" "Cust" "Daly" "Doherty" "Donnelly" 
+			"Doyle" "Dryhurst" "Duffy" "Dunne" "Farrell" "Fitzgerald" "Fitzpatrick" "Flynn" "Gallagher" "Griffith" "Hayes" "Healy" 
+			"Hughes" "Hungerford" "Johnston" "Kelly" "Kennedy" "Larkin" "Lynch" "Maguire" "Mallin" "Martin" "McCartan" "McCarthy" 
+			"McCullough" "McGarry" "McGuinness" "Moore" "Moran" "Mulcahy" "Murphy" "Murray" "Nolan" "O’Connor" "O’Doherty" "O’Higgins" 
+			"O’Leary" "O’Mara" "Pearse" "Plunket" "Power" "Quinn" "Reilly" "Ryan" "Smith" "Smyth" "Sullivan" "Thompson" 
+			"Walsh" "White" "Wilson" 
+	}
+}
+ITA = {
+	male = {
+		names = {
+			"Achille" "Agesilao" "Alessandro" "Alfredo" "Antonio" "Armando" "Augusto" "Bartolomeo" "Benedetto" "Carcano" "Carlo" 
+			"Carmine" "Cesare" "Cesidio" "Corradino" "Corrado" "Cristoforo" "Domenico" "Donato" "Emanuele" "Emilio" "Enrico" "Enzo" 
+			"Ermenegildo" "Ettore" "Eugénio" "Fabio" "Fabrizio" "Fausto" "Federico" "Ferdinando" "Filippo" "Francesco" "Gaetano" "Gennaro" 
+			"Giacomo" "Giorgio" "Giosuè" "Giovanni" "Giulio" "Giuseppe" "Giustino" "Goffredo" "Guglielmo" "Ignazio" "Leopoldo" "Lorenzo" 
+			"Luca" "Ludovico" "Luigi" "Marcantonio" "Marco" "Marino" "Mario" "Matteo" "Melchiorre" "Michèle" "Monaldo" "Natale" 
+			"Nicola" "Norberto" "Onofrio" "Orazio" "Oronzio" "Paolo" "Pasquale" "Pellegrino" "Pierfrancesco" "Pietro" "Raffaele" "Raimondo" 
+			"Rodolfo" "Salvatore" "Saverio" "Sebastiano" "Sigismondo" "Tommasso" "Vincenzo" 
+		}
+	}
+	female = {
+		names = {
+			"Agata" "Alfonsa" "Alssandra" "Alssandrina" "Amalia" "Anna" "Antonia" "Augusta" "Barbara" "Beatrice" "Benedetta" 
+			"Bianca" "Carlotta" "Carolina" "Caterina" "Cecilia" "Clotilde" "Cornelia" "Costanza" "Cristina" "Elena" "Eleonora" "Elisabetta" 
+			"Emanuela" "Enrichetta" "Eulalia" "Filippina" "Filomena" "Francesca" "Giovanna" "Giovannina" "Giulia" "Giuseppina" "Giustiniana" "Guglielma" 
+			"Ippolita" "Isabella" "Laura" "Lavinia" "Leonora" "Lidia" "Livia" "Lucia" "Lucrezia" "Luisa" "Luisa Carlotta" "Margherita" 
+			"Maria" "Maria Anna" "Maria Barbara" "Maria Enrichetta" "Maria Luisa" "Marianna" "Mercedes" "Michela" "Nicolina" "Paolina" "Rosaria" "Sabrina" 
+			"Severina" "Sofia" "Violante" "Vittoria" 
+		}
+	}
+	surnames = {
+			"Afan de Rivera" "Alliata" "Angeloni" "Antici" "Baccarini" "Barracco" "Berlingieri" "Boncompagni" "Bufalari" "Caetani" "Calà Ulloa" 
+			"Caracciolo" "Carafa di Belvedere" "Carignani di Novoli" "Ceccarini" "Coppola" "De Renzi" "Di Brocchetti" "Donnorso di Serracapriola" "Ercolani" "Filangieri" "Galluppi" "Giannuzzi-Savelli" 
+			"Lanfranci" "Leopardi" "Lucifero" "Ludovisi" "Marchesani" "Montani da Pesaro" "Ondedei" "Osmani" "Piccolomini" "Pignatelli" "Sammarruco" "Sanfelice" 
+			"Sgariglia" "Smeducci" "Spinello" "Visconti" "Winspeare" "Zorniotti" "Zurlo" "d'Alena" "de Liguori" "de Luca" "de Rilliet" "de Riseis" 
+			"de Samuele Cagnazzi" "de Silvestris" "de Thomasis" "de Tiberiis" "del Pezzo" "del Re" "della Genga" "della Rovere" "di Cesare" "di Crollalanza" "di Sangro" "d’Albergo" 
+			"d’Ayala" "d’Escamard" "d’Urso" 
+	}
+}
+JAP = {
+	male = {
+		names = {
+			"Aritomo" "Gentarō" "Gonnohyōe" "Gorō" "Hayao" "Heihachirō" "Hikonojō" "Hiroshi" "Hyōe" "Iwao" "Jinzaburō" 
+			"Jirō" "Kageaki" "Kagenori" "Kantarō" "Kazushige" "Keisuke" "Kenkichi" "Kiyotaka" "Kotohito" "Kuranosuke" "Kōichirō" "Kōzō" 
+			"Maresuke" "Masatake" "Masujirō" "Michitsura" "Mineo" "Mitsue" "Mitsuomi" "Nariaki" "Nobuyoshi" "Rokurō" "Sadao" "Samata" 
+			"Shichirō" "Shigeru" "Shigeto" "Shinsaku" "Shōin" "Soroku" "Sotokichi" "Sukenori" "Sukeyuki" "Sumiyoshi" "Tadakuni" "Takamori" 
+			"Takayoshi" "Takeaki" "Tamemoto" "Taruhito" "Tarō" "Tetsutarō" "Tomasaburō" "Tomonosuke" "Toshimichi" "Toshiyoshi" "Tsugumichi" "Yahachi" 
+			"Yasukata" "Yasuyoshi" "Yoshida" "Yoshifuru" "Yoshika" "Yoshimichi" "Yoshinobu" "Yoshinori" "Yūsaku" 
+		}
+	}
+	female = {
+		names = {
+			"Asako" "Chikako" "Ginko" "Gyokuran" "Kaho" "Keikō" "Kin" "Kumehachi" "Masako" "Miki" "Natsu" 
+			"Nobu" "Oi" "Rengetsu" "Sayoko" "Teru" "Toyoko" "Tsuneko" 
+		}
+	}
+	surnames = {
+			"Akiyama" "Araki" "Arichi" "Arisugawa" "Dewa" "Enomoto" "Hasegawa" "Honjo" "Ichinohe" "Inoue" "Itagaki" 
+			"Kabayama" "Kamimura" "Kamio" "Kanin" "Kataoka" "Kato" "Katsu" "Katsura" "Kawakami" "Kawamura" "Kido" "Kodama" 
+			"Kuroda" "Kuroki" "Makino" "Masaki" "Minami" "Muto" "Nakamuta" "Nire" "Nogi" "Nozu" "Okada" "Oku" 
+			"Okubo" "Omura" "Osumi" "Oyama" "Saigo" "Sakura" "Satō" "Shibayama" "Shimamura" "Shirakawa" "Suzuki" "Tachibana" 
+			"Takashima" "Takasugi" "Tamon" "Terauchi" "Tsuboi" "Ueda" "Uehara" "Ugaki" "Uryu" "Yamagata" "Yamakawa" "Yamamoto" 
+			"Yamashita" "Yamaya" "Yashiro" "Yui" 
+	}
+}
+KNK = {
+	male = {
+		names = {
+			"Arsid" "Bartholomew" "Epeli" "Epenisa" "Eroni" "Gordon Darcy" "Ilikael" "Jeremiah" "Kamise" "Kanendjo" "Kaoua" 
+			"Karkot" "Lubati" "Mekre" "Menasi" "Naingama" "Nicknick" "Raivalita" "Ralulu" "Rasolo" "Rick" "Samuel" "Seru" 
+			"Talis O'Bed" "Taltai" "Tamavunisa" "Ti-Abel" "Ti-Quatchium" "Ti-Toorou" "William" "Yavala" 
+		}
+	}
+	female = {
+		names = {
+			"Alanieta" "Manjula" "Noelene" "Salote" "Sarojini" "Tauta" 
+		}
+	}
+	surnames = {
+			"Abir" "Alibuya" "Banuve" "Cakobau" "Cokanauto" "Hortense" "Ilorilo" "Katoniwehre" "Kemakeza" "Kenilorea" "Konrot" 
+			"Lakeba" "Loganimoce" "Lonsdale" "Mara" "Mataskelekele" "Nirati" "Qaraniqio" "Ralanban" "Sogawari" "Tupou" "Tyuienon" "Ulufalulu" 
+			"Vendegou" "Wulobala" 
+	}
+}
+LAT = {
+	male = {
+		names = {
+			"Aaron" "Abrams" "Alberts" "Aleksandrs" "Aloisz" "Andrejs" "Antonijs" "Arkadij" "Armands" "Arnolds" "Atis" 
+			"Brunis" "Bruno" "Eduards" "Eliass" "Elmars" "Emils" "Evgenijs" "Filips" "Fricis" "Gustavs" "Heinrihs" "Hermanis" 
+			"Izaks" "Janis" "Jazeps" "Jekabs" "Johans" "Julijans" "Juris" "Karlis" "Krisjanis" "Leo" "Mark" "Martins" 
+			"Meletijs" "Mihails" "Mikelis" "Nikolajs" "Oskars" "Pauls" "Peteris" "Rihards" "Roberts" "Romans" "Sandis" "Sergejs" 
+			"Valdemars" "Valerians" "Valter" "Vilis" "Vladimirs" "Zigfrids" 
+		}
+	}
+	female = {
+		names = {
+			"Amida" "Antonija" "Benigna" "Berta" "Diana" "Elfriede" "Elza" "Emilija" "Inguna" "Johanna" "Julija" 
+			"Karoline" "Klara" "Lidija" "Lizete" "Magda" "Marija" "Marta" "Matilde" "Regina" "Roze" 
+		}
+	}
+	surnames = {
+			"Abakovskis" "Alberings" "Apsenieks" "Bahmanis" "Balodis" "Bauers" "Baumanis" "Bergs" "Berkis" "Berzin" "Betins" 
+			"Birznieks" "Braons" "Briedis" "Buševics" "Būmeisters" "Caks" "Cakste" "Calms" "Caps" "Celmins" "Dalins" "Dambitis" 
+			"Darzins" "Desslers" "Dubins" "Ducens" "Dukurs" "Dzenis" "Eizenteins" "Eliass" "Felsbergs" "Firkss" "Fišmanis" "Fēgezaks" 
+			"Goldmanis" "Goppers" "Grantskalns" "Grīnbergs" "Gulbis" "Halsmans" "Holcmanis" "Hāns" "Irbe" "Irbitis" "Jaunzems" "Jubuls" 
+			"Juraševskis" "Kalnings" "Kalnins" "Kalpaks" "Kalējs" "Kasparsons" "Kellers" "Kemps" "Knops" "Koreckis" "Kotans" "Kovalevskis" 
+			"Krogzems" "Kronvalds" "Kublinskis" "Kucis" "Kuks" "Kviesis" "Lacis" "Lazersons" "Leiko" "Lejinš" "Lorencs" "Loskis" 
+			"Maizels" "Maters" "Matisons" "Meierovics" "Menders" "Mendriks" "Mihelssons" "Milenbahs" "Millers" "Morics" "Needra" "Nuroks" 
+			"Ozolins" "Petrevics" "Petrovs" "Plieksans" "Pumpurs" "Purgalis" "Rothko" "Simanis" "Springovičs" "Strods" "Stucka" "Trasuns" 
+			"Tumins" "Ulmanis" "Ulpe" "Veidenbaums" "Vesmanis" "Vitenbergs" "Zeibolts" "Zemgals" "de Kolongs" 
+	}
+}
+LIB = {
+	male = {
+		names = {
+			"Abraham" "Absalom" "Adam" "Albert" "Alexander" "Anthony" "Booker" "Caesar" "Calvin" "Cassius" "Charles" 
+			"Christian" "Cyrus" "Daniel" "Earl" "Edwin" "Elias" "Elijah" "Esau" "Eugène" "Frederick" "Garland" "George" 
+			"Gilbert" "Gordon" "Harmon" "Henry" "Homer" "Horace" "Isaac" "James" "Jeremiah" "Jermain" "John" "Joshua" 
+			"Julian" "Langston" "Lewis" "Léonard" "Marcus" "Martin" "Michael" "Milton" "Moses" "Nicholas" "Norris" "Octavius" 
+			"Ossian" "Perry" "Philip" "Pompey" "Raymond" "Robert" "Rodolphe" "Samuel" "Scott" "Seth" "Shadrach" "Silas" 
+			"Solomon" "Stephen" "Thomas" "Ulysses" "William" "Wyatt" "Zedekiah" 
+		}
+	}
+	female = {
+		names = {
+			"Adeline" "Adella" "Alice" "Anna" "Araminta" "Bertha" "Bettiola" "Callie" "Caroline" "Celia" "Charlotte" 
+			"Christine" "Clara" "Coralie" "Daisy" "Elizabeth" "Ella" "Florence" "Florida" "Guilly" "Harriet" "Helen" "Henrietta" 
+			"Hester" "Ida" "Irene" "Jane" "Janie" "Josephine" "Juno" "Katherine" "Lena" "Lucy" "Mabel" "Margaretta" 
+			"Maritcha" "Martha" "Mary" "Melnea" "Musette" "Myra" "Naomi" "Oceanna" "Octavia" "Redoshi" "Rose" "Ruth" 
+			"Sadie" "Sarah" "Susan" "Verina" "Victoria" "Virginia" "Winney" 
+		}
+	}
+	surnames = {
+			"Alford" "Allison" "Ammen" "Anderson" "Armistead" "Asboth" "Ashby" "Badger" "Baker" "Bankhead" "Barbour" 
+			"Barton" "Battelle" "Baxley" "Beall" "Bell" "Benefield" "Benjamin" "Bland" "Boggs" "Borst" "Botts" "Boyanton" 
+			"Bragg" "Branscomb" "Brantley" "Brockenbrough" "Brown" "Buchanan" "Bulloch" "Burgess" "Call" "Cargile" "Cary" "Caudle" 
+			"Chambliss" "Chancellor" "Checote" "Chiles" "Claiborne" "Clay" "Cliett" "Clopton" "Cobb" "Coles" "Craig" "Cruikshank" 
+			"Crump" "Crutchfield" "Curry" "Cutshaw" "Dargan" "Dawson" "DeBardeleben" "Deas" "Deshley" "Dickinson" "Donelson" "Dowdell" 
+			"Dromgoole" "Early" "Echols" "Edmondson" "Eggborn" "Eldrige" "Elmore" "Epes" "Evans" "Ewell" "Featherston" "Finegan" 
+			"Fiser" "Fitzgerald" "Flournoy" "Forney" "Forrest" "Foster" "Friley" "Fry" "Galbraith" "Gantt" "Garnett" "Garrott" 
+			"Gettis" "Gholson" "Gildersleeve" "Gilham" "Glassel" "Goggans" "Goggin" "Goodwyn" "Govan" "Gracie" "Grattan" "Graves" 
+			"Gray" "Gridley" "Grigsby" "Grimsley" "Guild" "Hagan" "Hamby" "Hannon" "Harris" "Haughey" "Hawxhurst" "Hays" 
+			"Hendren" "Henson" "Hicks" "Holtzclaw" "Hotze" "Hubbard" "Hunter" "Hunton" "Hyman" "Jemison" "Johnston" "Jones" 
+			"Kelly" "Kemper" "Kershaw" "Keyes" "Killough" "Knight" "Lamar" "Langhorn" "Lanier" "Law" "Leadbetter" "Ligon" 
+			"Longstreet" "Lowe" "Loyall" "Magruder" "Mahurin" "Marmaduke" "Maupin" "Maury" "Mayo" "McCausland" "McComas" "McKinstry" 
+			"McRae" "Mercer" "Mixon" "Moody" "Moore" "Moren" "Morgan" "Neblett" "Norris" "Oates" "Ogletree" "O’Neal" 
+			"Parsons" "Partington" "Patton" "Pegram" "Pember" "Pennington" "Pettus" "Phelan" "Phillips" "Phlegar" "Pickett" "Pierce" 
+			"Piggot" "Pilcher" "Posey" "Pridemore" "Pruet" "Pyron" "Radford" "Rainwater" "Ralls" "Ramage" "Rapier" "Ratcliffe" 
+			"Revels" "Reynolds" "Roane" "Robinson" "Roddey" "Rodes" "Rosser" "Rowland" "Ruggles" "Rust" "Sanders" "Sansom" 
+			"Sasnett" "Scott" "Semmes" "Shelley" "Sherrod" "Shorter" "Simms" "Singleton" "Sirrine" "Sketoe" "Slaughter" "Slemp" 
+			"Snead" "Spradley" "Sprayberry" "Starke" "Stonecypher" "Stribling" "Stringfellow" "Sutherlin" "Suttle" "Sweeney" "Tanner" "Terrill" 
+			"Thompson" "Thorton" "Toulin" "Toy" "Tracy" "Trimble" "Trueheart" "Turnispeed" "Upshur" "Upton" "Van Dorn" "Van Vranken" 
+			"Vaughan" "Veazey" "Venable" "Voinard" "Walker" "Wallace" "Watts" "Welch" "Wheeler" "White" "Wickle" "Wilcox" 
+			"Wilson" "Wise" "Withers" "Wofford" "Wood" "Woodruff" "Wyeth" "Yager" "Yancey" "Yelverton" "Zinn" 
+	}
+}
+LIT = {
+	male = {
+		names = {
+			"Adolfas" "Aleksandras" "Algirdas" "Andrius" "Antanas" "Arturas" "Arunas" "Augustinas" "Balys" "Boris" "Bronislovas" 
+			"Danielius" "Darius" "Dmitrijus" "Dominykas" "Eugenijus" "Gedeonas" "Gendiminas" "Henrikas" "Ignotas" "Izidorius" "Jonas" "Jonusas" 
+			"Juozapas" "Juozas" "Juras" "Jurgis" "Justas" "Kazimieras" "Kazys" "Kipras" "Konstantinas" "Lukas" "Marijus" "Markas" 
+			"Mikalojus" "Mindaugas" "Motejus" "Mykolas" "Paulius" "Petras" "Povilas" "Ramunas" "Ringaudas" "Rolandas" "Simonas" "Stanislovas" 
+			"Stasys" "Steponas" "Tadas" "Titas" "Valdas" "Valdemaras" "Valerijonas" "Viktoras" "Vilhelmas" "Vincentas" "Visvaldas" "Vitalis" 
+			"Vladimiras" "Vygantas" "Vytautas" "Zydrunas" 
+		}
+	}
+	female = {
+		names = {
+			"Aurelija" "Birute" "Dalia" "Edita" "Elena" "Emma" "Gabriele" "Ieva" "Julija" "Justina" "Juzefa" 
+			"Meilute" "Miriam" "Ona" "Salomeja" "Sofija" "Tereza" "Valerija" "Zuzana" 
+		}
+	}
+	surnames = {
+			"Adamkus" "Aleksandravicius" "Almenas" "Avizienis" "Baltrusaitis" "Basanavicius" "Birutis" "Bradziunas" "Brazauskas" "Buga" "Cirtautas" 
+			"Ciurlionis" "Danauskas" "Daukantas" "Daukša" "Dobkevicius" "Dubeneckis" "Dvarionas" "Galdikas" "Grinius" "Griskevicius" "Ivanauskas" "Jablonskis" 
+			"Jucys" "Kozlovskis" "Krupavicius" "Landsbergis" "Lozoraitis" "Merkys" "Montvila" "Paksas" "Paleckis" "Paliulionis" "Paulauskas" "Petrauskas" 
+			"Piskarkas" "Pozela" "Radvila" "Sabaniauskas" "Schatz" "Semtona" "Simonavicius" "Sirvydas" "Slezevicius" "Snieckus" "Stauaitis" "Straizys" 
+			"Stulginkis" "Svedas" "Terleckas" "Urbsys" "Vagnorius" "Valeska" "Voldemaras" "Zemaitis" "Zuokas" 
+	}
+}
+MEX = {
+	male = {
+		names = {
+			"Adrián" "Agustín" "Ambrosio" "Amilcar" "Anastasio" "Andrés" "Antonio" "Bernardo" "Blas" "Dionisio" "Eleuterio" 
+			"Emeterio" "Emiliano" "Emilio" "Enrique" "Ernesto" "Fausto" "Felipe" "Flavio" "Francisco" "Francisco Javier" "Félix" "Gabriel" 
+			"Gaspar" "Genovevo" "Gregorio" "Ignacio" "Jerónimo" "Jesús" "Joaquín" "José" "José Manuel" "José María" "Juan" "Juan Bautista" 
+			"Justo" "Lázaro" "Manuel" "Mariano" "Martín" "Melchor" "Miguel" "Moisés" "Nicolás" "Pablo" "Pascual" "Pedro" 
+			"Policarpio" "Porfirio" "Ramón" "Reynaldo" "Ricardo" "Rómulo" "Salvador" "Sebastián" "Tiburcio" "Tomáš" "Valentín" "Valeriano" 
+			"Venustiano" "Vicente" "Victoriano" "Álvaro" "Ángel" 
+		}
+	}
+	female = {
+		names = {
+			"Camerina" "Carlota" "Carmen" "Concepción" "Cristina" "Eulalia" "Gertrudis" "Ignacia" "Isabel" "Josefa" "Laureana" 
+			"Leona" "Luisa" "Manuela" "Maria" "Mercedes" "Rita" "Teodora" 
+		}
+	}
+	surnames = {
+			"Díaz" "Huarte" "Lerdo de Tejada" "de Ampudia" "de Cos" "de Itúrbide" "de Romay" "de Terreros" "de Yermo" 
+	}
+}
+MNT = {
+	male = {
+		names = {
+			"Alaksandar" "Arsenije" "Blagoje" "Bozidar" "Branko" "Danilo" "Dejan" "Dimitrije" "Dragan" "Dragisa" "Dragoljub" 
+			"Dragutin" "Draza" "Dusan" "Gavrilo" "Goran" "Ilija" "Janko" "Jevrem" "Jovan" "Koca" "Konstantin" "Krsto" 
+			"Ljubisa" "Lázár" "Maksim" "Mihailo" "Milan" "Miliutin" "Milivoje" "Milojko" "Miloš" "Miodrag" "Mirko" "Miroslav" 
+			"Momcilo" "Nebojsa" "Nikola" "Pantelija" "Pavle" "Peko" "Petar" "Radomir" "Ratko" "Sava" "Slavomir" "Slobodan" 
+			"Stepan" "Stojan" "Svetomir" "Vaselien" "Veljko" "Vladimir" "Vojislav" "Zivojin" "Zivota" "Zoran" "Zvezdan" "Đorđije" 
+		}
+	}
+	female = {
+		names = {
+			"Alexandra" "Anka" "Darinka" "Draga" "Jekaterina" "Jelena" "Katarina" "Maria" "Milena" "Milica" "Natalia" 
+			"Radojka" "Ruza" "Simeona" "Stamena" "Stojna" "Tomanija" 
+		}
+	}
+	surnames = {
+			"Adzic" "Arandelovic" "Avakumović" "Belimarkovic" "Blaznacac" "Bojovic" "Bozanovic" "Bozinovic" "Brankovic" "Cenić" "Crnobarac" 
+			"Damjanic" "Dapcevic" "Dragutinovic" "Grujic" "Hadzilic" "Horvatovic" "Hranislav" "Isakovic" "Jankovic" "Jokic" "Jovanovic" "Kadijevic" 
+			"Karađorđević" "Kundak" "Lazarević" "Lesjanin" "Ljubicic" "Magazinović" "Maric" "Maricic" "Marinović" "Marković" "Mihailović" "Miloradovic" 
+			"Milutinović" "Misic" "Murat" "Nad" "Nastasijević" "Nedeljković" "Nedic" "Nikolić" "Novak" "Ojdanic" "Panic" "Paskas" 
+			"Pavkovic" "Pavlovič" "Pesic" "Petrović" "Pećanac" "Piroćanac" "Popovic" "Putnik" "Radivojević" "Radulovic" "Rajić" "Raonić" 
+			"Rasic" "Sijan" "Simovic" "Sokolovic" "Srećković" "Stepanovic" "Teodorović" "Vasiljevic" "Veličković" "Veric" "Vidak" "Vojvodic" 
+			"Vukotic" "Zivkovic" "Đorđević" 
+	}
+}
+MOR = {
+	male = {
+		names = {
+			"Abd Allah" "Abd al-Karim" "Abd al-Malik" "Abd al-Qadir" "Abd al-Rahman" "Ahmad" "Ali" "Fawzi" "Fuad" "Halil" "Hasan" 
+			"Hisham" "Ibrahim" "Ishaq" "Iskandar" "Jamal" "Kamil" "Khalid" "Mahmud" "Muhammad" "Mustafa" "Nur al-Din" "Salim" 
+			"Sa’d al-Din" "Shukri" "Tawfiq" "Umar" "Uthman" "Yahya" "Yusuf" "Zafir" 
+		}
+	}
+	female = {
+		names = {
+			"Aicha" "Amina" "Batoul" "Fadhma" "Nadia" "Souhila" "Touria" "Zina" 
+		}
+	}
+	surnames = {
+			"Benaïssa" "Djellouli" "El Djezairi" "al-Alawi" "ben Gana" 
+	}
+}
+NEP = {
+	male = {
+		names = {
+			"Amar" "Bhakti" "Bhim Shamsher" "Bhimsen" "Bir Shamsher" "Chandra Shamsher" "Deva Shamsher" "Jang" "Ranjur" "Renaudip" "Shamsher" 
+		}
+	}
+	female = {
+		names = {
+			"Anuradha" "Divyeshwari" "Durga" "Lakshmi" "Sangita" "Sunita" "Yogmaya" 
+		}
+	}
+	surnames = {
+			"Acharya" "Ban" "Das" "Devi" "Neupane" "Sob" 
+	}
+}
+NOR = {
+	male = {
+		names = {
+			"Adrián" "Alfred" "Amund" "Anders" "Andreas" "Arne" "Arve" "August" "Bernhard" "Bernt" "Birger" 
+			"Bjørn" "Blostrup" "Carl" "Caspar" "Christen" "Christian" "Christopher" "Cort" "Dagfin" "Eggert" "Einar" "Elias" 
+			"Emil" "Erich" "Erik" "Fordel" "Fredrik" "Gabriel" "Georg" "Gerhard" "Gustav" "Haakon" "Hans" "Hans Magne" 
+			"Harald" "Herman" "Ingvald" "Ivar" "Jacob" "Johan" "Johannes" "Jon" "Jonas" "Jonas Anton" "Jørgen" "Karl" 
+			"Knud" "Lauritz" "Ludvig" "Magne" "Mathias" "Nils" "Ogmund" "Olaf" "Olav" "Ole" "Ole Gabriel" "Osvald" 
+			"Otto" "Palme" "Peter" "Petter" "Roar" "Sigurd" "Theodor" "Thomas" "Zacharias" 
+		}
+	}
+	female = {
+		names = {
+			"Alette" "Alvide" "Ane" "Anna" "Anne" "Augusta" "Barbara" "Bertha" "Berthe" "Birgitte" "Camilla" 
+			"Catharina" "Christiane" "Christine" "Conradine" "Dorothea" "Eldrid" "Elen" "Elisabeth" "Elise" "Ermegaard" "Gustava" "Halldis" 
+			"Hanna" "Helga" "Hendrikke" "Hermana" "Hilchen" "Inga" "Ingebor" "Ingeborg" "Inger" "Irene" "Jacobine" "Jensenette" 
+			"Jensine" "Johanne" "Josephine" "Karen" "Kari" "Karoline" "Kristine" "Lucia" "Maren" "Margrethe" "Maria" "Marie" 
+			"Marit" "Martha" "Marthe" "Nicoline" "Oline" "Petra" "Petrine" "Ragnhild" "Sanna" "Sara" "Sigrid" "Siri" 
+			"Sophie" "Susanne" "Thea" "Tora" 
+		}
+	}
+	surnames = {
+			"Adeler" "Andersen" "Andreassen" "Balchen" "Berg" "Berge" "Bloch" "Bratzland" "Brentzon" "Børresen" "Carlsen" 
+			"Carstensen" "Christiansen" "Dahl" "Egge" "Falsen" "Fleicher" "Frisvold" "Gjeranger" "Gulbranson" "Gundersen" "Hansen" "Henriksen" 
+			"Hjermann" "Hund" "Huvestad" "Jaatun" "Jacobsen" "Jensen" "Johannessen" "Johansen" "Jørgensen" "Kaldager" "Karlsen" "Lambrechts" 
+			"Larsen" "Lie" "Loftesnæs" "Lund" "Lundegaard" "Moen" "Munthe" "Møller" "Mørch" "Nielsen" "Nilsen" "Olsen" 
+			"Pedersen" "Pettersen" "Rein" "Rolfsen" "Rye" "Schmidt" "Sissener" "Sørensen" "Thorsen" "Ueland" "Vika" "Weidemann" 
+			"Wiborg" "With" 
+	}
+}
+NZL = {
+	male = {
+		names = {
+			"Abel" "Acton" "Adam" "Adolphus" "Adrián" "Alan" "Albert" "Alexander" "Alfred" "Algernon" "Allen" 
+			"Alphonse" "Ambrose" "Andrew" "Anthony" "Archibald" "Arnold" "Arthur" "Auberon" "Augustus" "Austen" "Aylmer" "Barnaby" 
+			"Bartholomew" "Basil" "Beauchamp" "Benedict" "Benjamin" "Bertram" "Bertrand" "Bruce" "Byron" "Caleb" "Cecil" "Charles" 
+			"Chichester" "Christopher" "Clarence" "Claude" "Collingwood" "Cornelius" "Daniel" "David" "Donald" "Dudley" "Ebenezer" "Edgar" 
+			"Edmund" "Edward" "Edwin" "Egerton" "Eric" "Eustace" "Evelyn" "Fairfax" "Francis" "Frederick" "Frédéric" "Garnet" 
+			"Gathorne" "Geoffrey" "George" "Gipps" "Godfrey" "Gonville" "Granville" "Gregory" "Guildford" "Gérard" "Harcourt" "Harold" 
+			"Hedley" "Hedworth" "Henry" "Herbert" "Horatio" "Hugh" "Humphrey" "Isaac" "Isambard" "Jacob" "James" "Jeremy" 
+			"John" "Joseph" "Joshua" "Josslyn" "Julian" "Kenelm" "Laurence" "Leonard" "Lewis" "Lionel" "Lyon" "Mark" 
+			"Martin" "Massey" "Matthew" "Maurice" "Maxwell" "Michael" "Montague" "Murrough" "Myles" "Nathaniel" "Neville" "Nicholas" 
+			"Nigel" "Octavius" "Oliver" "Oscar" "Oswald" "Patrick" "Paul" "Percy" "Peter" "Philip" "Poulett" "Redvers" 
+			"Reginald" "Richard" "Robert" "Roger" "Ross" "Roundell" "Rowland" "Rudyard" "Rufus" "Rupert" "Sackville" "Samuel" 
+			"Sewallis" "Simon" "Spencer" "Stafford" "Stanley" "Stephen" "Sutherland" "Teignmouth" "Terence" "Theobald" "Theodore" "Thomas" 
+			"Timothy" "Tristan" "Valentine" "Victor" "Walter" "Watkin" "Weetman" "Wellwood" "Wentworth" "Weston" "Wilbraham" "Wilfred" 
+			"William" "Winston" "Wyndham" "Zachary" 
+		}
+	}
+	female = {
+		names = {
+			"Ada" "Adela" "Adelaide" "Agnes" "Alethea" "Alice" "Amabel" "Amelia" "Anne" "Annot" "Arabella" 
+			"Augusta" "Barbara" "Barbarina" "Beatrice" "Bertha" "Camilla" "Caroline" "Catherine" "Cecilia" "Charlotte" "Christabel" "Christina" 
+			"Clara" "Clementina" "Constance" "Diana" "Dorothea" "Edith" "Eleanor" "Eliza" "Elizabeth" "Ella" "Emma" "Emmeline" 
+			"Esther" "Euphemia" "Favell" "Felicia" "Flora" "Florence" "Frances" "Georgia" "Georgiana" "Geraldine" "Gertrude" "Grace" 
+			"Grisell" "Hannah" "Harriet" "Harriette" "Henrietta" "Isabella" "Ivy" "Jane" "Janet" "Jeanette" "Joanna" "Josephine" 
+			"Julia" "Laetitia" "Laura" "Lillian" "Louisa" "Lucy" "Lydia" "Madeleine" "Margaret" "Marian" "Mariana" "Marianne" 
+			"Mary" "Mathilde" "May" "Menella" "Nona" "Nora" "Olivia" "Pauline" "Phoebe" "Rachel" "Regina" "Rhoda" 
+			"Rosaline" "Rosina" "Ruth" "Sarah" "Selina" "Sibella" "Sophia" "Susan" "Theodora" "Victoria" "Violet" "Virginia" 
+			"Wilhelmine" 
+		}
+	}
+	surnames = {
+			"Anderson" "Baird" "Cathcart" "Cobcroft" "Cook" "Cowhig" "Davis" "Denman" "Duggan" "Fisher" "Forlonge" 
+			"Forster" "Garling" "Gooseberry" "Hatch" "Hiscock" "Hope" "Howson" "Issac" "Jeffcott" "Knowles" "MacKenzie" "Mitchell" 
+			"Northcote" "Piddington" "Stewart" "Tennyson" "Thesinger" "Underwood" "War" "Yeamans" 
+	}
+}
+PHI = {
+	male = {
+		names = {
+			"Ambrosio" "Anastacio" "Andrés" "Antonio" "Apolinario" "Arcadio" "Artemio" "Deodato" "Elías" "Emilio" "Epifanio" 
+			"Eugénio" "Francisco" "Fulgencio" "Gabriel" "Guillermo" "Hermano" "Inocencio" "Jacinto" "Jacobo" "José" "Juan" "Justiniano" 
+			"Justo" "Ladislao" "Leoncio" "León" "Lorenzo" "Manuel" "Marcelo" "Mariano" "Miguel" "Nicomedes" "Paciano" "Protasio" 
+			"Rafaël" "Santiago" "Simeón" "Teodoro" "Valerio" "Zacarias" 
+		}
+	}
+	female = {
+		names = {
+			"Benita" "Brijida" "Canuta" "Carmen" "Catalina" "Cirila" "Cristina" "Dionisia" "Dolores" "Filomena" "Hilaria" 
+			"Isabel" "Justina" "Leona" "Librada" "Mamerta" "Marcela" "Marcelina" "Martiniana" "Melchora" "Pascuala" "Pelagia" "Regina" 
+			"Salomé" "Saturnina" "Teodora" "Trinidad" "Valentina" "Victoria" 
+		}
+	}
+	surnames = {
+			"Aguinaldo" "Arellano" "Asico" "Asunción" "Basa" "Biazon" "Bonifacio" "Burgos" "Chanco" "Cojuangco" "Cuyangkeng" 
+			"Dimalanta" "Diwa" "Dizon" "Díaz" "Florentino" "Fullón" "Goquilay" "Gómez" "Jacinto" "Jalandoni" "Joaquín" "Júlagay" 
+			"La Madrid" "Lacson" "Landicho" "Laoinco" "Laurel" "Lira" "Locsin" "López" "Mabini" "Magpantay" "Mangali" "Mangubat" 
+			"Maranan" "Matias" "Mendoza" "Márquez" "Nakpil" "Nocon" "Ochoa" "Ongpin" "Osmeña" "Palanca" "Paterno" "Plata" 
+			"Quebengco" "Ramos" "Sylianco" "Tanbengco" "Tanchanco" "Tanjuatco" "Tetangco" "Tiongson" "Tuazon" "Yaptinchay" "Yuchenco" "Yuchengco" 
+			"Yupangco" "del Pilar" 
+	}
+}
+PHL = {
+	male = {
+		names = {
+			"Abraham" "Adam" "Albert" "Alfred" "Andries" "Barend" "Carl" "Christian" "Christoffel" "Conrad" "Cornelius" 
+			"David" "Diederik" "Eduard" "Frederik" "Gert" "Hendrik" "Hermanus" "Isaak" "Jakobus" "Jan" "Jan Philip" "Johannes" 
+			"Joseph" "Klaas" "Lodewyk" "Moses" "Paul" "Petrus" "Reuben" "Samuel" "Stephanus" "Thomas" "Willem" 
+		}
+	}
+	female = {
+		names = {
+			"Amelia" "Catharina" "Cecilia" "Dorothy" "Elizabeth" "Grietje" "Hendrina" "Jacoba" "Johanna" "Magdalena" "Margaritta" 
+			"Maria" "Martha" "Rachel" "Saartje" "Susanna" 
+		}
+	}
+	surnames = {
+			"Abercrombie" "Adamson" "Aitchison" "Aitken" "Allan" "Almon" "Annandale" "Arnott" "Asher" "Baikie" "Baildon" 
+			"Baird" "Ballantyne" "Ballingall" "Barbour" "Barclay" "Barnes" "Beatson" "Begbie" "Bell" "Beugo" "Black" "Blair" 
+			"Bonnar" "Bovell" "Boyd" "Bramwell" "Brightwen" "Brogan" "Brown" "Bruce" "Brunton" "Bryce" "Burn" "Burnet" 
+			"Burt" "Cadell" "Campbell" "Cantlie" "Carmichael" "Carne-Ross" "Carruthers" "Carson" "Chalmers" "Chapman" "Chesser" "Cheyne" 
+			"Chisholm" "Christie" "Christison" "Clark" "Cleghorn" "Clerk" "Clouston" "Cockburn" "Coghill" "Coldstream" "Colledge" "Collie" 
+			"Combe" "Connor" "Copland" "Cormack" "Corson" "Cousin" "Cowie" "Craig" "Crawfurd" "Cream" "Crichton" "Cumin" 
+			"Cunningham" "Davidson" "Deas" "Dewar" "Dickie" "Dickson" "Dixon" "Douglas" "Doyle" "Drummond" "Dudeon" "Dumbreck" 
+			"Dunbar" "Dunlop" "Dunsmure" "Dyce" "Dyer" "Edington" "Edmondston" "Elmslie" "Ennis" "Ewing" "Fairbairn" "Fairlie" 
+			"Farquharson" "Faulds" "Fellowes" "Fenton" "Ferrier" "Ferusson" "Finlay" "Finlayson" "Fleming" "Flett" "Foggo" "Forbes" 
+			"Fraiser" "Fulton" "Fyfe" "Gairdner" "Gibson" "Gilchrist" "Gildard" "Gillespie" "Glenie" "Goodsir" "Gowans" "Graham" 
+			"Grant" "Gray" "Gregan" "Greig" "Grieve" "Gunn" "Guy" "Haldane" "Halliday" "Hamilton" "Handyside" "Hare" 
+			"Harley" "Hastie" "Hay" "Henderson" "Hepburn" "Higgins" "Holmes" "Hume" "Hunter" "Hutchison" "Imlach" "Inglis" 
+			"Irving" "Jackson" "Jameson" "Jamieson" "Johnston" "Kalley" "Keiller" "Keith" "Kennedy" "Keppie" "Kerr" "Kinnear" 
+			"Kirk" "Lambie" "Lauder" "Lessels" "Liddell" "Lindsay" "Littlejohn" "Lochead" "Lorimer" "Lovi" "Lugar" "MacAlister" 
+			"MacGillivray" "MacGregor" "MacKintosh" "MacLaren" "MacLaurin" "MacNair" "MacPhail" "Macartney" "Macaulay" "Macdonald" "Macewen" "Macfie" 
+			"Machlan" "Macintyre" "Mackay" "Mackenzie" "Mackie" "Mackinnon" "Maclae" "Maclagan" "Maclean" "Macleod" "Macnish" "Main" 
+			"Mair" "Manson" "Marshall" "Matheson" "Maule" "McAldowie" "McGill" "McGrigor" "McIntosh" "McKellar" "McKendrick" "McLachlan" 
+			"McNab" "McNeill" "McRae" "McVail" "McWilliam" "Millar" "Milroy" "Mitchell" "Moir" "Monro" "Montgomery" "Moorhead" 
+			"Morham" "Morison" "Mouat" "Muir" "Murchison" "Murdoch" "Nasmuth" "Neale" "Newlands" "Nicholson" "Nisbet" "Niven" 
+			"Oliphant" "Oswald" "Oudney" "Pagan" "Parker" "Paterson" "Paton" "Peddie" "Pettigrew" "Philip" "Pilkington" "Pirie" 
+			"Pitcairn" "Poole" "Prentice" "Pringle" "Rae" "Raeburn" "Reid" "Rhind" "Riddell" "Ritchie" "Roberton" "Robertson" 
+			"Robson" "Rochead" "Ross" "Russell" "Rutherford" "Saunders" "Selkirk" "Sellars" "Seller" "Shaw" "Shepherd" "Shortt" 
+			"Sibbald" "Simpson" "Skae" "Skirving" "Smart" "Smellie" "Smith" "Somerville" "Souttar" "Speirs" "Spittal" "Steell" 
+			"Stevenson" "Stewart" "Stirling" "Struthers" "Sturrock" "Sutherland" "Swanwick" "Tait" "Talbert" "Taylor" "Thom" "Thomson" 
+			"Tod" "Todd" "Tosh" "Towers" "Traill" "Traquair" "Trotter" "Tweedie" "Underhill" "Ure" "Urie" "Usher" 
+			"Walker" "Wardrop" "Watson" "Whigham" "Wilson" "Wise" "Wood" "Wright" "Young" 
+	}
+}
+POL = {
+	male = {
+		names = {
+			"Adam" "Agenor" "Aleksander" "Antoni" "Apolinary" "Bohdan" "Bolesław" "Bonawentura" "Bronisław" "Celestyn" "Cezary" 
+			"Dezydery" "Edmund" "Edward" "Emeryk" "Emil" "Emilian" "Eustachy" "Felicjan" "Feliks" "Ferdynand" "Filip" "Franciszek" 
+			"Fryderyk" "Gustaw" "Henryk" "Ignacy" "Jakub" "Jan" "Jarosław" "Jonasz" "Juliusz" "Józef" "Jędrzej" "Karol" 
+			"Kazimierz" "Klemens" "Kleofas" "Konstanty" "Lech" "Leon" "Leopold" "Lubomir" "Lucjan" "Ludwik" "Maciej" "Maksymilian" 
+			"Marceli" "Marian" "Mariusz" "Melchior" "Michał" "Mieczysław" "Oswald" "Rodryg" "Roman" "Romuald" "Samuel" "Stanisław" 
+			"Stefan" "Tadeusz" "Teofil" "Tomasz" "Wacław" "Walenty" "Walerian" "Wiktor" "Wilhelm" "Witold" "Wojciech" "Władysław" 
+			"Włodzimierz" "Zygmunt" 
+		}
+	}
+	female = {
+		names = {
+			"Anna" "Barbara" "Bronisława" "Eleonora" "Elżbieta" "Emilia" "Ewelina" "Franciszka" "Gabriela" "Gertruda" "Helena" 
+			"Izabela" "Jolanta" "Justyna" "Józefa" "Karolina" "Konstancja" "Leokadia" "Maria" "Marianna" "Paula" "Regina" "Salomea" 
+			"Sibylla" "Stefania" "Tekla" "Teofila" "Teresa" "Urszula" "Wanda" "Wiktoria" "Zofia" 
+		}
+	}
+	surnames = {
+			"Adamczak" "Ader" "Axentowicz" "Bartoszewicz" "Baziak" "Bałucki" "Bem" "Brzóska" "Bukowicz" "Cejzik" "Chałasiński" 
+			"Chrzanowski" "Chłapowski" "Chłopicki " "Czyrniański" "Dembinski" "Dietl" "Dobrowolski" "Drzymała" "Dziadulski" "Ertmański" "Estreicher" "Fabrycy" 
+			"Gerbich" "Gloger" "Hoechsmann" "Idzikowski" "Iwanowski" "Jasiński" "Jaworski" "Klicki" "Komorowski" "Konarzewski" "Konopczyński" "Kostrzewski" 
+			"Kostrzębski" "Kozłowski" "Krukowiecki" "Kruszewski" "Krzemiński" "Królikiewicz" "Langiewicz" "Madaliński" "Marek" "Mierosławski" "Mikołajczyk" "Mokronowski" 
+			"Niepokółczycki" "Nowak" "Ostrowski" "Ołdak" "Pac" "Piwnicki" "Poniatowski" "Prądzyński" "Rokossowski" "Rybiński" "Rózicky" "Sanguszko" 
+			"Skrzynecki" "Sowiński" "Sołtyk" "Sośnicki" "Stankiewicz" "Szelestowski" "Szenajch" "Szosland" "Szulski" "Szydłowski" "Szymczyk" "Taczanowski" 
+			"Traugutt" "Twardowski" "Wawrzecki" "Weiss" "Wybicki" "Wysocki" "Zabielski" "Zajączek" "Zamoyski" "Załuski" "Ziffer" "Łazarski" 
+			"Łukaszewicz" "Świtek" "Świętochowski" "Żeligowski" 
+	}
+}
+POR = {
+	male = {
+		names = {
+			"Abel" "Adriano" "Afonso" "Alberto" "Alexandre" "Alfredo" "André" "António" "Aquilino" "Artur" "Augusto" 
+			"Bartolomeu" "Bernardo" "Bruno" "Caetano" "Carlos" "Christovão" "Cláudio" "Cândido" "Damião" "Daniel" "David" "Dinis" 
+			"Diogo" "Duarte" "Ernesto" "Estêvão" "Eugénio" "Fernando" "Filipe" "Francisco" "Francisco Xavier" "Gastão" "Hermenegildo" "Ignácio" 
+			"Jerónimo" "Joaquim" "Jorge" "José" "João" "Júlio" "Leopoldo" "Luís" "Manuel" "Miguel" "Mário" "Nicolau" 
+			"Nuno" "Orlando" "Pascoal" "Paulo" "Pedro" "Rafael" "Raul" "Roberto" "Rodrigo" "Rui" "Santiago" "Sebastião" 
+			"Teodoro" "Teófilo" "Tiago" "Tomé" "Urbano" "Vasco" "Vicente" "Vitorino" "Vitório" "Álvaro" "Óscar" 
+		}
+	}
+	female = {
+		names = {
+			"Adelgundes" "Ana" "Antónia" "Avelina" "Benedita" "Bernardina" "Carlota" "Eulália" "Francisca" "Gabriela" "Isabel" 
+			"Joana" "Joaquina" "Josefa" "Leopoldina" "Lourcenca" "Maria" "Micaela" "Rafaela" "Rita" "Rosa" "Sofia" "Teresa" 
+		}
+	}
+	surnames = {
+			"Amaral" "Barreto" "Bleck" "Braga" "Cabral" "Capelo" "Carmona" "Coelho" "Correia" "Coutinho" "Dias" 
+			"Fernandes" "Ferreira" "Figueira" "Freire de Andrade" "Gago" "Gil" "Gomes" "Herculano" "Ivens" "Keil" "Lopes" "Machado" 
+			"Magalhães" "Mendes" "Moniz" "Mouzinho" "Nogueira" "Nunes" "Ortigão" "Pereira" "Pinheiro" "Pinto" "Pires" "Pomar" 
+			"Pulido" "Queiroz" "Quintanilha" "Ribeiro" "Rodrigues" "Salazar" "Sampaio" "Silveira" "Sérgio" "Tavares" "Teixeira" "Vidigal" 
+			"Vieira" "da Silva" "de Almeida" "de Arriaga" "de Castro" "de Gusmão" "de Lacerda" "de Mesquita" "de Moura" "de Noronha" "de Paiva" "dos Reis" 
+			"dos Santos" 
+	}
+}
+PRE = {
+	male = {
+		names = {
+			"Adelbert" "Adolf" "Albrecht" "Alexander" "Alfred" "August" "Bernhard" "Bruno" "Burkhard" "Dieter" "Eduard" 
+			"Edwin" "Erich" "Ernst" "Erwin" "Esaias" "Florian" "Franz" "Friedrich" "Fritz" "Georg" "Giesebert" "Gustav" 
+			"Günther" "Hasso" "Haubold" "Heinrich" "Helmuth" "Hermann" "Hillart" "Hugo" "Ignatz" "Joachim" "Johann" "Jürgen" 
+			"Karl" "Konrad" "Leonhard" "Leopold" "Ludwig" "Lukas" "Manfred" "Markus" "Maximilian" "Michael" "Moritz" "Nikolaus" 
+			"Oskar" "Otto" "Pascal" "Paul" "Peter" "Philipp" "Reinhard" "Rudolf" "Ruprecht" "Stefan" "Theodor" "Wilhelm" 
+			"Wolfgang" 
+		}
+	}
+	female = {
+		names = {
+			"Adelheid" "Adolphine" "Agnes" "Albertine" "Amalie" "Anna" "Anna Dorothea" "Anna Erika" "Anna Sophia" "Armgard" "Aurora" 
+			"Beatrix" "Caroline" "Cecilia" "Charlotte" "Christina" "Clara" "Dorothea" "Dorothea Sophia" "Elisabeth" "Erika" "Friederike" "Hedwig" 
+			"Henriette" "Hilda" "Ingeborg" "Johanna" "Julia" "Luise" "Magdalene" "Margarethe" "Maria" "Marie Elisabeth" "Mathilde" "Sigrid" 
+			"Sophie" "Sophie Albertine" "Therese" "Viktoria" 
+		}
+	}
+	surnames = {
+			"Abegg" "Ackermann" "Anger" "Arendt" "Arntz" "Baltzer" "Bardorf" "Bauer" "Behncke" "Bever" "Biedermann" 
+			"Birnbaum" "Bischoff" "Blum" "Blöde" "Boermel" "Bolten" "Borsig" "Brauweiler" "Briegleb" "Brill" "Brockhaus" "Brockmüller" 
+			"Broix" "Brommy" "Brunck" "Buff" "Bähren" "Böcking" "Böhler" "Bürgers" "Carriere" "Caspers" "Cetto" "Clebsch" 
+			"Clossett" "Colonius" "Compes" "Cordemann" "Cratz" "Cretzschmar" "Cropp" "Culemeyer" "Dahlmann" "Depre" "Detering" "Dieffenbach" 
+			"Diestel" "Dietz" "Dietze" "Dresel" "Dreyer" "Droste" "Dupré" "Eckert" "Ehlert" "Eichelbaum" "Eisenstuck" "Eissengarthen" 
+			"Elwert" "Emmerling" "Erichson" "Ettlinger" "Fabarius" "Felsing" "Feyerabend" "Flügge" "Forst" "Freudentheil" "Friedenthal" "Frings" 
+			"Fritsch" "Gail" "Garbe" "Gerlach" "Gerlich" "Giersberg" "Glaubrech" "Gloger" "Goerdeler" "Goetz" "Grebe" "Groener" 
+			"Groth" "Gülich" "Hagen" "Hallwachs" "Hammer" "Harkort" "Harych" "Hassenpflug" "Haustein" "Hecker" "Heldmann" "Henkel" 
+			"Hensel" "Heppendorf" "Herrmann" "Hesse" "Hestermann" "Hildebrand" "Hirschfeld" "Hoffmann" "Hollandt" "Hubatsch" "Hönninghaus" "Hügel" 
+			"Jahn" "Jastrow" "Johow" "Jordan" "Jucho" "Jungbluth" "Jungblutte" "Junghans" "Kahlert" "Katz" "Kehl" "Keiffenheim" 
+			"Kempner" "Kierulff" "Kinscherf" "Kirchweger" "Kloch" "Knocke" "Koffka" "Kriegk" "Krohn" "Krummnow" "Kugler" "Kullich" 
+			"Kühne" "Laist" "Lamberts" "Landfermann" "Lang" "Lasker" "Lederer" "Lehmkühl" "Lehne" "Leisler" "Leistikow" "Leonhardt" 
+			"Leue" "Lingmann" "Lintz" "Lotheissen" "Ludendorff" "Mallmann" "Manecke" "Mappes" "Marcks" "Marktscheffel" "Maurer" "Minckwitz" 
+			"Mittwoch" "Mohr" "Moll" "Mülhens" "Nettsträtter" "Neuerburg" "Neunzig" "Nohl" "Oetker" "Olbers" "Pagenstecher" "Pax" 
+			"Peiser" "Pelz" "Peters" "Pfeiffer" "Pflüger" "Philippi" "Pitschaft" "Plange" "Pogge" "Pohle" "Preusser" "Prinzen" 
+			"Proff" "Prätorius" "Ramspeck" "Rauschenplat" "Rauschers" "Reh" "Rehfisch" "Reichensperger" "Reinartz" "Reinganum" "Rewitzer" "Rittinghausen" 
+			"Ritz" "Roepke" "Ronge" "Runge" "Rößler" "Rückert" "Rühl" "Schaffrath" "Scheidt" "Scherer" "Scherfke" "Schigard" 
+			"Schimmelfennig" "Schleicher" "Schleiden" "Schlettwein" "Schlöffel" "Schlösser" "Schlüter" "Schmidt" "Schmitz" "Schnabel" "Schnake" "Schneider" 
+			"Schnelle" "Schnitter" "Schree" "Schuchart" "Schurz" "Schwarzenberg" "Schwetschke" "Schöller" "Schürenberg" "Sonnenkalb" "Souchay" "Stahlschmidt" 
+			"Stapper" "Stedmann" "Steuernagel" "Stever" "Stoll" "Strecker" "Ström" "Theyssen" "Thilmany" "Treibe" "Trombetta" "Türke" 
+			"Umbscheiden" "Varrentrapp" "Venedy" "Vogt" "Volhard" "Vorwerck" "Wachendorf" "Waldschmidt" "Weckbecker" "Weilhelmi" "Welcker" "Wendhausen" 
+			"Wentorp" "Werlé" "Wesendonck" "Weydemeyer" "Wiesner" "Wigard" "Winneritz" "Wippermann" "Wirtz" "Wislicenus" "Wittfeld" "Wolfermann" 
+			"Wuttke" "Wöhlert" "Zachariä" "Zais" "Zell" "Zerrahn" "Zimmermann" "Zulauf" "Zöller" 
+	}
+}
+RAJ = {
+	male = {
+		names = {
+			"Ai" "An" "Bai" "Bao" "Bian" "Bu" "Cai" "Cao" "Ceng" "Chang" "Chen" 
+			"Chu" "Chun" "Cui" "Dai" "Dang" "De" "Deng" "Di" "Diao" "Ding" "Dong" "Dou" 
+			"Du" "Duan" "Duo" "Fan" "Fang" "Feng" "Fu" "Gan" "Gao" "Ge" "Gong" "Gu" 
+			"Guan" "Gui" "Guo" "Han" "Hao" "He" "Hou" "Hu" "Huang" "Huo" "Ji" "Jia" 
+			"Jiang" "Jin" "Jing" "Jiu" "Ke" "Kong" "Kuang" "Lan" "Le" "Lei" "Li" "Liang" 
+			"Liao" "Lin" "Ling" "Liu" "Long" "Lu" "Luo" "Ma" "Mao" "Mei" "Mi" "Miao" 
+			"Min" "Mo" "Ni" "Nie" "Niu" "Ou" "Ouyang" "Pan" "Pang" "Pei" "Peng" "Pu" 
+			"Qi" "Qian" "Qin" "Qing" "Qiu" "Qu" "Ren" "Rong" "Ruan" "Rui" "Run" "Shao" 
+			"Shen" "Shi" "Si" "Song" "Su" "Sun" "Tan" "Tang" "Tao" "Tong" "Tu" "Wan" 
+			"Wang" "Wei" "Wen" "Weng" "Wu" "Xi" "Xia" "Xiao" "Xie" "Xing" "Xiong" "Xu" 
+			"Yan" "Yang" "Yao" "Ye" "Yi" "Yin" "Ying" "Yu" "Yuan" "Yue" "Zhan" "Zhang" 
+			"Zhao" "Zheng" "Zhi" "Zhong" "Zhou" "Zhu" "Zhuang" "Zong" "Zuo" 
+		}
+	}
+	female = {
+		names = {
+			"Ai" "An" "Bai" "Bao" "Bian" "Bu" "Cai" "Cao" "Ceng" "Chang" "Chen" 
+			"Chu" "Chun" "Cui" "Dai" "Dang" "De" "Deng" "Di" "Diao" "Ding" "Dong" "Dou" 
+			"Du" "Duan" "Duo" "Fan" "Fang" "Feng" "Fu" "Gan" "Gao" "Ge" "Gong" "Gu" 
+			"Guan" "Gui" "Guo" "Han" "Hao" "He" "Hou" "Hu" "Huang" "Huo" "Ji" "Jia" 
+			"Jiang" "Jin" "Jing" "Jiu" "Ke" "Kong" "Kuang" "Lan" "Le" "Lei" "Li" "Liang" 
+			"Liao" "Lin" "Ling" "Liu" "Long" "Lu" "Luo" "Ma" "Mao" "Mei" "Mi" "Miao" 
+			"Min" "Mo" "Ni" "Nie" "Niu" "Ou" "Ouyang" "Pan" "Pang" "Pei" "Peng" "Pu" 
+			"Qi" "Qian" "Qin" "Qing" "Qiu" "Qu" "Ren" "Rong" "Ruan" "Rui" "Run" "Shao" 
+			"Shen" "Shi" "Si" "Song" "Su" "Sun" "Tan" "Tang" "Tao" "Tong" "Tu" "Wan" 
+			"Wang" "Wei" "Wen" "Weng" "Wu" "Xi" "Xia" "Xiao" "Xie" "Xing" "Xiong" "Xu" 
+			"Yan" "Yang" "Yao" "Ye" "Yi" "Yin" "Ying" "Yu" "Yuan" "Yue" "Zhan" "Zhang" 
+			"Zhao" "Zheng" "Zhi" "Zhong" "Zhou" "Zhu" "Zhuang" "Zong" "Zuo" 
+		}
+	}
+	surnames = {
+			"Anding" "Ang" "Ankang" "Anquan" "Anran" "Ao" "Aocai" "Baifang" "Baijue" "Bairu" "Baixin" 
+			"Bangchang" "Bangren" "Bangrui" "Bangxiang" "Bangyan" "Bao" "Baochen" "Baocheng" "Baochu" "Baochuan" "Baoduan" "Baogan" 
+			"Baoheng" "Baohua" "Baohuang" "Baohui" "Baojing" "Baoli" "Baoling" "Baoqin" "Baoqing" "Baoshan" "Baoshi" "Baoshu" 
+			"Baotian" "Baoxi" "Baoxun" "Baozhong" "Bashi" "Benli" "Benqing" "Benren" "Bensong" "Bentan" "Benyu" "Benzhi" 
+			"Bi" "Biao" "Bidai" "Bin" "Bing" "Bingcong" "Bingcui" "Bingfu" "Binggeng" "Binghe" "Bingheng" "Bingjun" 
+			"Bingkui" "Binglin" "Bingqian" "Bingquan" "Bingrong" "Bingshou" "Bingwei" "Bingwen" "Bingxi" "Bingxie" "Bingxiong" "Bingxuan" 
+			"Bingyan" "Bingyun" "Bingzeng" "Bingzhang" "Bingzhen" "Bingzhong" "Biwen" "Bixia" "Bixuan" "Bizhen" "Bo" "Bohuang" 
+			"Boran" "Boyan" "Boyao" "Bu" "Buchun" "Bufei" "Buhan" "Buhang" "Buyin" "Buying" "Buyun" "Buzhong" 
+			"Caiying" "Can" "Cang" "Cangqi" "Canyuan" "Ce" "Cen" "Ceng" "Cengjiao" "Cengming" "Cengyong" "Ceyi" 
+			"Chan" "Chang" "Changde" "Changfu" "Changjun" "Changlin" "Changqi" "Changrun" "Changshan" "Changxie" "Changyan" "Changyi" 
+			"Changzhi" "Chao" "ChaoFu" "Chaojie" "Chaolin" "Chaoqi" "Chaoxiong" "Chaozhi" "Chaozhu" "Chaozong" "Cheng" "Chengao" 
+			"Chengchou" "Chengda" "Chengde" "Chengdong" "Chengge" "Chengmo" "Chengqin" "Chengqing" "Chengshi" "Chengwan" "Chengxiu" "Chengxu" 
+			"Chengxuan" "Chengyao" "Chengye" "Chengzhe" "Chengzhi" "Chengzu" "Chengzuo" "Chenshu" "Chi" "Chibai" "Chiyou" "Chizao" 
+			"Chongceng" "Chongfu" "Chonghan" "Chongji" "Chongkan" "Chongnian" "Chongning" "Chongshi" "Chongti" "Chongwei" "Chongxiao" "Chongyong" 
+			"Chouxian" "Chuanan" "Chuanceng" "Chuanli" "Chuanshi" "Chuanshu" "Chuanyuan" "Chui" "Chujie" "Chulan" "Chun" "Chunbang" 
+			"Chundao" "Chunfu" "Chunhong" "Chunhua" "Chunhui" "Chunlin" "Chunling" "Chunming" "Chunren" "Chunrong" "Chunshen" "Chunyu" 
+			"Chunyuan" "Chuo" "Chuyu" "Cilu" "Ciyu" "Cong" "Conggui" "Congli" "Congwen" "Cui" "Cunxiao" "Cunxie" 
+			"Cunyi" "Da" "Dachao" "Dacheng" "Dading" "Dafang" "Daguan" "Dahang" "Dahua" "Daisheng" "Dajie" "Dakun" 
+			"Dangshi" "Danzhi" "Dao" "Daohui" "Daojin" "Daojun" "Daorong" "Daosheng" "Daqi" "Daqing" "Daren" "Dashen" 
+			"Dashi" "Dati" "Dawen" "Daxiang" "Daxun" "Dayi" "Dayong" "Dayu" "Dayuan" "Dazhang" "Dazuo" "De" 
+			"Debu" "Decheng" "Defa" "Degu" "Dehong" "Dehua" "Dejian" "Dejin" "Delan" "Delong" "Demao" "Deng" 
+			"Dengjun" "Dengxian" "Dengying" "Deqing" "Dequan" "Derong" "Desen" "Dexiang" "Deyan" "Deyu" "Dezhang" "Dezhao" 
+			"Dezhen" "Di" "Dian" "Dianchun" "Dianjun" "Dianmo" "Dianyi" "Dianzhang" "Diaoding" "Diaogeng" "Diaoyuan" "Difeng" 
+			"Digu" "Diji" "Dingchang" "Dingchao" "Dingchen" "Dingcheng" "Dinglai" "Dingming" "Dingsheng" "Dingwang" "Dingxian" "Dingyu" 
+			"Dingyuan" "Dixin" "Diyu" "Dong" "Dongcun" "Dongguo" "Donghuai" "Dongsheng" "Du" "Duan" "Duanshu" "Dunjing" 
+			"Dunren" "Duo" "Duoshou" "Duoting" "Duyu" "E" "En" "Enlai" "Enqi" "Enqia" "Enshou" "Enzuo" 
+			"Erjiang" "Erjun" "Erqi" "Erqiu" "Erxuan" "Eryi" "Erzhuo" "Fa" "Fagu" "Fang" "Fangji" "Fangjie" 
+			"Fangju" "Fangnian" "Fangqi" "Fangxing" "Fantong" "Fanyu" "Fayi" "Feilong" "Feiquan" "Feisheng" "Feiwen" "Feiyun" 
+			"Fenchi" "Feng" "Fengbao" "Fengchi" "Fengchong" "Fengjia" "Fenglou" "Fengming" "Fengqi" "Fengshi" "Fengshu" "Fengtai" 
+			"Fengwen" "Fengweng" "Fengyang" "Fengyi" "Fengying" "Fengyu" "Fengzao" "Fengzhu" "Fu" "Fubao" "Fuchu" "Fudao" 
+			"Fujia" "Fujing" "Fukang" "Fulie" "Fumao" "Fuqi" "Fuqing" "Futang" "Fuxing" "Fuxuan" "Fuyuan" "Fuzhi" 
+			"Fuzu" "Gailan" "Gan" "Ganchen" "Gang" "Gangke" "Gangzhong" "Gao" "Gaolin" "Geng" "Gengen" "Gengming" 
+			"Gengtao" "Gengyang" "Gengyao" "Genlin" "Genyan" "Genyang" "Genyu" "Gong" "Gongchen" "Gongfu" "Gongguang" "Gongliang" 
+			"Gongqi" "Gongren" "Gongxia" "Gongxian" "Gongzhao" "Gongzhu" "Gu" "Guan" "Guanchi" "Guang" "Guangbo" "Guangchen" 
+			"Guangda" "Guangdi" "Guangdian" "Guangdou" "Guangfang" "Guangjin" "Guanglie" "Guanglong" "Guangpan" "Guangqian" "Guangshao" "Guanguang" 
+			"Guangwu" "Guangxi" "Guangxiang" "Guangyan" "Guangyao" "Guangyi" "Guangyu" "Guangyue" "Guangyun" "Guangzhao" "Guangzuo" "Guanlun" 
+			"Guansheng" "Guansun" "Guantao" "Guantong" "Guanxuan" "Guanya" "Guanyi" "Guanying" "Gui" "Guiqing" "Guiru" "Guixin" 
+			"Guizhen" "Guizhi" "Guizhuan" "Gunzi" "Guo" "Guobao" "Guochang" "Guocong" "Guofan" "Guogan" "Guohua" "Guojun" 
+			"Guoliang" "Guolin" "Guomin" "Guomu" "Guorong" "Guoxiang" "Guoxie" "Guoxun" "Guoyi" "Guoyong" "Guoyuan" "Guozhen" 
+			"Guozhi" "Gusun" "HM0944" "HM0945" "Hai'ao" "Haibin" "Haifan" "Haifeng" "Haijin" "Haiming" "Han" "Hanchun" 
+			"Hanfu" "Hang" "Hanhua" "Hanjin" "Hanling" "Hanming" "Hanxian" "Hanzhang" "Hanzhou" "Hao" "Haofen" "Haoshen" 
+			"Haosheng" "Helin" "Heming" "Heng" "Hengjia" "Hengmao" "Hengsheng" "Henian" "Heqing" "Hong" "Hongbi" "Hongbin" 
+			"Hongcai" "Hongdao" "Hongen" "Hongfeng" "Honggao" "Honggeng" "Honghua" "Honghui" "Hongjian" "Hongjun" "Hongkui" "Honglie" 
+			"Hongnian" "Hongqi" "Hongshen" "Hongshou" "Hongshu" "Hongxun" "Hongyi" "Hongyuan" "Hongzhang" "Hongzhao" "Hongzhu" "Houkun" 
+			"Hu" "Hua" "Huacang" "Huachun" "Huairen" "Huaitang" "Huaiyuan" "Hualong" "Huan" "Huanan" "Huanbin" "Huang" 
+			"Huanian" "Huanmen" "Huanquan" "Huanran" "Huanrong" "Huanwen" "Huanwu" "Huanzhang" "Huaxing" "Huazhi" "Hui" "Huichou" 
+			"Huidi" "Huidou" "Huifeng" "Huihan" "Huiji" "Huikai" "Huiling" "Huimin" "Huiqing" "Huixian" "Huixin" "Huiyuan" 
+			"Huizhang" "Huizhi" "Huizong" "Ji" "Jia" "Jiabao" "Jiaben" "Jiabin" "Jiading" "Jiadong" "Jiaer" "Jiaji" 
+			"Jiaju" "Jialiang" "Jialin" "Jialuan" "Jian" "Jianfei" "Jiang" "Jiangcheng" "Jiangming" "Jianguang" "Jiangyan" "Jiangzhang" 
+			"Jianlong" "Jianlue" "Jianming" "Jiansheng" "Jiantao" "Jianxi" "Jianxiong" "Jianxun" "Jianying" "Jianzhang" "Jiaoyuan" "Jiaozhi" 
+			"Jiasen" "Jiashu" "Jiasui" "Jiaxian" "Jiaxiu" "Jiaxuan" "Jiayan" "Jiayou" "Jiayu" "Jiazhe" "Jiazu" "Jichang" 
+			"Jichao" "Jichen" "Jicheng" "Jichun" "Jie" "Jiefu" "Jiemin" "Jieru" "Jiesan" "Jiesheng" "Jiguang" "Jihao" 
+			"Jiheng" "Jijiang" "Jikuai" "Jikui" "Jilan" "Jilie" "Jimian" "Jimo" "Jin" "Jinchen" "Jindu" "Jinen" 
+			"Jing" "Jingceng" "Jingcheng" "Jingde" "Jingfu" "Jinggang" "Jinggong" "Jingguang" "Jinggui" "Jingheng" "Jinghuang" "Jingji" 
+			"Jingjiu" "Jinglian" "Jingmei" "Jingming" "Jingnan" "Jingqing" "Jingquan" "Jingren" "Jingrong" "Jingshan" "Jingshi" "Jingsong" 
+			"Jingtian" "Jingtong" "Jinguang" "Jingwei" "Jingxian" "Jingxiang" "Jingxing" "Jingxiu" "Jingxuan" "Jingxue" "Jingyi" "Jingyuan" 
+			"Jingyun" "Jingzhang" "Jingzhong" "Jingzhou" "Jinhua" "Jinjun" "Jinkang" "Jinkui" "Jinming" "Jinrong" "Jinsen" "Jinshan" 
+			"Jinsheng" "Jintang" "Jintao" "Jinxin" "Jinxiu" "Jinyi" "Jinyuan" "Jipeng" "Jiqing" "Jiru" "Jishen" "Jishi" 
+			"Jishun" "Jisong" "Jitong" "Jiujing" "Jiurui" "Jiuyu" "Jixiong" "Jixuan" "Jixun" "Jiyang" "Jiyuan" "Jiyun" 
+			"Jizhang" "Jizou" "Ju" "Juchuan" "Jueshi" "Juexiu" "Jun" "Junhao" "Junlong" "Junpei" "Junqi" "Junqing" 
+			"Junru" "Junsong" "Junwei" "Junying" "Junyuan" "Juyi" "Kai" "Kaichong" "Kaijia" "Kaiquan" "Kaiyun" "Kaizao" 
+			"Kan" "Kaoxiang" "Keda" "Keji" "Keliang" "Keming" "Keng" "Kentai" "Keping" "Keqin" "Kesheng" "Kesi" 
+			"Kexuan" "Keyang" "Keyi" "Kijing" "Kongliang" "Kongyin" "Kuan" "Kuang" "Kuiyang" "Kun" "Kunbi" "Kunming" 
+			"Kunsheng" "Kunxiong" "Kunyao" "Kunyi" "Kuoqing" "Kuoshen" "Laifeng" "Laifu" "Laikui" "Lanfang" "Lang" "Lansheng" 
+			"Lanxiu" "Lejun" "Leshan" "Lian" "Liancai" "Liane" "Lianfang" "Liang" "Liangbi" "Liangcai" "Lianggong" "Lianghan" 
+			"Liangju" "Liangming" "Liangmo" "Liangpin" "Liangrong" "Liangwei" "Liangzuo" "Lianyi" "Lichu" "Lidao" "Lidu" "Lie" 
+			"Lihou" "Lin" "Ling" "Lingyun" "Linli" "Linsheng" "Lintun" "Linxiang" "Linyi" "Lirong" "Lishusen" "Liting" 
+			"Liu" "Liunan" "Liwen" "Liying" "Long" "Longguang" "Longsan" "Longting" "Longtu" "Longxiang" "Lu" "Luan" 
+			"Luanju" "Luanpo" "Luanxiang" "Luji" "Luling" "Luming" "Lun" "Luodong" "Lü'ao" "Lüchang" "Lüduan" "Lüjing" 
+			"Lüqian" "Lüqiang" "Lürui" "Mao" "Maofang" "Maoguan" "Maojie" "Maojiong" "Maoqi" "Maosheng" "Maotai" "Maoxun" 
+			"Maozhi" "Mei" "Meidian" "Meilin" "Meixing" "Meixiu" "Meng" "Mengbu" "Menghong" "Mengkun" "Menglin" "Mengqi" 
+			"Mengren" "Menru" "Mi" "Mianxun" "Mianzhi" "Migong" "Min" "Ming" "Mingchuan" "Mingdao" "Mingde" "Mingjie" 
+			"Mingkun" "Mingli" "Minglong" "Mingqiu" "Mingren" "Mingru" "Mingxia" "Mingyang" "Mingzhang" "Mingzhao" "Mingzhen" "Mingzhi" 
+			"Mingzhu" "Minsun" "Minxue" "Mo" "Moyan" "Mude" "Muhan" "Munong" "Murun" "Naichen" "Naiqian" "Naishen" 
+			"Naishi" "Naizhao" "Naizhu" "Nan" "Nangui" "Nanjie" "Nanling" "Nanqiang" "Nansheng" "Nengding" "Nengge" "Nianqu" 
+			"Nianzu" "Ning" "Ningming" "Panzhu" "Pei" "Peichu" "Peifa" "Peifen" "Peilan" "Peilin" "Peiqiu" "Peiyou" 
+			"Peiyuan" "Peiyun" "Peizhang" "Peng" "Pengchong" "Pengfei" "Pengfen" "Pengxiang" "Pengyun" "Piji" "Pinchen" "Ping" 
+			"Pingqiu" "Pinsan" "Pu" "Puyun" "Qi" "Qian" "Qiang" "Qianji" "Qianyuan" "Qianzhen" "Qiaofang" "Qiaonian" 
+			"Qiaoshen" "Qibang" "Qibao" "Qiceng" "Qicheng" "Qidai" "Qie" "Qifan" "Qigang" "Qiguang" "Qihou" "Qihuang" 
+			"Qijun" "Qike" "Qilian" "Qilie" "Qin" "Qing" "Qing'a" "Qing'an" "Qingfeng" "Qinghao" "Qinghe" "Qingli" 
+			"Qinglin" "Qingshou" "Qingwei" "Qingxuan" "Qingyan" "Qingyuan" "Qingyun" "Qingzeng" "Qingzhao" "Qingzhu" "Qinhuang" "Qinli" 
+			"Qinming" "Qinmo" "Qiquan" "Qirui" "Qisan" "Qishan" "Qisheng" "Qitai" "Qiu" "Qiwen" "Qixiang" "Qixing" 
+			"Qixiong" "Qizai" "Qizeng" "Qizhong" "Qizhu" "Quan" "Quance" "Quansun" "Quchi" "Qun" "Ren" "Renchang" 
+			"Rengan" "Renhan" "Renjian" "Renjun" "Renmin" "Rennan" "Renqi" "Renqin" "Renquan" "Renrong" "Renxi" "Renyu" 
+			"Renyuan" "Renzhen" "Rihui" "Rikui" "Riqi" "Rishang" "Rixin" "Rong" "Rongchang" "Rongdai" "Rongdi" "Ronggan" 
+			"Ronghan" "Rongjing" "Ronglie" "Rongxun" "Rongzhong" "Ru" "Ruben" "Ruchou" "Rufang" "Rufeng" "Ruhan" "Rui" 
+			"Rui'an" "Ruifang" "Ruilin" "Ruiling" "Ruishi" "Ruixing" "Ruiyu" "Ruizhan" "Ruizheng" "Rujian" "Rulian" "Rulin" 
+			"Rumei" "Run" "Runnong" "Runtin" "Ruqi" "Ruqiao" "Ruquan" "Ruqun" "Rushao" "Ruxi" "Ruxiang" "Ruxin" 
+			"Ruxu" "Ruxun" "Ruyue" "Ruzhang" "Ruzhen" "㺭" "一本" "一经" "一蛟" "一鹏" "一鹤" "万军" 
+			"万坚" "万杰" "万鹏" "万龄" "三益" "上腾" "与先" "与坚" "与点" "与襄" "世临" "世亨" 
+			"世凯" "世和" "世希" "世教" "世昌" "世显" "世杰" "世泽" "世洙" "世渊" "世焘" "世琪" 
+			"世瑄" "世畸" "世芳" "世英" "世观" "世谟" "世豪" "世霖" "世鹏" "世𤥻" "业健" "业广" 
+			"业笏" "严" "严维" "中" "中正" "中骦" "为光" "为基" "为庸" "为霖" "主父" "之佐" 
+			"之敬" "之杰" "之桢" "之洞" "之玫" "之琯" "之符" "之簋" "之蕴" "之覃" "之选" "之钊" 
+			"之铭" "之锐" "之麟" "之鼐" "之龙" "书" "书勋" "于廷" "于磐" "于縯" "于道" "于锴" 
+			"云" "云华" "云卿" "云山" "云林" "云章" "云翰" "云翼" "云腾" "云超" "云辂" "云鹏" 
+			"云鹤" "五辰" "亦奇" "亿年" "仕勋" "仕富" "以华" "以同" "以增" "以淳" "以湉" "以瑺" 
+			"以竺" "以逢" "仪凤" "仲儒" "仲寅" "仲廉" "仲明" "仲衡" "仲言" "仲鱼" "伊" "伟" 
+			"伟俊" "伟民" "伟观" "伸" "似谷" "佐临" "佐周" "佑" "体仁" "体明" "体随" "作庸" 
+			"作校" "作梁" "作楫" "作献" "作谦" "信" "信善" "信民" "修" "修敏" "倬" "倬堂" 
+			"倬天" "偀" "允中" "允嘉" "允文" "允灌" "允登" "允耀" "元" "元亨" "元俊" "元修" 
+			"元勋" "元士" "元旷" "元普" "元树" "元桢" "元武" "元洪" "元瀛" "元燮" "元璋" "元璐" 
+			"元竹" "元赓" "元超" "元鼎" "兆奎" "兆梅" "兆棠" "兆槐" "兆澜" "兆熊" "兆熙" "兆禄" 
+			"兆霖" "兆鳌" "兆麒" "兆麟" "先䳲" "先临" "先云" "先圻" "先民" "兴" "兴东" "兴仁" 
+			"兴周" "兴泗" "兴礼" "兴贤" "兴阿" "养沉" "养源" "养赤" "再新" "则寿" "则川" "则廉" 
+			"则徐" "勋卿" "勋朝" "勖" "升" "升东" "升熙" "协中" "协南" "协赞" "卓才" "卓新" 
+			"占科" "印星" "又新" "又旦" "又栻" "又生" "友濂" "双" "双凤" "叔琳" "受中" "受谦" 
+			"受颐" "叙" "召南" "右曾" "右贤" "司铎" "同书" "同伦" "同奎" "同寿" "同德" "同新" 
+			"同礼" "向滋" "向芝" "向荣" "听余" "吴城" "呜珂" "周臣" "味书" "咏彤" "咸" "咸庆" 
+			"咸熙" "善" "善后" "善济" "善登" "善祥" "喜" "嗣桐" "嗣龄" "四光" "园" "图光" 
+			"图南" "圣俞" "圣时" "圣法" "在" "在升" "在贤" "坦" "垣" "墉" "增" "增濬" 
+			"增祜" "士伟" "士元" "士兰" "士发" "士奇" "士弘" "士恒" "士恺" "士梅" "士煐" "士琇" 
+			"士璘" "士璠" "士瓒" "士登" "士竑" "士第" "士箕" "士英" "士谷" "士贵" "士达" "士选" 
+			"士鹏" "壮" "壮国" "声扬" "声洋" "天保" "天健" "天奎" "天枢" "天柱" "天民" "天翼" 
+			"天锡" "天馥" "天麟" "太吉" "太昌" "奕光" "子俊" "子厚" "子坤" "子明" "子椿" "子焕" 
+			"子玉" "子琪" "子翼" "子超" "子钊" "子龄" "孙遹" "孝义" "孝先" "孝同" "孝濬" "学健" 
+			"学吟" "学宽" "学殖" "学瀛" "学献" "学良" "学锦" "宇" "守中" "守仁" "守方" "守正" 
+			"守维" "守钢" "宗伊" "宗南" "宗向" "宗吕" "宗周" "宗奇" "宗彦" "宗文" "宗标" "宗棠" 
+			"宗武" "宗濬" "宗熙" "宗礼" "宗舜" "宗蕃" "宗郇" "宗鼎" "宜亨" "宜年" "宜琪" "宜经" 
+			"宣化" "宣琅" "宪孔" "宪曾" "宪鼎" "宿藻" "寅" "寅恭" "寅清" "寿" "寿国" "寿堃" 
+			"寿昌" "寿桐" "寿清" "寿祺" "寿鹤" "寿麟" "尊袆" "尊贤" "少侠" "少鼎" "尚伦" "尚光" 
+			"尚忠" "尚辅" "尚辙" "尚钦" "尚𣪣" "尧燊" "尧章" "尧都" "展" "山" "岳生" "岳耀" 
+			"嵩保" "嵩庆" "嵩生" "嵩龄" "州彦" "州玺" "巽占" "师喜" "希侨" "希周" "希孟" "希平" 
+			"希湜" "希濂" "希程" "希贤" "希陶" "庄" "序东" "应乾" "应召" "应奎" "应奚" "应寿" 
+			"应晋" "应杓" "应济" "应科" "应紫" "应辰" "应龙" "庭燝" "延中" "延仕" "延初" "延寿" 
+			"延年" "延标" "延真" "延福" "延秩" "延邵" "延闿" "廷" "廷传" "廷俊" "廷冕" "廷弼" 
+			"廷杰" "廷枚" "廷栋" "廷槐" "廷樟" "廷珍" "廷瑞" "廷璋" "廷璧" "廷祯" "廷纶" "廷芳" 
+			"廷选" "廷金" "廷飏" "式" "式坊" "式文" "引祚" "彤光" "彤程" "彦佳" "彰英" "征" 
+			"征泰" "徒洛" "循纶" "心垣" "心树" "志卓" "志和" "志文" "志昂" "志模" "志沂" "志灏" 
+			"志烜" "志禧" "志纪" "志贤" "志超" "志轩" "志达" "志龙" "忠诒" "忠鎮" "思一" "思专" 
+			"思廉" "思相" "思诏" "思诰" "思赞" "思辑" "思镗" "恕" "悌" "惟俊" "愃" "愈" 
+			"慎" "慎庄" "慎贤" "慎阶" "我庸" "所抱" "扆" "执𫄸" "指南" "振亚" "振先" "振光" 
+			"振华" "振南" "振嗣" "振基" "振声" "振奇" "振宛" "振常" "振强" "振武" "振洛" "振清" 
+			"振瀛" "振祥" "振纲" "振邦" "振霄" "振鞍" "振鹏" "振鹭" "挺斌" "挺芳" "撞" "政" 
+			"政举" "文" "文亚" "文仪" "文伟" "文凯" "文劭" "文宝" "文山" "文干" "文彦" "文彬" 
+			"文旦" "文毅" "文江" "文泂" "文波" "文海" "文涛" "文涟" "文清" "文渊" "文炳" "文烜" 
+			"文焕" "文燮" "文玕" "文琦" "文璇" "文璋" "文生" "文田" "文禾" "文藻" "文鉴" "文钦" 
+			"文麟" "新益" "施" "旭" "时亨" "时升" "时泰" "时简" "旺龄" "昇" "易" "星" 
+			"星映" "星煌" "映丹" "昭" "昭仁" "昭林" "昭镜" "显" "显尚" "显忠" "显成" "显曾" 
+			"显瓒" "显簧" "晓岚" "暄阳" "曜南" "曦" "曰健" "曰庠" "曰椿" "曰濂" "有年" "有略" 
+			"有麟" "望重" "松" "松年" "枝长" "枢" "柱朝" "栅" "树人" "树升" "树南" "树声" 
+			"树宾" "树屏" "树德" "树忠" "树成" "树桢" "树械" "树椿" "树禾" "桐" "桐荫" "桢" 
+			"梓罄" "棠" "森" "森五" "欣" "欲可" "正" "正仪" "正圜" "正学" "正斯" "正模" 
+			"正谊" "正锡" "正韬" "正黼" "武" "武军" "毅" "毅一" "毅安" "毓光" "毓桂" "毓泗" 
+			"毓璋" "毓英" "毓贞" "毓馨" "永年" "永廉" "永昌" "永治" "永清" "永相" "永芳" "永贞" 
+			"沂" "沄" "沙敦" "沺" "治" "治平" "治歧" "治铨" "泰" "泰征" "泰祥" "泰福" 
+			"泰聚" "泰钧" "泳尧" "泽东" "泽厚" "泽年" "泽生" "泽甫" "泽霈" "洒" "洵" "涛" 
+			"涛观" "淑璋" "淑问" "渔" "渫" "湘" "湘甲" "湛田" "湛逢" "源" "源一" "源兖" 
+			"源基" "源泉" "源清" "源绪" "溯昉" "滋树" "漪秀" "潆之" "澍" "澍锺" "濬" "濬祥" 
+			"瀛" "瀛元" "瀛涛" "瀛滨" "炎" "炎律" "烜" "烝髦" "焘" "煜" "煜全" "煜麟" 
+			"照" "熊梦" "熙" "熙仁" "熙元" "熙岳" "熙恺" "熙敏" "熙朝" "熙祯" "燮湘" "献图" 
+			"献祥" "猷宜" "玄冲" "玄琚" "玄览" "玄龄" "玉堂" "玉如" "玉珂" "玉相" "玉铉" "玉阶" 
+			"玉麟" "王桢" "玮" "玺" "珅" "珍" "珍吾" "珍瑞" "琠" "瑛" "瑶" "璋" 
+			"璍" "璹" "瓒" "生之" "生泽" "甡孙" "用威" "用钦" "用霖" "畇善" "盛" "盛元" 
+			"盛典" "盛和" "盛均" "盛栋" "相" "相佑" "真如" "石麟" "祖修" "祖兴" "祖向" "祖培" 
+			"祖德" "祖恩" "祖懋" "祖烈" "祖焕" "祖申" "祖翼" "祖良" "祖衔" "祖调" "祖谋" "祖述" 
+			"祚昌" "祥" "祥熊" "祥麟" "祯祥" "禹旬" "禹祥" "秀" "秀棠" "秀毓" "种之" "章志" 
+			"章杰" "章粲" "筠" "粤" "紫佐" "纬" "绍" "绍仪" "绍周" "绍型" "绍基" "绍廉" 
+			"绍成" "绍文" "绍曾" "绍杰" "绍白" "绍祁" "绍祖" "绍秋" "绍芳" "绣" "绳武" "绳焘" 
+			"维" "维乔" "维周" "维域" "维岑" "维岳" "维干" "维栋" "维汉" "维烈" "维礼" "维禧" 
+			"维第" "维经" "维翰" "维藩" "维钰" "维鼎" "绶章" "缵" "翊" "翊清" "翌岐" "翔" 
+			"翔林" "翔藻" "耀光" "耀年" "耀枢" "耀武" "聿修" "聿炳" "肇基" "肇宏" "肇新" "肇昌" 
+			"肇楠" "肇继" "肇铨" "肇锡" "肇骏" "育德" "育杰" "育民" "胜儒" "胤嘉" "胤麟" "自弘" 
+			"自迷" "至喜" "致安" "致谔" "致远" "致靖" "舆" "舒翘" "舒萼" "舜荫" "舟" "芝" 
+			"芝云" "芝瑞" "芝祥" "苏" "若堃" "若梧" "若琛" "英" "英先" "英才" "荪" "荫" 
+			"荫兰" "荫荣" "蔚仁" "蔚文" "蔚林" "蔚英" "蕴琛" "藻" "虞冑" "虞衡" "行中" "行旭" 
+			"衍庆" "衍桐" "衍熙" "衍鎏" "衍騋" "衷寒" "衷玠" "裔振" "裕杰" "言" "言綍" "言蔼" 
+			"誉生" "誉臻" "训" "训成" "训承" "训昶" "训诰" "诒" "诒春" "诒栋" "诒瀛" "象璜" 
+			"象谦" "象雍" "象鼎" "豫修" "豸" "贞" "贞中" "贞侯" "贤桢" "资生" "赞" "赞清" 
+			"赞育" "轸中" "辕胤" "迎芳" "运东" "运启" "运开" "运扬" "运斌" "运新" "远勤" "远灏" 
+			"远绶" "远缮" "远驹" "述孔" "述礼" "追骐" "适" "选" "选普" "逍鹏" "逐" "逸常" 
+			"逸鲲" "遂生" "遇奇" "遥" "遹昭" "郁华" "郁文" "郁芬" "醒狮" "重" "重威" "重寅" 
+			"重智" "重熙" "鋆" "鎮南" "钊" "钟玫" "钟简" "钟豫" "钺" "铁" "铁吾" "铁铸" 
+			"铄" "铉" "铡陕" "铣" "铴钧" "铸" "铸军" "锡" "锡光" "锡古" "锡圭" "锡庚" 
+			"锡恩" "锡焘" "锡纶" "锡蕃" "锡金" "锡霖" "锡鸿" "锺俊" "锺恂" "锺洛" "锺澍" "锺美" 
+			"锺良" "镇" "镇国" "镇瀛" "镛" "长佑" "长信" "长庆" "长民" "阳山" "阳焯" "阳瞳" 
+			"阳衔" "阳鼎" "阳鼐" "陞额" "隐韬" "雁南" "雄" "雄夫" "雄飞" "雅" "雍" "雨公" 
+			"雨田" "雯旷" "震" "震初" "震彝" "震远" "韫山" "韬" "音鸿" "预" "预麟" "颖" 
+			"颙" "饧球" "馀庆" "首标" "馨" "骕" "骧" "𤨄文" 
+	}
+}
+ROC = {
+	male = {
+		names = {
+			"Ai" "An" "Bai" "Bao" "Bian" "Bu" "Cai" "Cao" "Ceng" "Chang" "Chen" 
+			"Chu" "Chun" "Cui" "Dai" "Dang" "De" "Deng" "Di" "Diao" "Ding" "Dong" "Dou" 
+			"Du" "Duan" "Duo" "Fan" "Fang" "Feng" "Fu" "Gan" "Gao" "Ge" "Gong" "Gu" 
+			"Guan" "Gui" "Guo" "Han" "Hao" "He" "Hou" "Hu" "Huang" "Huo" "Ji" "Jia" 
+			"Jiang" "Jin" "Jing" "Jiu" "Ke" "Kong" "Kuang" "Lan" "Le" "Lei" "Li" "Liang" 
+			"Liao" "Lin" "Ling" "Liu" "Long" "Lu" "Luo" "Ma" "Mao" "Mei" "Mi" "Miao" 
+			"Min" "Mo" "Ni" "Nie" "Niu" "Ou" "Ouyang" "Pan" "Pang" "Pei" "Peng" "Pu" 
+			"Qi" "Qian" "Qin" "Qing" "Qiu" "Qu" "Ren" "Rong" "Ruan" "Rui" "Run" "Shao" 
+			"Shen" "Shi" "Si" "Song" "Su" "Sun" "Tan" "Tang" "Tao" "Tong" "Tu" "Wan" 
+			"Wang" "Wei" "Wen" "Weng" "Wu" "Xi" "Xia" "Xiao" "Xie" "Xing" "Xiong" "Xu" 
+			"Yan" "Yang" "Yao" "Ye" "Yi" "Yin" "Ying" "Yu" "Yuan" "Yue" "Zhan" "Zhang" 
+			"Zhao" "Zheng" "Zhi" "Zhong" "Zhou" "Zhu" "Zhuang" "Zong" "Zuo" 
+		}
+	}
+	female = {
+		names = {
+			"Ai" "An" "Bai" "Bao" "Bian" "Bu" "Cai" "Cao" "Ceng" "Chang" "Chen" 
+			"Chu" "Chun" "Cui" "Dai" "Dang" "De" "Deng" "Di" "Diao" "Ding" "Dong" "Dou" 
+			"Du" "Duan" "Duo" "Fan" "Fang" "Feng" "Fu" "Gan" "Gao" "Ge" "Gong" "Gu" 
+			"Guan" "Gui" "Guo" "Han" "Hao" "He" "Hou" "Hu" "Huang" "Huo" "Ji" "Jia" 
+			"Jiang" "Jin" "Jing" "Jiu" "Ke" "Kong" "Kuang" "Lan" "Le" "Lei" "Li" "Liang" 
+			"Liao" "Lin" "Ling" "Liu" "Long" "Lu" "Luo" "Ma" "Mao" "Mei" "Mi" "Miao" 
+			"Min" "Mo" "Ni" "Nie" "Niu" "Ou" "Ouyang" "Pan" "Pang" "Pei" "Peng" "Pu" 
+			"Qi" "Qian" "Qin" "Qing" "Qiu" "Qu" "Ren" "Rong" "Ruan" "Rui" "Run" "Shao" 
+			"Shen" "Shi" "Si" "Song" "Su" "Sun" "Tan" "Tang" "Tao" "Tong" "Tu" "Wan" 
+			"Wang" "Wei" "Wen" "Weng" "Wu" "Xi" "Xia" "Xiao" "Xie" "Xing" "Xiong" "Xu" 
+			"Yan" "Yang" "Yao" "Ye" "Yi" "Yin" "Ying" "Yu" "Yuan" "Yue" "Zhan" "Zhang" 
+			"Zhao" "Zheng" "Zhi" "Zhong" "Zhou" "Zhu" "Zhuang" "Zong" "Zuo" 
+		}
+	}
+	surnames = {
+			"Anding" "Ang" "Ankang" "Anquan" "Anran" "Ao" "Aocai" "Baifang" "Baijue" "Bairu" "Baixin" 
+			"Bangchang" "Bangren" "Bangrui" "Bangxiang" "Bangyan" "Bao" "Baochen" "Baocheng" "Baochu" "Baochuan" "Baoduan" "Baogan" 
+			"Baoheng" "Baohua" "Baohuang" "Baohui" "Baojing" "Baoli" "Baoling" "Baoqin" "Baoqing" "Baoshan" "Baoshi" "Baoshu" 
+			"Baotian" "Baoxi" "Baoxun" "Baozhong" "Bashi" "Benli" "Benqing" "Benren" "Bensong" "Bentan" "Benyu" "Benzhi" 
+			"Bi" "Biao" "Bidai" "Bin" "Bing" "Bingcong" "Bingcui" "Bingfu" "Binggeng" "Binghe" "Bingheng" "Bingjun" 
+			"Bingkui" "Binglin" "Bingqian" "Bingquan" "Bingrong" "Bingshou" "Bingwei" "Bingwen" "Bingxi" "Bingxie" "Bingxiong" "Bingxuan" 
+			"Bingyan" "Bingyun" "Bingzeng" "Bingzhang" "Bingzhen" "Bingzhong" "Biwen" "Bixia" "Bixuan" "Bizhen" "Bo" "Bohuang" 
+			"Boran" "Boyan" "Boyao" "Bu" "Buchun" "Bufei" "Buhan" "Buhang" "Buyin" "Buying" "Buyun" "Buzhong" 
+			"Caiying" "Can" "Cang" "Cangqi" "Canyuan" "Ce" "Cen" "Ceng" "Cengjiao" "Cengming" "Cengyong" "Ceyi" 
+			"Chan" "Chang" "Changde" "Changfu" "Changjun" "Changlin" "Changqi" "Changrun" "Changshan" "Changxie" "Changyan" "Changyi" 
+			"Changzhi" "Chao" "ChaoFu" "Chaojie" "Chaolin" "Chaoqi" "Chaoxiong" "Chaozhi" "Chaozhu" "Chaozong" "Cheng" "Chengao" 
+			"Chengchou" "Chengda" "Chengde" "Chengdong" "Chengge" "Chengmo" "Chengqin" "Chengqing" "Chengshi" "Chengwan" "Chengxiu" "Chengxu" 
+			"Chengxuan" "Chengyao" "Chengye" "Chengzhe" "Chengzhi" "Chengzu" "Chengzuo" "Chenshu" "Chi" "Chibai" "Chiyou" "Chizao" 
+			"Chongceng" "Chongfu" "Chonghan" "Chongji" "Chongkan" "Chongnian" "Chongning" "Chongshi" "Chongti" "Chongwei" "Chongxiao" "Chongyong" 
+			"Chouxian" "Chuanan" "Chuanceng" "Chuanli" "Chuanshi" "Chuanshu" "Chuanyuan" "Chui" "Chujie" "Chulan" "Chun" "Chunbang" 
+			"Chundao" "Chunfu" "Chunhong" "Chunhua" "Chunhui" "Chunlin" "Chunling" "Chunming" "Chunren" "Chunrong" "Chunshen" "Chunyu" 
+			"Chunyuan" "Chuo" "Chuyu" "Cilu" "Ciyu" "Cong" "Conggui" "Congli" "Congwen" "Cui" "Cunxiao" "Cunxie" 
+			"Cunyi" "Da" "Dachao" "Dacheng" "Dading" "Dafang" "Daguan" "Dahang" "Dahua" "Daisheng" "Dajie" "Dakun" 
+			"Dangshi" "Danzhi" "Dao" "Daohui" "Daojin" "Daojun" "Daorong" "Daosheng" "Daqi" "Daqing" "Daren" "Dashen" 
+			"Dashi" "Dati" "Dawen" "Daxiang" "Daxun" "Dayi" "Dayong" "Dayu" "Dayuan" "Dazhang" "Dazuo" "De" 
+			"Debu" "Decheng" "Defa" "Degu" "Dehong" "Dehua" "Dejian" "Dejin" "Delan" "Delong" "Demao" "Deng" 
+			"Dengjun" "Dengxian" "Dengying" "Deqing" "Dequan" "Derong" "Desen" "Dexiang" "Deyan" "Deyu" "Dezhang" "Dezhao" 
+			"Dezhen" "Di" "Dian" "Dianchun" "Dianjun" "Dianmo" "Dianyi" "Dianzhang" "Diaoding" "Diaogeng" "Diaoyuan" "Difeng" 
+			"Digu" "Diji" "Dingchang" "Dingchao" "Dingchen" "Dingcheng" "Dinglai" "Dingming" "Dingsheng" "Dingwang" "Dingxian" "Dingyu" 
+			"Dingyuan" "Dixin" "Diyu" "Dong" "Dongcun" "Dongguo" "Donghuai" "Dongsheng" "Du" "Duan" "Duanshu" "Dunjing" 
+			"Dunren" "Duo" "Duoshou" "Duoting" "Duyu" "E" "En" "Enlai" "Enqi" "Enqia" "Enshou" "Enzuo" 
+			"Erjiang" "Erjun" "Erqi" "Erqiu" "Erxuan" "Eryi" "Erzhuo" "Fa" "Fagu" "Fang" "Fangji" "Fangjie" 
+			"Fangju" "Fangnian" "Fangqi" "Fangxing" "Fantong" "Fanyu" "Fayi" "Feilong" "Feiquan" "Feisheng" "Feiwen" "Feiyun" 
+			"Fenchi" "Feng" "Fengbao" "Fengchi" "Fengchong" "Fengjia" "Fenglou" "Fengming" "Fengqi" "Fengshi" "Fengshu" "Fengtai" 
+			"Fengwen" "Fengweng" "Fengyang" "Fengyi" "Fengying" "Fengyu" "Fengzao" "Fengzhu" "Fu" "Fubao" "Fuchu" "Fudao" 
+			"Fujia" "Fujing" "Fukang" "Fulie" "Fumao" "Fuqi" "Fuqing" "Futang" "Fuxing" "Fuxuan" "Fuyuan" "Fuzhi" 
+			"Fuzu" "Gailan" "Gan" "Ganchen" "Gang" "Gangke" "Gangzhong" "Gao" "Gaolin" "Geng" "Gengen" "Gengming" 
+			"Gengtao" "Gengyang" "Gengyao" "Genlin" "Genyan" "Genyang" "Genyu" "Gong" "Gongchen" "Gongfu" "Gongguang" "Gongliang" 
+			"Gongqi" "Gongren" "Gongxia" "Gongxian" "Gongzhao" "Gongzhu" "Gu" "Guan" "Guanchi" "Guang" "Guangbo" "Guangchen" 
+			"Guangda" "Guangdi" "Guangdian" "Guangdou" "Guangfang" "Guangjin" "Guanglie" "Guanglong" "Guangpan" "Guangqian" "Guangshao" "Guanguang" 
+			"Guangwu" "Guangxi" "Guangxiang" "Guangyan" "Guangyao" "Guangyi" "Guangyu" "Guangyue" "Guangyun" "Guangzhao" "Guangzuo" "Guanlun" 
+			"Guansheng" "Guansun" "Guantao" "Guantong" "Guanxuan" "Guanya" "Guanyi" "Guanying" "Gui" "Guiqing" "Guiru" "Guixin" 
+			"Guizhen" "Guizhi" "Guizhuan" "Gunzi" "Guo" "Guobao" "Guochang" "Guocong" "Guofan" "Guogan" "Guohua" "Guojun" 
+			"Guoliang" "Guolin" "Guomin" "Guomu" "Guorong" "Guoxiang" "Guoxie" "Guoxun" "Guoyi" "Guoyong" "Guoyuan" "Guozhen" 
+			"Guozhi" "Gusun" "HM0944" "HM0945" "Hai'ao" "Haibin" "Haifan" "Haifeng" "Haijin" "Haiming" "Han" "Hanchun" 
+			"Hanfu" "Hang" "Hanhua" "Hanjin" "Hanling" "Hanming" "Hanxian" "Hanzhang" "Hanzhou" "Hao" "Haofen" "Haoshen" 
+			"Haosheng" "Helin" "Heming" "Heng" "Hengjia" "Hengmao" "Hengsheng" "Henian" "Heqing" "Hong" "Hongbi" "Hongbin" 
+			"Hongcai" "Hongdao" "Hongen" "Hongfeng" "Honggao" "Honggeng" "Honghua" "Honghui" "Hongjian" "Hongjun" "Hongkui" "Honglie" 
+			"Hongnian" "Hongqi" "Hongshen" "Hongshou" "Hongshu" "Hongxun" "Hongyi" "Hongyuan" "Hongzhang" "Hongzhao" "Hongzhu" "Houkun" 
+			"Hu" "Hua" "Huacang" "Huachun" "Huairen" "Huaitang" "Huaiyuan" "Hualong" "Huan" "Huanan" "Huanbin" "Huang" 
+			"Huanian" "Huanmen" "Huanquan" "Huanran" "Huanrong" "Huanwen" "Huanwu" "Huanzhang" "Huaxing" "Huazhi" "Hui" "Huichou" 
+			"Huidi" "Huidou" "Huifeng" "Huihan" "Huiji" "Huikai" "Huiling" "Huimin" "Huiqing" "Huixian" "Huixin" "Huiyuan" 
+			"Huizhang" "Huizhi" "Huizong" "Ji" "Jia" "Jiabao" "Jiaben" "Jiabin" "Jiading" "Jiadong" "Jiaer" "Jiaji" 
+			"Jiaju" "Jialiang" "Jialin" "Jialuan" "Jian" "Jianfei" "Jiang" "Jiangcheng" "Jiangming" "Jianguang" "Jiangyan" "Jiangzhang" 
+			"Jianlong" "Jianlue" "Jianming" "Jiansheng" "Jiantao" "Jianxi" "Jianxiong" "Jianxun" "Jianying" "Jianzhang" "Jiaoyuan" "Jiaozhi" 
+			"Jiasen" "Jiashu" "Jiasui" "Jiaxian" "Jiaxiu" "Jiaxuan" "Jiayan" "Jiayou" "Jiayu" "Jiazhe" "Jiazu" "Jichang" 
+			"Jichao" "Jichen" "Jicheng" "Jichun" "Jie" "Jiefu" "Jiemin" "Jieru" "Jiesan" "Jiesheng" "Jiguang" "Jihao" 
+			"Jiheng" "Jijiang" "Jikuai" "Jikui" "Jilan" "Jilie" "Jimian" "Jimo" "Jin" "Jinchen" "Jindu" "Jinen" 
+			"Jing" "Jingceng" "Jingcheng" "Jingde" "Jingfu" "Jinggang" "Jinggong" "Jingguang" "Jinggui" "Jingheng" "Jinghuang" "Jingji" 
+			"Jingjiu" "Jinglian" "Jingmei" "Jingming" "Jingnan" "Jingqing" "Jingquan" "Jingren" "Jingrong" "Jingshan" "Jingshi" "Jingsong" 
+			"Jingtian" "Jingtong" "Jinguang" "Jingwei" "Jingxian" "Jingxiang" "Jingxing" "Jingxiu" "Jingxuan" "Jingxue" "Jingyi" "Jingyuan" 
+			"Jingyun" "Jingzhang" "Jingzhong" "Jingzhou" "Jinhua" "Jinjun" "Jinkang" "Jinkui" "Jinming" "Jinrong" "Jinsen" "Jinshan" 
+			"Jinsheng" "Jintang" "Jintao" "Jinxin" "Jinxiu" "Jinyi" "Jinyuan" "Jipeng" "Jiqing" "Jiru" "Jishen" "Jishi" 
+			"Jishun" "Jisong" "Jitong" "Jiujing" "Jiurui" "Jiuyu" "Jixiong" "Jixuan" "Jixun" "Jiyang" "Jiyuan" "Jiyun" 
+			"Jizhang" "Jizou" "Ju" "Juchuan" "Jueshi" "Juexiu" "Jun" "Junhao" "Junlong" "Junpei" "Junqi" "Junqing" 
+			"Junru" "Junsong" "Junwei" "Junying" "Junyuan" "Juyi" "Kai" "Kaichong" "Kaijia" "Kaiquan" "Kaiyun" "Kaizao" 
+			"Kan" "Kaoxiang" "Keda" "Keji" "Keliang" "Keming" "Keng" "Kentai" "Keping" "Keqin" "Kesheng" "Kesi" 
+			"Kexuan" "Keyang" "Keyi" "Kijing" "Kongliang" "Kongyin" "Kuan" "Kuang" "Kuiyang" "Kun" "Kunbi" "Kunming" 
+			"Kunsheng" "Kunxiong" "Kunyao" "Kunyi" "Kuoqing" "Kuoshen" "Laifeng" "Laifu" "Laikui" "Lanfang" "Lang" "Lansheng" 
+			"Lanxiu" "Lejun" "Leshan" "Lian" "Liancai" "Liane" "Lianfang" "Liang" "Liangbi" "Liangcai" "Lianggong" "Lianghan" 
+			"Liangju" "Liangming" "Liangmo" "Liangpin" "Liangrong" "Liangwei" "Liangzuo" "Lianyi" "Lichu" "Lidao" "Lidu" "Lie" 
+			"Lihou" "Lin" "Ling" "Lingyun" "Linli" "Linsheng" "Lintun" "Linxiang" "Linyi" "Lirong" "Lishusen" "Liting" 
+			"Liu" "Liunan" "Liwen" "Liying" "Long" "Longguang" "Longsan" "Longting" "Longtu" "Longxiang" "Lu" "Luan" 
+			"Luanju" "Luanpo" "Luanxiang" "Luji" "Luling" "Luming" "Lun" "Luodong" "Lü'ao" "Lüchang" "Lüduan" "Lüjing" 
+			"Lüqian" "Lüqiang" "Lürui" "Mao" "Maofang" "Maoguan" "Maojie" "Maojiong" "Maoqi" "Maosheng" "Maotai" "Maoxun" 
+			"Maozhi" "Mei" "Meidian" "Meilin" "Meixing" "Meixiu" "Meng" "Mengbu" "Menghong" "Mengkun" "Menglin" "Mengqi" 
+			"Mengren" "Menru" "Mi" "Mianxun" "Mianzhi" "Migong" "Min" "Ming" "Mingchuan" "Mingdao" "Mingde" "Mingjie" 
+			"Mingkun" "Mingli" "Minglong" "Mingqiu" "Mingren" "Mingru" "Mingxia" "Mingyang" "Mingzhang" "Mingzhao" "Mingzhen" "Mingzhi" 
+			"Mingzhu" "Minsun" "Minxue" "Mo" "Moyan" "Mude" "Muhan" "Munong" "Murun" "Naichen" "Naiqian" "Naishen" 
+			"Naishi" "Naizhao" "Naizhu" "Nan" "Nangui" "Nanjie" "Nanling" "Nanqiang" "Nansheng" "Nengding" "Nengge" "Nianqu" 
+			"Nianzu" "Ning" "Ningming" "Panzhu" "Pei" "Peichu" "Peifa" "Peifen" "Peilan" "Peilin" "Peiqiu" "Peiyou" 
+			"Peiyuan" "Peiyun" "Peizhang" "Peng" "Pengchong" "Pengfei" "Pengfen" "Pengxiang" "Pengyun" "Piji" "Pinchen" "Ping" 
+			"Pingqiu" "Pinsan" "Pu" "Puyun" "Qi" "Qian" "Qiang" "Qianji" "Qianyuan" "Qianzhen" "Qiaofang" "Qiaonian" 
+			"Qiaoshen" "Qibang" "Qibao" "Qiceng" "Qicheng" "Qidai" "Qie" "Qifan" "Qigang" "Qiguang" "Qihou" "Qihuang" 
+			"Qijun" "Qike" "Qilian" "Qilie" "Qin" "Qing" "Qing'a" "Qing'an" "Qingfeng" "Qinghao" "Qinghe" "Qingli" 
+			"Qinglin" "Qingshou" "Qingwei" "Qingxuan" "Qingyan" "Qingyuan" "Qingyun" "Qingzeng" "Qingzhao" "Qingzhu" "Qinhuang" "Qinli" 
+			"Qinming" "Qinmo" "Qiquan" "Qirui" "Qisan" "Qishan" "Qisheng" "Qitai" "Qiu" "Qiwen" "Qixiang" "Qixing" 
+			"Qixiong" "Qizai" "Qizeng" "Qizhong" "Qizhu" "Quan" "Quance" "Quansun" "Quchi" "Qun" "Ren" "Renchang" 
+			"Rengan" "Renhan" "Renjian" "Renjun" "Renmin" "Rennan" "Renqi" "Renqin" "Renquan" "Renrong" "Renxi" "Renyu" 
+			"Renyuan" "Renzhen" "Rihui" "Rikui" "Riqi" "Rishang" "Rixin" "Rong" "Rongchang" "Rongdai" "Rongdi" "Ronggan" 
+			"Ronghan" "Rongjing" "Ronglie" "Rongxun" "Rongzhong" "Ru" "Ruben" "Ruchou" "Rufang" "Rufeng" "Ruhan" "Rui" 
+			"Rui'an" "Ruifang" "Ruilin" "Ruiling" "Ruishi" "Ruixing" "Ruiyu" "Ruizhan" "Ruizheng" "Rujian" "Rulian" "Rulin" 
+			"Rumei" "Run" "Runnong" "Runtin" "Ruqi" "Ruqiao" "Ruquan" "Ruqun" "Rushao" "Ruxi" "Ruxiang" "Ruxin" 
+			"Ruxu" "Ruxun" "Ruyue" "Ruzhang" "Ruzhen" "㺭" "一本" "一经" "一蛟" "一鹏" "一鹤" "万军" 
+			"万坚" "万杰" "万鹏" "万龄" "三益" "上腾" "与先" "与坚" "与点" "与襄" "世临" "世亨" 
+			"世凯" "世和" "世希" "世教" "世昌" "世显" "世杰" "世泽" "世洙" "世渊" "世焘" "世琪" 
+			"世瑄" "世畸" "世芳" "世英" "世观" "世谟" "世豪" "世霖" "世鹏" "世𤥻" "业健" "业广" 
+			"业笏" "严" "严维" "中" "中正" "中骦" "为光" "为基" "为庸" "为霖" "主父" "之佐" 
+			"之敬" "之杰" "之桢" "之洞" "之玫" "之琯" "之符" "之簋" "之蕴" "之覃" "之选" "之钊" 
+			"之铭" "之锐" "之麟" "之鼐" "之龙" "书" "书勋" "于廷" "于磐" "于縯" "于道" "于锴" 
+			"云" "云华" "云卿" "云山" "云林" "云章" "云翰" "云翼" "云腾" "云超" "云辂" "云鹏" 
+			"云鹤" "五辰" "亦奇" "亿年" "仕勋" "仕富" "以华" "以同" "以增" "以淳" "以湉" "以瑺" 
+			"以竺" "以逢" "仪凤" "仲儒" "仲寅" "仲廉" "仲明" "仲衡" "仲言" "仲鱼" "伊" "伟" 
+			"伟俊" "伟民" "伟观" "伸" "似谷" "佐临" "佐周" "佑" "体仁" "体明" "体随" "作庸" 
+			"作校" "作梁" "作楫" "作献" "作谦" "信" "信善" "信民" "修" "修敏" "倬" "倬堂" 
+			"倬天" "偀" "允中" "允嘉" "允文" "允灌" "允登" "允耀" "元" "元亨" "元俊" "元修" 
+			"元勋" "元士" "元旷" "元普" "元树" "元桢" "元武" "元洪" "元瀛" "元燮" "元璋" "元璐" 
+			"元竹" "元赓" "元超" "元鼎" "兆奎" "兆梅" "兆棠" "兆槐" "兆澜" "兆熊" "兆熙" "兆禄" 
+			"兆霖" "兆鳌" "兆麒" "兆麟" "先䳲" "先临" "先云" "先圻" "先民" "兴" "兴东" "兴仁" 
+			"兴周" "兴泗" "兴礼" "兴贤" "兴阿" "养沉" "养源" "养赤" "再新" "则寿" "则川" "则廉" 
+			"则徐" "勋卿" "勋朝" "勖" "升" "升东" "升熙" "协中" "协南" "协赞" "卓才" "卓新" 
+			"占科" "印星" "又新" "又旦" "又栻" "又生" "友濂" "双" "双凤" "叔琳" "受中" "受谦" 
+			"受颐" "叙" "召南" "右曾" "右贤" "司铎" "同书" "同伦" "同奎" "同寿" "同德" "同新" 
+			"同礼" "向滋" "向芝" "向荣" "听余" "吴城" "呜珂" "周臣" "味书" "咏彤" "咸" "咸庆" 
+			"咸熙" "善" "善后" "善济" "善登" "善祥" "喜" "嗣桐" "嗣龄" "四光" "园" "图光" 
+			"图南" "圣俞" "圣时" "圣法" "在" "在升" "在贤" "坦" "垣" "墉" "增" "增濬" 
+			"增祜" "士伟" "士元" "士兰" "士发" "士奇" "士弘" "士恒" "士恺" "士梅" "士煐" "士琇" 
+			"士璘" "士璠" "士瓒" "士登" "士竑" "士第" "士箕" "士英" "士谷" "士贵" "士达" "士选" 
+			"士鹏" "壮" "壮国" "声扬" "声洋" "天保" "天健" "天奎" "天枢" "天柱" "天民" "天翼" 
+			"天锡" "天馥" "天麟" "太吉" "太昌" "奕光" "子俊" "子厚" "子坤" "子明" "子椿" "子焕" 
+			"子玉" "子琪" "子翼" "子超" "子钊" "子龄" "孙遹" "孝义" "孝先" "孝同" "孝濬" "学健" 
+			"学吟" "学宽" "学殖" "学瀛" "学献" "学良" "学锦" "宇" "守中" "守仁" "守方" "守正" 
+			"守维" "守钢" "宗伊" "宗南" "宗向" "宗吕" "宗周" "宗奇" "宗彦" "宗文" "宗标" "宗棠" 
+			"宗武" "宗濬" "宗熙" "宗礼" "宗舜" "宗蕃" "宗郇" "宗鼎" "宜亨" "宜年" "宜琪" "宜经" 
+			"宣化" "宣琅" "宪孔" "宪曾" "宪鼎" "宿藻" "寅" "寅恭" "寅清" "寿" "寿国" "寿堃" 
+			"寿昌" "寿桐" "寿清" "寿祺" "寿鹤" "寿麟" "尊袆" "尊贤" "少侠" "少鼎" "尚伦" "尚光" 
+			"尚忠" "尚辅" "尚辙" "尚钦" "尚𣪣" "尧燊" "尧章" "尧都" "展" "山" "岳生" "岳耀" 
+			"嵩保" "嵩庆" "嵩生" "嵩龄" "州彦" "州玺" "巽占" "师喜" "希侨" "希周" "希孟" "希平" 
+			"希湜" "希濂" "希程" "希贤" "希陶" "庄" "序东" "应乾" "应召" "应奎" "应奚" "应寿" 
+			"应晋" "应杓" "应济" "应科" "应紫" "应辰" "应龙" "庭燝" "延中" "延仕" "延初" "延寿" 
+			"延年" "延标" "延真" "延福" "延秩" "延邵" "延闿" "廷" "廷传" "廷俊" "廷冕" "廷弼" 
+			"廷杰" "廷枚" "廷栋" "廷槐" "廷樟" "廷珍" "廷瑞" "廷璋" "廷璧" "廷祯" "廷纶" "廷芳" 
+			"廷选" "廷金" "廷飏" "式" "式坊" "式文" "引祚" "彤光" "彤程" "彦佳" "彰英" "征" 
+			"征泰" "徒洛" "循纶" "心垣" "心树" "志卓" "志和" "志文" "志昂" "志模" "志沂" "志灏" 
+			"志烜" "志禧" "志纪" "志贤" "志超" "志轩" "志达" "志龙" "忠诒" "忠鎮" "思一" "思专" 
+			"思廉" "思相" "思诏" "思诰" "思赞" "思辑" "思镗" "恕" "悌" "惟俊" "愃" "愈" 
+			"慎" "慎庄" "慎贤" "慎阶" "我庸" "所抱" "扆" "执𫄸" "指南" "振亚" "振先" "振光" 
+			"振华" "振南" "振嗣" "振基" "振声" "振奇" "振宛" "振常" "振强" "振武" "振洛" "振清" 
+			"振瀛" "振祥" "振纲" "振邦" "振霄" "振鞍" "振鹏" "振鹭" "挺斌" "挺芳" "撞" "政" 
+			"政举" "文" "文亚" "文仪" "文伟" "文凯" "文劭" "文宝" "文山" "文干" "文彦" "文彬" 
+			"文旦" "文毅" "文江" "文泂" "文波" "文海" "文涛" "文涟" "文清" "文渊" "文炳" "文烜" 
+			"文焕" "文燮" "文玕" "文琦" "文璇" "文璋" "文生" "文田" "文禾" "文藻" "文鉴" "文钦" 
+			"文麟" "新益" "施" "旭" "时亨" "时升" "时泰" "时简" "旺龄" "昇" "易" "星" 
+			"星映" "星煌" "映丹" "昭" "昭仁" "昭林" "昭镜" "显" "显尚" "显忠" "显成" "显曾" 
+			"显瓒" "显簧" "晓岚" "暄阳" "曜南" "曦" "曰健" "曰庠" "曰椿" "曰濂" "有年" "有略" 
+			"有麟" "望重" "松" "松年" "枝长" "枢" "柱朝" "栅" "树人" "树升" "树南" "树声" 
+			"树宾" "树屏" "树德" "树忠" "树成" "树桢" "树械" "树椿" "树禾" "桐" "桐荫" "桢" 
+			"梓罄" "棠" "森" "森五" "欣" "欲可" "正" "正仪" "正圜" "正学" "正斯" "正模" 
+			"正谊" "正锡" "正韬" "正黼" "武" "武军" "毅" "毅一" "毅安" "毓光" "毓桂" "毓泗" 
+			"毓璋" "毓英" "毓贞" "毓馨" "永年" "永廉" "永昌" "永治" "永清" "永相" "永芳" "永贞" 
+			"沂" "沄" "沙敦" "沺" "治" "治平" "治歧" "治铨" "泰" "泰征" "泰祥" "泰福" 
+			"泰聚" "泰钧" "泳尧" "泽东" "泽厚" "泽年" "泽生" "泽甫" "泽霈" "洒" "洵" "涛" 
+			"涛观" "淑璋" "淑问" "渔" "渫" "湘" "湘甲" "湛田" "湛逢" "源" "源一" "源兖" 
+			"源基" "源泉" "源清" "源绪" "溯昉" "滋树" "漪秀" "潆之" "澍" "澍锺" "濬" "濬祥" 
+			"瀛" "瀛元" "瀛涛" "瀛滨" "炎" "炎律" "烜" "烝髦" "焘" "煜" "煜全" "煜麟" 
+			"照" "熊梦" "熙" "熙仁" "熙元" "熙岳" "熙恺" "熙敏" "熙朝" "熙祯" "燮湘" "献图" 
+			"献祥" "猷宜" "玄冲" "玄琚" "玄览" "玄龄" "玉堂" "玉如" "玉珂" "玉相" "玉铉" "玉阶" 
+			"玉麟" "王桢" "玮" "玺" "珅" "珍" "珍吾" "珍瑞" "琠" "瑛" "瑶" "璋" 
+			"璍" "璹" "瓒" "生之" "生泽" "甡孙" "用威" "用钦" "用霖" "畇善" "盛" "盛元" 
+			"盛典" "盛和" "盛均" "盛栋" "相" "相佑" "真如" "石麟" "祖修" "祖兴" "祖向" "祖培" 
+			"祖德" "祖恩" "祖懋" "祖烈" "祖焕" "祖申" "祖翼" "祖良" "祖衔" "祖调" "祖谋" "祖述" 
+			"祚昌" "祥" "祥熊" "祥麟" "祯祥" "禹旬" "禹祥" "秀" "秀棠" "秀毓" "种之" "章志" 
+			"章杰" "章粲" "筠" "粤" "紫佐" "纬" "绍" "绍仪" "绍周" "绍型" "绍基" "绍廉" 
+			"绍成" "绍文" "绍曾" "绍杰" "绍白" "绍祁" "绍祖" "绍秋" "绍芳" "绣" "绳武" "绳焘" 
+			"维" "维乔" "维周" "维域" "维岑" "维岳" "维干" "维栋" "维汉" "维烈" "维礼" "维禧" 
+			"维第" "维经" "维翰" "维藩" "维钰" "维鼎" "绶章" "缵" "翊" "翊清" "翌岐" "翔" 
+			"翔林" "翔藻" "耀光" "耀年" "耀枢" "耀武" "聿修" "聿炳" "肇基" "肇宏" "肇新" "肇昌" 
+			"肇楠" "肇继" "肇铨" "肇锡" "肇骏" "育德" "育杰" "育民" "胜儒" "胤嘉" "胤麟" "自弘" 
+			"自迷" "至喜" "致安" "致谔" "致远" "致靖" "舆" "舒翘" "舒萼" "舜荫" "舟" "芝" 
+			"芝云" "芝瑞" "芝祥" "苏" "若堃" "若梧" "若琛" "英" "英先" "英才" "荪" "荫" 
+			"荫兰" "荫荣" "蔚仁" "蔚文" "蔚林" "蔚英" "蕴琛" "藻" "虞冑" "虞衡" "行中" "行旭" 
+			"衍庆" "衍桐" "衍熙" "衍鎏" "衍騋" "衷寒" "衷玠" "裔振" "裕杰" "言" "言綍" "言蔼" 
+			"誉生" "誉臻" "训" "训成" "训承" "训昶" "训诰" "诒" "诒春" "诒栋" "诒瀛" "象璜" 
+			"象谦" "象雍" "象鼎" "豫修" "豸" "贞" "贞中" "贞侯" "贤桢" "资生" "赞" "赞清" 
+			"赞育" "轸中" "辕胤" "迎芳" "运东" "运启" "运开" "运扬" "运斌" "运新" "远勤" "远灏" 
+			"远绶" "远缮" "远驹" "述孔" "述礼" "追骐" "适" "选" "选普" "逍鹏" "逐" "逸常" 
+			"逸鲲" "遂生" "遇奇" "遥" "遹昭" "郁华" "郁文" "郁芬" "醒狮" "重" "重威" "重寅" 
+			"重智" "重熙" "鋆" "鎮南" "钊" "钟玫" "钟简" "钟豫" "钺" "铁" "铁吾" "铁铸" 
+			"铄" "铉" "铡陕" "铣" "铴钧" "铸" "铸军" "锡" "锡光" "锡古" "锡圭" "锡庚" 
+			"锡恩" "锡焘" "锡纶" "锡蕃" "锡金" "锡霖" "锡鸿" "锺俊" "锺恂" "锺洛" "锺澍" "锺美" 
+			"锺良" "镇" "镇国" "镇瀛" "镛" "长佑" "长信" "长庆" "长民" "阳山" "阳焯" "阳瞳" 
+			"阳衔" "阳鼎" "阳鼐" "陞额" "隐韬" "雁南" "雄" "雄夫" "雄飞" "雅" "雍" "雨公" 
+			"雨田" "雯旷" "震" "震初" "震彝" "震远" "韫山" "韬" "音鸿" "预" "预麟" "颖" 
+			"颙" "饧球" "馀庆" "首标" "馨" "骕" "骧" "𤨄文" 
+	}
+}
+ROM = {
+	male = {
+		names = {
+			"Adrián" "Alexandru" "Andrei" "Anton" "Artur" "Atanasie" "Bogdan" "Carol" "Cezar" "Constantin" "Constin" 
+			"Coriolan" "Cornel" "Cosmin" "Daniel" "Dumitru" "Emanuel" "Emilian" "Eremia" "Eugen" "Ferdinand" "Filimon" "Flaviu" 
+			"Florea" "Gheorghe" "Grigore" "Henric" "Horatiu" "Iacob" "Ilie" "Ioan" "Ion" "Ion Emanuel" "Iosif" "Iulian" 
+			"Iuliu" "Laurentiu" "Leontin" "Luca" "Lucian" "Mihai" "Mircea" "Nicolae" "Octav" "Ovidiu" "Petru" "Procop" 
+			"Radu" "Scarlat" "Sergiu" "Silviu" "Simion" "Stefan" "Tarquiniu" "Teodor" "Tita" "Toma" "Traian" "Ulise" 
+			"Valeriu" "Vasile" "Victor" "Vintila" "Virgil" "Vlad" 
+		}
+	}
+	female = {
+		names = {
+			"Adela" "Ana" "Constanta" "Daria" "Dora" "Ecaterina" "Elena" "Elisa" "Elisabeta" "Eugenia" "Glicheria" 
+			"Iulia" "Iuliana" "Lucretia" "Maria" "Maritica" 
+		}
+	}
+	surnames = {
+			"Asachi" "Bașotă" "Botez-Forăscu" "Bușilă" "Callimachi" "Cantemir" "Caradja" "Catacazi" "Conachi" "Dinotto-Gusti" "Dragos" 
+			"Gane" "Ghica" "Greceanu" "Grădişteanu" "Hasdeu" "Hurmuzachi" "Ionita" "Kogalniceanu" "Margărit" "Miclescu" "Mocioni" "Moruzi" 
+			"Murgulet" "Onciul" "Racovita" "Russo" "Râșcanu" "Sion" "Sturdza" "Vacarescu" "Volcinschi" "Yarka" "de Hohenzollern" "de Reuss-Mirza" 
+	}
+}
+SAU = {
+	male = {
+		names = {
+			"Abraham" "Absalom" "Adam" "Albert" "Alexander" "Anthony" "Booker" "Caesar" "Calvin" "Cassius" "Charles" 
+			"Christian" "Cyrus" "Daniel" "Earl" "Edwin" "Elias" "Elijah" "Esau" "Eugène" "Frederick" "Garland" "George" 
+			"Gilbert" "Gordon" "Harmon" "Henry" "Homer" "Horace" "Isaac" "James" "Jeremiah" "Jermain" "John" "Joshua" 
+			"Julian" "Langston" "Lewis" "Léonard" "Marcus" "Martin" "Michael" "Milton" "Moses" "Nicholas" "Norris" "Octavius" 
+			"Ossian" "Perry" "Philip" "Pompey" "Raymond" "Robert" "Rodolphe" "Samuel" "Scott" "Seth" "Shadrach" "Silas" 
+			"Solomon" "Stephen" "Thomas" "Ulysses" "William" "Wyatt" "Zedekiah" 
+		}
+	}
+	female = {
+		names = {
+			"Adeline" "Adella" "Alice" "Anna" "Araminta" "Bertha" "Bettiola" "Callie" "Caroline" "Celia" "Charlotte" 
+			"Christine" "Clara" "Coralie" "Daisy" "Elizabeth" "Ella" "Florence" "Florida" "Guilly" "Harriet" "Helen" "Henrietta" 
+			"Hester" "Ida" "Irene" "Jane" "Janie" "Josephine" "Juno" "Katherine" "Lena" "Lucy" "Mabel" "Margaretta" 
+			"Maritcha" "Martha" "Mary" "Melnea" "Musette" "Myra" "Naomi" "Oceanna" "Octavia" "Redoshi" "Rose" "Ruth" 
+			"Sadie" "Sarah" "Susan" "Verina" "Victoria" "Virginia" "Winney" 
+		}
+	}
+	surnames = {
+			"al-Baabbad" "al-Basharaheil" "al-Bashaufar" "al-Hijazi" "al-Najdi" "al-Tarmum" "ibm Kamil" "ibn Abd Allah" "ibn Abd al-Qadir" "ibn Abu Bakr" "ibn Ahmad" 
+			"ibn Ali" "ibn Fuad" "ibn Ghalib" "ibn Halil" "ibn Hasan" "ibn Hisham" "ibn Ishaq" "ibn Ja’far" "ibn Khalid" "ibn Muammar" "ibn Muhammad" "ibn Mustafa" 
+			"ibn Salih" "ibn Salim" "ibn Umar" "ibn Uthman" "ibn Yusuf" 
+	}
+}
+SER = {
+	male = {
+		names = {
+			"Alaksandar" "Arsenije" "Blagoje" "Bozidar" "Branko" "Danilo" "Dejan" "Dimitrije" "Dragan" "Dragisa" "Dragoljub" 
+			"Dragutin" "Draza" "Dusan" "Gavrilo" "Goran" "Ilija" "Janko" "Jevrem" "Jovan" "Koca" "Konstantin" "Krsto" 
+			"Ljubisa" "Lázár" "Maksim" "Mihailo" "Milan" "Miliutin" "Milivoje" "Milojko" "Miloš" "Miodrag" "Mirko" "Miroslav" 
+			"Momcilo" "Nebojsa" "Nikola" "Pantelija" "Pavle" "Peko" "Petar" "Radomir" "Ratko" "Sava" "Slavomir" "Slobodan" 
+			"Stepan" "Stojan" "Svetomir" "Vaselien" "Veljko" "Vladimir" "Vojislav" "Zivojin" "Zivota" "Zoran" "Zvezdan" "Đorđije" 
+		}
+	}
+	female = {
+		names = {
+			"Alexandra" "Anka" "Darinka" "Draga" "Jekaterina" "Jelena" "Katarina" "Maria" "Milena" "Milica" "Natalia" 
+			"Radojka" "Ruza" "Simeona" "Stamena" "Stojna" "Tomanija" 
+		}
+	}
+	surnames = {
+			"Adzic" "Arandelovic" "Avakumović" "Belimarkovic" "Blaznacac" "Bojovic" "Bozanovic" "Bozinovic" "Brankovic" "Cenić" "Crnobarac" 
+			"Damjanic" "Dapcevic" "Dragutinovic" "Grujic" "Hadzilic" "Horvatovic" "Hranislav" "Isakovic" "Jankovic" "Jokic" "Jovanovic" "Kadijevic" 
+			"Karađorđević" "Kundak" "Lazarević" "Lesjanin" "Ljubicic" "Magazinović" "Maric" "Maricic" "Marinović" "Marković" "Mihailović" "Miloradovic" 
+			"Milutinović" "Misic" "Murat" "Nad" "Nastasijević" "Nedeljković" "Nedic" "Nikolić" "Novak" "Ojdanic" "Panic" "Paskas" 
+			"Pavkovic" "Pavlovič" "Pesic" "Petrović" "Pećanac" "Piroćanac" "Popovic" "Putnik" "Radivojević" "Radulovic" "Rajić" "Raonić" 
+			"Rasic" "Sijan" "Simovic" "Sokolovic" "Srećković" "Stepanovic" "Teodorović" "Vasiljevic" "Veličković" "Veric" "Vidak" "Vojvodic" 
+			"Vukotic" "Zivkovic" "Đorđević" 
+	}
+}
+SOV = {
+	male = {
+		names = {
+			"Afanasiy" "Aleksandr" "Alexei" "Andrei" "Anton" "Arkady" "Aron" "Boris" "Dmitry" "Fyodor" "Gavriil" 
+			"Gennady" "Gerasim" "German" "Giorgi" "Goratsy" "Grigoriy" "Igor" "Ilyas" "Innokentiy" "Iosif" "Ippolit" "Irakly" 
+			"Ivan" "Kirill" "Klementiy" "Konstantin" "Lavr" "Leonid" "Lev" "Matvei" "Maxim" "Mikhail" "Mitrofan" "Nikita" 
+			"Nikolai" "Oleg" "Panteleimon" "Pavel" "Platon" "Prokopiy" "Pyotr" "Roman" "Semyon" "Serafim" "Sergei" "Stepan" 
+			"Tikhon" "Timofei" "Trofim" "Valerian" "Valery" "Vasily" "Veniamin" "Viktor" "Vilgelm" "Vladimir" "Vladislav" "Vsevolod" 
+			"Yakov" "Yefim" "Yegor" "Yevgeny" "Yulian" "Yuri" 
+		}
+	}
+	female = {
+		names = {
+			"Aleksandra" "Anastasiya" "Anna" "Antonina" "Apollinaria" "Avdotia" "Avdotya" "Daria" "Elena" "Elizabeta" "Evdokia" 
+			"Evgenia" "Evlalia" "Galina" "Irina" "Khrystyna" "Kira" "Klavdiya" "Lydia" "Lyobov" "Lyudmila" "Maria" "Natalya" 
+			"Olga" "Olimpia" "Sofia" "Tatiana" "Valeriya" "Varvara" "Vera" "Xenia" "Yekaterina" "Yelena" "Yevgeniya" "Yulia" 
+			"Yuliana" "Zinaida" 
+		}
+	}
+	surnames = {
+			"Akhmerov" "Alekseyev" "Alekseyevskiy" "Alexseyev" "Andreyev" "Andronnikov" "Antonov" "Arbuzov" "Argeyev" "Arkhipov" "Arosev" 
+			"Arvatov" "Astrov" "Azarov" "Babin" "Babynin" "Badanov" "Barinov" "Baryshnikov" "Batmanov" "Bekleshov" "Belov" "Bludov" 
+			"Bogdanov" "Boldov" "Bolkhovitinov" "Bondarev" "Borodacheov" "Brilliantov" "Brusilov" "Budyonny" "Bukin" "Bulatov" "Bykov" "Bykovsky" 
+			"Chaplygin" "Chernavin" "Chibisov" "Chutskayev" "Dagaev" "Danilov" "Davidov" "Demin" "Denikin" "Denisov" "Diakonov" "Doroshev" 
+			"Dragomirov" "Elizarov" "Eremenko" "Erismann" "Filatov" "Filippov" "Flug" "Fokeyev" "Fokin" "Fortunatov" "Frolov" "Galyn" 
+			"Gantvarg" "Gavrilov" "Gendelman" "Glukovskiy" "Golovin" "Goncharov" "Gorodetsky" "Gorshkov" "Govorov" "Grishin" "Groman" "Gurevich" 
+			"Gurko" "Ignatov" "Ilyasov" "Ilyin" "Ioffe" "Ivanov" "Ivin" "Kabakov" "Kachinskiy" "Kanin" "Kasherininov" "Kasso" 
+			"Khodotov" "Kholodov" "Kiseleov" "Kobiakov" "Kokorin" "Kokushkin" "Kolchak" "Kolesnikov" "Kolomenkin" "Kondratenkov" "Kondratiev" "Konev" 
+			"Konstantinov" "Kornilov" "Korotkov" "Korshunov" "Kotelnikov" "Kotov" "Kozhevnikov" "Kozlov" "Krivoscheokov" "Krol" "Kuropatkin" "Kutepov" 
+			"Kutler" "Kutuzov" "Kuvatov" "Kuznetsov" "Larin" "Lash" "Lavrov" "Lazarev" "Leandrov" "Lebedev" "Lechitsky" "Lemeshev" 
+			"Leontiev" "Leontovitch" "Leontyev" "Lepyokhin" "Lesenko" "Lesgaft" "Lesh" "Linevich" "Logachev" "Lotoshnikov" "Lukyanov" "Makarov" 
+			"Maklakov" "Maltsev" "Malyutin" "Mamonov" "Manatov" "Markov" "Marov" "Martynov" "Maryutin" "Maslov" "Matushkin" "Medov" 
+			"Melnitsky" "Menshikov" "Merkulov" "Meshcheryakov" "Miakutin" "Minin" "Mishchenko" "Nabatov" "Nabokov" "Nakhimov" "Naumenko" "Nearonov" 
+			"Nebogatov" "Neklepayev" "Nemtinov" "Nepenin" "Neruchev" "Nesterov" "Nikolaevich" "Nishchenkov" "Nogin" "Novgorodtsev" "Okhtin" "Olkhin" 
+			"Onipko" "Osinsky" "Osintsev" "Ostrovsky" "Ovcharenko" "Ozemblovskiy" "Ozeretskovsky" "Pakhomov" "Panchurin" "Panin" "Parol" "Pashin" 
+			"Pavlov" "Petrov" "Pishvanov" "Pokrovskiy" "Polivanov" "Polyakov" "Popov" "Popovich" "Pozern" "Putyatin" "Pyanykh" "Rakov" 
+			"Rastopchin" "Riabov" "Rodichev" "Rokassovsky" "Romanenko" "Romm" "Rozhestvensky" "Rudnev" "Rusanov" "Ryvkin" "Sablin" "Safonov" 
+			"Sakharov" "Salostin" "Samsonov" "Sapronov" "Sereda" "Seslavin" "Shesterikov" "Shishkov" "Shkilev" "Shkorbatov" "Shleifer" "Shubin" 
+			"Shuvalov" "Shuvayev" "Sipyagin" "Sitkovsky" "Sklifosovsky" "Skobelev" "Skrotsky" "Skrydlov" "Smagin" "Smidovich" "Smutny" "Sokolnikov" 
+			"Sokolov" "Sokovin" "Sorokin" "Spunde" "Sreznevsky" "Stepanov" "Stragorodsky" "Streltsov" "Strungs" "Stukov" "Sumarokov" "Sumgin" 
+			"Surkov" "Suvorov" "Svechnikov" "Sviatitskiy" "Tikhomirov" "Tiurikov" "Tolmachevskiy" "Tretyakov" "Troitsky" "Trutovskiy" "Turov" "Tyapkin" 
+			"Usharnov" "Utkin" "Vagzhanov" "Vakulovsky" "Valden" "Valentinov" "Vannovsky" "Varushkin" "Vasilchenko" "Villemson" "Viranovsky" "Vladimirov" 
+			"Vladykin" "Vlasov" "Volnov" "Volodin" "Voronkov" "Vorontsov" "Voroshilov" "Voskov" "Voyloshnikov" "Vysotskiy" "Yegorov" "Yermakov" 
+			"Yermoschenko" "Yevdokimov" "Yudenich" "Zakharov" "Zamotin" "Zateischikov" "Zatonskiy" "Zavoyko" "Zdobnov" "Zenzinov" "Zhitarev" "Zisman" 
+	}
+}
+SPR = {
+	male = {
+		names = {
+			"Agustín" "Alberto" "Alejandro" "Alfonso" "Antonio" "Antonio María" "Arsenio" "Augusto" "Baldomero" "Baltasar" "Benito" 
+			"Bernardino" "Bernardo" "Calixto" "Carlos" "Celestino" "Claudio" "Cristobal" "Diego" "Dionisio" "Dámaso" "Eduardo" "Emilio" 
+			"Estanislao" "Federico" "Felipe" "Fernando" "Francisco" "Francisco Javier" "Félix" "Gabino" "Gabriel" "Gaspar" "Genaro" "Gonzalo" 
+			"Ignacio" "Isidro" "Jacobo" "Jaime" "Joaquín" "Jorge" "José" "José Antonio" "José Manuel" "José María" "Juan" "Juan Bautista" 
+			"Julio" "Leopoldo" "Lorenzo" "Luis" "Manuel" "Marcelo" "Mariano" "Mateo" "Melchor" "Miguel" "Nicolás" "Pablo" 
+			"Pascual" "Pedro" "Rafael" "Raimundo" "Ramón" "Ricardo" "Santiago" "Sebastián" "Segismundo" "Valeriano" "Vicente" "Álvaro" 
+		}
+	}
+	female = {
+		names = {
+			"Adelaida" "Alejandrina" "Amalia" "Antonia" "Bonifacia" "Carlota" "Clotilde" "Concepción" "Dolores" "Emilia" "Enriqueta" 
+			"Eulalia" "Faustina" "Francisca" "Guillermina" "Herminia" "Isabella" "Joaquina" "Manuela" "Mariana" "Martina" "María" "Robustiana" 
+			"Rosa" "Sabina" "Teresa" 
+		}
+	}
+	surnames = {
+			"Acedo" "Acuña" "Aguirre" "Alcalá-Zamora" "Allendesalazar" "Alonso" "Arabolaza" "Aranda" "Aranzadi" "Argüelles-Meres" "Arrate" 
+			"Artola" "Asensio" "Aznar" "Barradas" "Belaunde" "Blanco" "Bonilla" "Botín" "Bugallal" "Cano" "Cervera" "Comamala" 
+			"Corsi" "Cuadrada" "Domínguez" "Díaz" "Eguiazábal" "Escoda" "Espartero" "Fajardo" "Fernández" "Franco" "Galatas" "García" 
+			"Gil" "González" "Grasset" "Heredia" "Hernández" "Herrera" "Hevia" "Izaguirre" "Landazabal" "Larrañaga" "Linares" "Lorenzana" 
+			"López" "Mandiola" "Maroto" "Martínez-Campos" "Maura" "Meléndez" "Mendizábal" "Menéndez" "Miaja" "Millán-Astray" "Mina" "Mola" 
+			"Moreira" "Muguerza" "Muguruza" "Muñoz" "Márquez" "Narváez" "Olaso" "Onsalo" "Ordóñez" "Ortega" "Otero" "Ozores" 
+			"Pagaza" "Pajarón" "Pattullo" "Pavía" "Pena" "Pérez" "Queipo de Llano" "Quintana" "Quirante" "Reparez" "Rodríguez" "Rojo" 
+			"Ruete" "Ruíz" "Samitier" "Sanjurjo" "Saprissa" "Serrano" "Silvestre" "Terradas" "Topete" "Torralba" "Tuduri" "Valdés" 
+			"Vallana" "Varela" "Vela" "Vilalta" "Villapol" "Villar" "Villota" "Vázquez" "Weyler" "Yagüe" "Zabala" "Zamora" 
+			"Álvarez" 
+	}
+}
+SWE = {
+	male = {
+		names = {
+			"Abraham" "Adolf" "Albert" "Albrecht" "Alexander" "Anders" "Andreas" "Anton" "Arnold" "Aron" "August" 
+			"Axel" "Axel Knut" "Baltzar" "Bengt" "Björn" "Bo" "Bror" "Carl" "Carl Adam" "Carl Axel" "Carl Edvard" "Carl Fredrik" 
+			"Carl Göran" "Charles" "Christofer" "Daniel" "David" "Didrik" "Edvard" "Elias" "Emanuel" "Emil" "Enar" "Eric" 
+			"Erik" "Erik Gustaf" "Erkers" "Esaias" "Fabian" "Frans" "Fredrik" "Fritz" "Gunnar" "Gustaf" "Gustaf Adam" "Gustaf Adolf" 
+			"Gustav" "Hans" "Henning" "Henrik" "Herman" "Håkan" "Isak" "Jakob" "Jan" "Jesper" "Johan" "Johan Fredrik" 
+			"Johannes" "Jon" "Jonas" "Jules" "Julius" "Jöns" "Karl" "Klas" "Knut" "Lars" "Leif" "Lorentz" 
+			"Ludvig" "Magnus" "Martin" "Mats" "Mattias" "Michael" "Mikael" "Mårten" "Niklas" "Nikolaus" "Nils" "Nils August" 
+			"Nils Samuel" "Ola" "Olaus" "Olof" "Oscar" "Otto" "Pehr" "Per" "Peter" "Petter" "Rudolf" "Samuel" 
+			"Simon" "Stefan" "Sten" "Svante" "Sven" "Theodor" "Thomas" "Ulf" "Verner" "Viktor" "Vilhelm" "Wilhelm" 
+			"Zacharias" 
+		}
+	}
+	female = {
+		names = {
+			"Agda" "Amalia" "Anna" "Augusta" "Bengta" "Birgitta" "Brita" "Britta" "Carolina" "Charlotta" "Christina" 
+			"Elna" "Emma" "Erika" "Eva" "Fenni" "Fredrika" "Gerda" "Greta" "Gustafva" "Hanna" "Helena" "Helga" 
+			"Ida" "Inga" "Ingrid" "Johanna" "Josefina" "Kajsa" "Karin" "Karna" "Karolina" "Kerstin" "Klara" "Kristina" 
+			"Louise" "Lovisa" "Maja" "Margaretha" "Maria" "Mathilda" "Matilda" "Sanna" "Sara" "Sofia" "Sofie" "Stina" 
+			"Ulrika" "Wilhelmina" 
+		}
+	}
+	surnames = {
+			"Abelin" "Abrahamsson" "Adlersparre" "Almquist" "Andersson" "Andreasson" "Arenius" "Arvidsson" "Axelsson" "Beckman" "Bengtsson" 
+			"Bennich" "Berg" "Berggren" "Berglund" "Bergman" "Bergstedt" "Bergström" "Bernardotte" "Billström" "Björck" "Björk" "Björkenstam" 
+			"Björnstjerna" "Blom" "Blomqvist" "Borg" "Brusewitz" "Carlberg" "Carlsson" "Casparsson" "Caspersson" "Cassel" "Christerson" "Croneborg" 
+			"Cronstedt" "Dahl" "Dahlberg" "Danielsson" "Dyrssen" "Ek" "Ekenman" "Eklund" "Ekman" "Eliasson" "Engström" "Eriksson" 
+			"Forsberg" "Fransson" "Fredriksson" "Fröman" "Fåhræus" "Gunnarsson" "Gustafsson" "Gustavsson" "Gyllenram" "Haeggman" "Hammar" "Hammarhjelm" 
+			"Hansson" "Hasselrot" "Hedlund" "Heijkenskjöld" "Hellström" "Henriksson" "Herlenius" "Hermansson" "Holm" "Holmberg" "Holmgren" "Håkansson" 
+			"Ingelman" "Isaksson" "Jakobsson" "Jansson" "Johansson" "Johnsson" "Jonasson" "Jons" "Jónsson" "Jönsson" "Karlsson" "Lagerberg" 
+			"Lagercrantz" "Lagerstråle" "Landgren" "Larsson" "Lilliehöök" "Lind" "Lindberg" "Lindberson" "Lindgren" "Lindman" "Lindqvist" "Lindström" 
+			"Lohmander" "Lundberg" "Lundell" "Lundgren" "Lundin" "Lundqvist" "Magnússon" "Malmsten" "Martinsson" "Mattsson" "Meyer" "Munthe" 
+			"Mårtensson" "Nilsson" "Nisser" "Nordenfelt" "Nordström" "Nyberg" "Nyström" "Olofsson" "Olsson" "Oltner" "Persson" "Petersson" 
+			"Petre" "Pettersson" "Peyron" "Rettig" "Ros" "Rosengren" "Rydin" "Ryding" "Sahlin" "Samuelsson" "Sandberg" "Selander" 
+			"Selggren" "Sjöberg" "Sparre" "Ström" "Stålhammar" "Sundberg" "Svensson" "Söderberg" "Taube" "Tersmeden" "Thorburn" "Thörnell" 
+			"Tiger" "Troilius" "Tulldahl" "Uggla" "Ulner" "Virgin" "Wadensten" "Wallin" "Westman" "Wærn" 
+	}
+}
+SWI = {
+	male = {
+		names = {
+			"Adolf" "Albert" "Alexander" "Alois" "Ambros" "Andreas" "Anton" "Augustus" "Benedicht" "Carl" "Carl-Friedrich" 
+			"Christian" "Christoph" "Constant" "Cäsar" "Damián" "Dominik" "Eduard" "Emil" "Ernst" "Ernst August" "Eugen" "Florian" 
+			"Franz" "Franz Xaver" "Friedrich" "Gabriel" "Gall" "Georg" "Gottfried" "Gottlieb" "Gustav" "Heinrich" "Hermann" "Imbert" 
+			"Jakob" "Jakob Christoph" "Johann" "Johann Baptist" "Johann Konrad" "Johann Peter" "Joseph" "Kajetan" "Kaspar" "Klemens" "Konrad" "Leo" 
+			"Ludwig" "Manfred" "Martin" "Moritz" "Nazar" "Nikolaus" "Oswald" "Otto" "Peter" "Philipp" "Placidus" "Rudolf" 
+			"Samuel" "Severin" "Silvan" "Stephan" "Theodor" "Ulrich" "Walter" "Wilhelm" "Wolfgang" "Xavier" 
+		}
+	}
+	female = {
+		names = {
+			"Anna" "Barbara" "Emilie" "Germaine" "Gertrud" "Henriette" "Isabelle" "Johanna" "Julie" "Lydia" "Maria" 
+			"Rosalie" 
+		}
+	}
+	surnames = {
+			"Addor" "Aeby" "Agodino" "Ambuel" "Ansermet" "Anthonioz" "Asperlin" "Auberjonois" "Aynard" "Baizelon" "Bal" 
+			"Balavoine" "Baud" "Beller" "Berlioz" "Berthoz" "Biôrd" "Blatter" "Blavignac" "Boissonnas" "Bornens" "Bornichet" "Brand" 
+			"Bret" "Buffat" "Burcârd" "Burdet" "Calliaz" "Catagnolaz" "Cattin" "Chappaz" "Chappuis" "Charvaz" "Chatagnat" "Chaudet" 
+			"Choisy" "Christen" "Clerc" "Cognac" "Colletaz" "Combaz" "Comtesse" "Corchier" "Curial" "Curtenaz" "Côrtecuisse" "Darier" 
+			"Decurninge" "Deletraz" "Demotz" "Denkinger" "Deruaz" "Desgrande" "Destraz" "Diémoz" "Dorz" "Duckert" "Ducroz" "Dufour" 
+			"Dunant" "Dupraz" "Eigler" "Elzingre" "Epelly" "Esquillan" "Fabri" "Ferrier" "Fogliardi" "Fornerod" "Fournier" "Franchet" 
+			"Fritz" "Fumaz" "Gachet" "Gaillard" "Gaydioz" "Gendre" "Genequand" "Girardin" "Goddet" "Godet" "Gonnet" "Gonod" 
+			"Goth" "Gotteland" "Grainez" "Guillot" "Guisan" "Guonoz" "Gustaz" "Gôchat" "Hirschgartner" "Hugonnin" "Jacottet" "Jacquier" 
+			"Jans" "Jaquet" "Jardinier" "Jeanjaquet" "Jolissaint" "Jordan" "Josseron" "Jost" "Journal" "Justiniani" "Keller" "Lacombe" 
+			"Laperiere" "Laplace" "Laravoire" "Lenoir" "Liotârd" "Lucas" "Lucendre" "Lépine" "Machard" "Maillet" "Martin" "Matossi" 
+			"Maystre" "Mermillod" "Messiez" "Metraz" "Michard" "Molaz" "Morand" "Morel" "Mortmard" "Moyriaz" "Mugnier" "Muller" 
+			"Mèrmelyôd" "Neyret" "Nicoud" "Ostervald" "Pagèt" "Parenthoux" "Pellet" "Pernod" "Pernoud" "Personnaz" "Pochon" "Poulin" 
+			"Quillot" "Ramuz" "Riond" "Rivollet" "Rochat" "Roehrich" "Roloz" "Ronjat" "Rosand" "Roten" "Ruchet" "Ruchonnet" 
+			"Ruffinen" "Sache" "Saillet" "Samoens" "Saunier" "Sermet" "Solâr" "Sonzhon" "Squilian" "Sursèx" "Taninge" "Tappolet" 
+			"Tasso" "Thomas" "Tissot" "Tronchin" "Truffier" "Vallette" "Vaucher" "Veinié" "Vincent" "Vionnet" "Vittoz" "Viviant" 
+			"Voisin" "Vulliet" 
+	}
+}
+TUR = {
+	male = {
+		names = {
+			"Abdulhamid" "Abdullah" "Abdulrahim" "Abdülkerim" "Ahmet" "Akif" "Ali" "Arif" "Bahaeddin" "Bekir" "Celaleddin" 
+			"Cemal" "Cevad" "Cevdet" "Daud" "Edhem" "Emin" "Enver" "Fahri" "Ferid" "Fevzi" "Fuat" "Hafiz" 
+			"Halil" "Halim" "Hamza" "Hasan" "Hayrullah" "Husrev" "Ibrahim" "Iskender" "Ismet" "Izzet" "Kamil" "Kazim" 
+			"Kemal" "Lutfi" "Mahmut" "Mehmet" "Mithat" "Muhtar" "Murat" "Musa" "Mustafa" "Namik" "Nazim" "Numan" 
+			"Nurettin" "Nuri" "Omar" "Osman" "Pertev" "Rauf" "Receb" "Refet" "Reshad" "Rifat" "Riza" "Sabaheddin" 
+			"Said" "Selim" "Shevket" "Shukru" "Suleyman" "Talat" "Tevfik" "Vahideddin" "Vefik" "Yunus" "Yusuf" "Ziya" 
+			"Ziyauddin" 
+		}
+	}
+	female = {
+		names = {
+			"Ayşe" "Emina" "Fatma" "Hatice" "Kap-Ipha" "Mihrengiz" "Nurefsun" "Sadika" "Saffet" "Samiye" "Seniye" 
+			"Zeliha" "Şefika" 
+		}
+	}
+	surnames = {
+			"Akbaş" "Bey" "Burhan" "Eczacibashi" "Engineri" "Erçman" "Hasagasi" "Koç" "Koşalay" "Manas" "Mulos" 
+			"Pasha" "Sabanci" "Taymur" "Yalaz" "Çakin" "Özal" 
+	}
+}
+USA = {
+	male = {
+		names = {
+			"Abraham" "Absalom" "Adam" "Albert" "Alexander" "Anthony" "Booker" "Caesar" "Calvin" "Cassius" "Charles" 
+			"Christian" "Cyrus" "Daniel" "Earl" "Edwin" "Elias" "Elijah" "Esau" "Eugène" "Frederick" "Garland" "George" 
+			"Gilbert" "Gordon" "Harmon" "Henry" "Homer" "Horace" "Isaac" "James" "Jeremiah" "Jermain" "John" "Joshua" 
+			"Julian" "Langston" "Lewis" "Léonard" "Marcus" "Martin" "Michael" "Milton" "Moses" "Nicholas" "Norris" "Octavius" 
+			"Ossian" "Perry" "Philip" "Pompey" "Raymond" "Robert" "Rodolphe" "Samuel" "Scott" "Seth" "Shadrach" "Silas" 
+			"Solomon" "Stephen" "Thomas" "Ulysses" "William" "Wyatt" "Zedekiah" 
+		}
+	}
+	female = {
+		names = {
+			"Adeline" "Adella" "Alice" "Anna" "Araminta" "Bertha" "Bettiola" "Callie" "Caroline" "Celia" "Charlotte" 
+			"Christine" "Clara" "Coralie" "Daisy" "Elizabeth" "Ella" "Florence" "Florida" "Guilly" "Harriet" "Helen" "Henrietta" 
+			"Hester" "Ida" "Irene" "Jane" "Janie" "Josephine" "Juno" "Katherine" "Lena" "Lucy" "Mabel" "Margaretta" 
+			"Maritcha" "Martha" "Mary" "Melnea" "Musette" "Myra" "Naomi" "Oceanna" "Octavia" "Redoshi" "Rose" "Ruth" 
+			"Sadie" "Sarah" "Susan" "Verina" "Victoria" "Virginia" "Winney" 
+		}
+	}
+	surnames = {
+			"Abbot" "Abercrombie" "Agassiz" "Akerman" "Aldrich" "Alger" "Allen" "Andrews" "Armstrong" "Arthur" "Atherton" 
+			"Ayres" "Baldwin" "Ballou" "Barker" "Barnum" "Beeman" "Belknap" "Bell" "Bennett" "Berger" "Bitgood" "Black" 
+			"Blaine" "Blair" "Blinn" "Blodgett" "Bogy" "Boyce" "Boyle" "Briggs" "Brinsmade" "Brodhead" "Brown" "Brushwiller" 
+			"Bryan" "Buchanan" "Buckingham " "Buford" "Burleigh" "Burling" "Burnside" "Butler" "Cambreleng" "Cameron" "Campbell" "Carpenter" 
+			"Carr" "Casey" "Cass" "Catlin" "Chamberlain" "Chandler" "Chetwood" "Childs" "Claflin" "Claggett" "Clark" "Clarkson" 
+			"Clay" "Cleveland" "Clevenger" "Cobb" "Coburn" "Coffey" "Coffinberry" "Colfax" "Conk" "Cook" "Cooper" "Corbin" 
+			"Cortelyou" "Cox" "Coyle" "Craig" "Crittenden" "Crocker" "Croman" "Crouch" "Culver" "Custer" "Dana" "Daniels" 
+			"Davies" "Dayton" "Depre" "Dewel" "Dodge" "Doolittle" "Dornblaser" "Doty" "Doubleday" "Douglas" "Draper" "Dumont" 
+			"Dunn" "Dussean" "Dyer" "Eaton" "Egan" "Elliott" "English" "Everett" "Ewing" "Fairbanks" "Fairchild" "Farnsworth" 
+			"Faxon" "Fesler" "Fess" "Fifield" "Fillmore" "Fiske" "Fitts" "Fletcher" "Floyd" "Foss" "Foster" "Fowler" 
+			"Fraser" "Frelinghuysen" "French" "Fry" "Fuller" "Garcelon" "Garfield" "Garrison" "Gibbs" "Gilbert" "Glascock" "Goldrick" 
+			"Goldsborough" "Gooding" "Goodwin" "Gould" "Granger" "Grannis" "Grant" "Greeley" "Green" "Griffin" "Grimes" "Grinstead" 
+			"Gurney" "Hackleman" "Hagaman" "Hall" "Halleck" "Hamblen" "Hammatt" "Hammer" "Hammerslough" "Hancock" "Hanna" "Harris" 
+			"Harrison" "Hawkins" "Hawley" "Hayes" "Hazeltine" "Heckman" "Heffernan" "Hendricks" "Herrick" "Hitchcock" "Hoag" "Hobart" 
+			"Hodgeman" "Holden" "Hollingsworth" "Hooker" "Huldy" "Humphreys" "Hunt" "Hunter" "Hurlbutt" "Hutling" "Ingalls" "Irion" 
+			"Isbell" "Jackson" "Jewell" "Johnson" "Jones" "Judkins" "Kane" "Kearny" "Kelley" "Kennon" "Kern" "Keyes" 
+			"Kiddoo" "Kilpatrick" "Kimball" "King" "Kinnard" "Kirk" "Kittredge" "Kneeland" "Knowlton" "Lacey" "Lane" "Lasaliere" 
+			"Leavitt" "Leggett" "Lightburn" "Lightner" "Littlejohn" "Livermore" "Lockwood" "Logan" "Long" "Loverin" "Lytle" "Macomber" 
+			"Mansfield" "Manson" "Marsh" "Martindale" "Mattingly" "McArthur" "McCall" "McClellan" "McClernand" "McIntosh" "McKeon" "McKinley" 
+			"McLaren" "McMahon" "McPherson" "Meacham" "Meade" "Meigs" "Meloon" "Meredith" "Merritt" "Miles" "Miller" "Morris" 
+			"Morton" "Murray" "Nagle" "Naglee" "Napire" "Negley" "Neill" "Newkirk" "Nickerson" "Niquette" "Norris" "Nowlin" 
+			"Noyes" "Nudd" "Nugen" "Ochiltree" "Oglesby" "Oglevee" "Olds" "Orme" "Osborn" "Owen" "Palmer" "Parker" 
+			"Parsons" "Payne" "Pearson" "Peck" "Pendleton" "Penhallow" "Pennypacker" "Pershing" "Peterson" "Pettengill" "Philbrick" "Phillips" 
+			"Pierce" "Pile" "Pingree" "Pomerene" "Porter" "Potter" "Prentiss" "Price" "Prince" "Prindle" "Quay" "Quinby" 
+			"Quiner" "Rafferty" "Raiser" "Ramsay" "Ransom" "Rawlins" "Reid" "Reynolds" "Rice" "Richardson" "Ricketts" "Ripley" 
+			"Rix" "Rosewater" "Ross" "Russell" "Sabin" "Sadler" "Sanborn" "Saxton" "Scammon" "Schenck" "Seaver" "Sedgwick" 
+			"Seitz" "Semple" "Sewall" "Seward" "Shackelford" "Shepard" "Shepley" "Sheridan" "Sherman" "Shields" "Shinn" "Sickles" 
+			"Sinclair" "Sissons" "Slocum" "Snodgrass" "Stanford" "Stanley" "Stannard" "Stanton" "Stevens" "Stevenson" "Stolworthy" "Sturgis" 
+			"Suddaby" "Sykes" "Tallmadge" "Tandy" "Taylor" "Thatcher" "Thompson" "Thorndike" "Thruston" "Tilden" "Todd" "Torbert" 
+			"Totten" "Troucey" "Truesdale" "Tubbs" "Turchin" "Turner" "Tuttle" "Tyndale" "Ullman" "Van Buren" "Vanderveer" "Vandever" 
+			"Viele" "Vincent" "Vogdes" "Vogel" "Wad" "Wadsworth" "Walker" "Wallace" "Walley" "Ward" "Washburn" "Weaver" 
+			"Webb" "Weber" "Webster" "Weed" "Wells" "Wenk" "West" "Wheaton" "Wheeler" "Whipple" "Whitcomb" "Whitman" 
+			"Whittlesey" "Wibird" "Willcox" "Wingate" "Winkler" "Wood" "Woodbridge" "Woodbury" "Woodward" "Young" "Zook" 
+	}
+}
+VEN = {
+	male = {
+		names = {
+			"Alejandro" "Andrés" "Antonio" "Blas" "Buenaventura" "Carlos" "Cipriano" "César" "Desiderio" "Eleazar" "Estanislao" 
+			"Eustoquio" "Eusébio" "Ezequiel" "Felipe" "Francisco" "Guillermo" "Hermógenes" "Isaías" "Joaquín" "José" "Juan Bautista" "Judas" 
+			"Julián" "Laureano" "Leocadio" "León" "Luciano" "Luis" "Manuel" "Mateo" "Matías" "Miguel" "Nicanor" "Nicolás" 
+			"Pedro" "Rafaël" "Raimundo" "Ramón" "Rufo" "Samuel" "Santos" "Sebastián" "Tadeo" "Tirso" "Tomáš" "Venancio" 
+			"Wenceslao" 
+		}
+	}
+	female = {
+		names = {
+			"Ana" "Barbarita" "Belén" "Carlota" "Clara" "Domina" "Encarnación" "Enriqueta" "Esperanza" "Estefanía" "Florina" 
+			"Isabela" "Jacinta" "Josefa" "Luisa" "Paula" "Ramona" "Rosa" "Teresa" "Viviana" "Zoila" 
+		}
+	}
+	surnames = {
+			"Acosta" "Aguado" "Alcántara" "Amparan" "Andrade" "Arismendi" "Arriaga" "Ayala" "Azzari" "Blanco" "Bonilla" 
+			"Briceño" "Bruzual" "Buroz" "Bustillos" "Báez" "Cardena" "Carrillo" "Casado" "Castro" "Colina" "Crespo" "Delgado" 
+			"Diaz" "Díez" "Escandón" "Escobar" "Esteves" "Falcón" "Fortoul" "Garbiras" "González" "Gual" "Guerra" "Guzmán" 
+			"Gómez" "Hernández" "Herrera" "Hurtado" "Ibarra" "Illas" "Iragorry" "Jerez" "Lameda" "Level" "Loreto" "López" 
+			"Macabeo" "Maldonado" "Marcadet" "Marcano" "Marrero" "Martinez" "Matos" "Mendoza" "Michelena" "Monagas" "Núñez" "Oriach" 
+			"Ortega" "Ortíz" "Orzúa" "Pachano" "Pacheco" "Palacio" "Paredes" "Parejo" "Paúl" "Perdomo" "Pino" "Pulgar" 
+			"Pulido" "Páez" "Pérez" "Quiepa" "Ramirez" "Rendón" "Rivas" "Rosales" "Rubín" "Salaverría" "Sosa" "Sotillo" 
+			"Soublette" "Tamayo" "Toro" "Tovar" "Urbaneja" "Urbina" "Velutini" "Vigas" "Villafañe" "Villegas" "Yepes" "Yánes" 
+			"Zabalta" "Zabarce" "Zamora" "Zarraga" "Zumeta" "de Contreras" "de Tovar" "de Villanueva" "de las Casas" 
+	}
+}

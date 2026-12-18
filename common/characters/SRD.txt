@@ -1,0 +1,7 @@
+characters = {
+	SRD_vittorio_emanuele = {
+		name = "Vittorio Emanuele III"
+		portraits = { civilian = { large = GFX_portrait_ITA_vittorio_emanuele_III } }
+		country_leader = { ideology = moderatism traits = { } expire = "1965.1.1.1" id = -1 }
+	}
+}

@@ -1,0 +1,218 @@
+characters = {
+	NEP_184550164 = {
+		name = Chandra_Shamsher_Devi
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_india_male_03
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	NEP_67108966 = {
+		name = Jang_Sob
+		portraits = {
+			army = {
+				large = GFX_portrait_india_generic_land_3
+				small = GFX_portrait_india_generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer infantry_officer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+		}
+	}
+	NEP_100670682 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Ranjur_Sob
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+			advisor = {
+				traits = { socialite_connections }
+				slot = political_advisor
+				idea_token = i_100670682
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Ranjur_Sob
+			portraits = {
+				civilian = {
+					small = GFX_idea_india_generic_operative_male_1
+				}
+			}
+			advisor = {
+				traits = { socialite_connections }
+				slot = political_advisor
+				idea_token = i_100670682
+				cost = 150
+			}
+		}
+	}
+	NEP_117446730 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Chandra_Shamsher_Neupane
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_117446730
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Chandra_Shamsher_Neupane
+			portraits = {
+				civilian = {
+					small = GFX_idea_india_generic_operative_male_4
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_117446730
+				cost = 150
+			}
+		}
+	}
+	NEP_134223892 = {
+		name = Chandra_Shamsher_Chautariya
+		portraits = {
+			army = {
+				large = GFX_portrait_india_generic_land_4
+				small = GFX_portrait_india_generic_land_4_small
+			}
+		}
+		corps_commander = {
+			traits = { harsh_leader organizer ranger }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	NEP_134224992 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Bhim_Shamsher_Basnyat
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Bhim_Shamsher_Basnyat
+			portraits = {
+				civilian = {
+					small = GFX_idea_india_generic_operative_male_5
+				}
+			}
+		}
+	}
+	NEP_150998630 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Bhim_Shamsher_Koirala
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Bhim_Shamsher_Koirala
+			portraits = {
+				civilian = {
+					small = GFX_idea_india_generic_operative_male_3
+				}
+			}
+		}
+	}
+	NEP_150998673 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Ranjur_Chautariya
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+			advisor = {
+				traits = { tenacious_negotiator }
+				slot = political_advisor
+				idea_token = i_150998673
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Ranjur_Chautariya
+			portraits = {
+				civilian = {
+					small = GFX_idea_india_generic_operative_male_2
+				}
+			}
+			advisor = {
+				traits = { tenacious_negotiator }
+				slot = political_advisor
+				idea_token = i_150998673
+				cost = 150
+			}
+		}
+	}
+	NEP_184552863 = {
+		name = Deva_Shamsher_Neupane
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_The_Raj_Army_Generic_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_184552863
+			cost = 150
+		}
+	}
+	NEP_234888445 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Bir_Shamsher_Acharya
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Bir_Shamsher_Acharya
+			portraits = {
+				civilian = {
+					small = GFX_idea_india_generic_operative_male_1
+				}
+			}
+		}
+	}
+}

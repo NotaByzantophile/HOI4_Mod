@@ -1,0 +1,41 @@
+state = {
+	id = 290
+	name = "STATE_290"
+	manpower = 4990830
+	resources = {
+		coal = 4
+		rubber = 1
+		steel = 17
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = ITA
+		victory_points = {
+			925 5
+		}
+		victory_points = {
+			967 2
+		}
+		victory_points = {
+			6926 3
+		}
+		victory_points = {
+			11861 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 1
+			967 = {
+				naval_base = 7
+			}
+		}
+		add_core_of = ITA
+	}
+
+	provinces = {
+		925 967 3885 6926 9879 11790 11861 
+	}
+}

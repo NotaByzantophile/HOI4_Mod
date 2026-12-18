@@ -1,0 +1,39 @@
+state = {
+	id = 348
+	name = "STATE_348"
+	manpower = 3141048
+	resources = {
+		chromium = 75
+		coal = 51
+		oil = 6
+		steel = 12
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = GRE
+		victory_points = {
+			3526 2
+		}
+		victory_points = {
+			3844 5
+		}
+		victory_points = {
+			9837 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 0
+			10163 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = GRE
+	}
+
+	provinces = {
+		841 895 936 966 3526 3844 3936 3980 9837 10163 11818 
+	}
+}

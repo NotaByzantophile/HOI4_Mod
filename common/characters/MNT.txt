@@ -1,0 +1,283 @@
+characters = {
+	MNT_100664659 = {
+		name = ecchi_Danilo_II_Petrovic_Njegos
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_16
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {  }
+		}
+	}
+	MNT_50331953 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Petar_Kundak
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_war_hero }
+				slot = political_advisor
+				idea_token = i_50331953
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Petar_Kundak
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+			advisor = {
+				traits = { great_war_hero }
+				slot = political_advisor
+				idea_token = i_50331953
+				cost = 150
+			}
+		}
+	}
+	MNT_83886337 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Radomir_KatiC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Radomir_KatiC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+		}
+	}
+	MNT_83889822 = {
+		name = Mihailo_Petrovic_Njegos
+		portraits = {
+			army = {
+				large = GFX_portrait_UKR_pavlo_shandruk
+				small = GFX_portrait_UKR_pavlo_shandruk_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer trait_cautious }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	MNT_100668043 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Vladimir_Lunjevica
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_100668043
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Vladimir_Lunjevica
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_100668043
+				cost = 150
+			}
+		}
+	}
+	MNT_117443054 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Nebojsa_AvakumoviC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_117443054
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Nebojsa_AvakumoviC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_117443054
+				cost = 150
+			}
+		}
+	}
+	MNT_117444864 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Jevrem_Novak
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Jevrem_Novak
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+		}
+	}
+	MNT_134224730 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Branko_RadivojeviC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Branko_RadivojeviC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+		}
+	}
+	MNT_150999546 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Maksim_MarkoviC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { grand_fleet_proponent }
+				slot = political_advisor
+				idea_token = i_150999546
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Maksim_MarkoviC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+			advisor = {
+				traits = { grand_fleet_proponent }
+				slot = political_advisor
+				idea_token = i_150999546
+				cost = 150
+			}
+		}
+	}
+	MNT_167777719 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Milojko_PavloviC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_167777719
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Milojko_PavloviC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_167777719
+				cost = 150
+			}
+		}
+	}
+	MNT_167778787 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Ratko_Jankovic
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_war_hero }
+				slot = political_advisor
+				idea_token = i_167778787
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Ratko_Jankovic
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_13
+				}
+			}
+			advisor = {
+				traits = { great_war_hero }
+				slot = political_advisor
+				idea_token = i_167778787
+				cost = 150
+			}
+		}
+	}
+}

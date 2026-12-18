@@ -1,0 +1,39 @@
+state = {
+	id = 615
+	name = "STATE_615"
+	manpower = 321217
+	resources = {
+		steel = 2
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = PRE
+		victory_points = {
+			265 2
+		}
+		victory_points = {
+			3194 1
+		}
+		victory_points = {
+			6342 2
+		}
+		victory_points = {
+			9262 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			9262 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = PRE
+	}
+
+	provinces = {
+		265 3194 3255 3296 3319 3525 6222 6322 6342 9262 11246 11358 
+	}
+}

@@ -1,0 +1,33 @@
+state = {
+	id = 180
+	name = "STATE_180"
+	manpower = 6366847
+	resources = {
+		oil = 3
+		rubber = 3
+		steel = 83
+	}
+
+	state_category = vic3_industrial_20
+
+	history = {
+		owner = ENG
+		victory_points = {
+			2077 7
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 5
+			arms_factory = 2
+			dockyard = 2
+			2077 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = ENG
+	}
+
+	provinces = {
+		2077 
+	}
+}

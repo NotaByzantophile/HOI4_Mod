@@ -1,0 +1,34 @@
+state = {
+	id = 207
+	name = "STATE_207"
+	manpower = 8078862
+	resources = {
+		coal = 60
+		oil = 51
+		rubber = 11
+		steel = 51
+	}
+
+	state_category = vic3_industrial_20
+
+	history = {
+		owner = COL
+		victory_points = {
+			10747 20
+		}
+		victory_points = {
+			10790 4
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 5
+			arms_factory = 2
+			air_base = 6
+		}
+		add_core_of = COL
+	}
+
+	provinces = {
+		7993 10747 10790 
+	}
+}

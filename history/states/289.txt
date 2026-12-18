@@ -1,0 +1,37 @@
+state = {
+	id = 289
+	name = "STATE_289"
+	manpower = 5620278
+	resources = {
+		oil = 41
+		steel = 4
+	}
+
+	state_category = vic3_industrial_20
+
+	history = {
+		owner = TUR
+		victory_points = {
+			2016 5
+		}
+		victory_points = {
+			8084 3
+		}
+		victory_points = {
+			10827 4
+		}
+		victory_points = {
+			12744 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 6
+			arms_factory = 0
+		}
+		add_core_of = TUR
+	}
+
+	provinces = {
+		2016 8084 10827 10851 12744 
+	}
+}

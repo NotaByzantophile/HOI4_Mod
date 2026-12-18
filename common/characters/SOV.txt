@@ -1,0 +1,951 @@
+characters = {
+	SOV_117446940 = {
+		name = Georgi_Pidakov
+		portraits = {
+			civilian = {
+				large = GFX_portrait_BLR_radaslau_astrouski
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = {  }
+		}
+	}
+	SOV_16777515 = {
+		name = ecchi_leonid_llyich_ecchi_Brezhnev
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_13
+				small = GFX_portrait_europe_generic_land_13_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer war_hero }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			traits = { naval_aviation_pioneer }
+			slot = political_advisor
+			idea_token = i_16777515
+			cost = 150
+		}
+	}
+	SOV_50331851 = {
+		name = Yefim_de_Seversky
+		portraits = {
+			civilian = {
+				small = GFX_portrait_GEO_george_bagration_mukhrani_small
+			}
+		}
+	}
+	SOV_50332837 = {
+		name = Alexander_Kerensky
+		portraits = {
+			civilian = {
+				small = GFX_idea_alexander_kerensky
+			}
+		}
+		advisor = {
+			traits = { backroom_windbag }
+			slot = political_advisor
+			idea_token = i_50332837
+			cost = 150
+		}
+	}
+	SOV_50334273 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Step Back" } }
+			name = Viktor_Chernov
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SOV_generic_marine_infantry
+				}
+			}
+			advisor = {
+				traits = { propaganda_expert }
+				slot = political_advisor
+				idea_token = i_50334273
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Step Back" }
+			name = Viktor_Chernov
+			portraits = {
+				civilian = {
+					small = GFX_idea_LIT_zigmas_angarietis
+				}
+			}
+			advisor = {
+				traits = { propaganda_expert }
+				slot = political_advisor
+				idea_token = i_50334273
+				cost = 150
+			}
+		}
+	}
+	SOV_50334891 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Vsevolod_Smutny
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SOV_generic_marine_infantry
+				}
+			}
+			advisor = {
+				traits = { socialite_connections }
+				slot = political_advisor
+				idea_token = i_50334891
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Vsevolod_Smutny
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+			advisor = {
+				traits = { socialite_connections }
+				slot = political_advisor
+				idea_token = i_50334891
+				cost = 150
+			}
+		}
+	}
+	SOV_50335293 = {
+		name = Mikhail_Alexseyev
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_juho_heiskanen
+				small = GFX_portrait_FIN_juho_heiskanen_small
+			}
+			civilian = {
+			}
+		}
+		field_marshal = {
+			traits = { armor_officer inflexible_strategist logistics_wizard organizer trait_cautious unyielding_defender }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 4
+		}
+		advisor = {
+			traits = { agricultural_capitalist }
+			slot = political_advisor
+			idea_token = i_50335293
+			cost = 150
+		}
+	}
+	SOV_67112433 = {
+		name = Roman_ecchi_von_Ungern-Sternberg
+		portraits = {
+			army = {
+				large = GFX_portrait_POL_pavel_bermondt_avlov
+				small = GFX_idea_POL_pavel_bermondt_avlov
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer harsh_leader }
+			skill = 3
+			attack_skill = 6
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	SOV_83886468 = {
+		name = Vladimir_Balabin
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Soviet_Generic_navy_1
+				small = GFX_Portrait_Soviet_Generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	SOV_83887199 = {
+		name = Leon_2_Trotsky
+		portraits = {
+			civilian = {
+				small = GFX_portrait_SOV_lev_trotsky_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_83887199
+			cost = 150
+		}
+	}
+	SOV_83889783 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Pavel_Ignatiev
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SOV_generic_marine_infantry
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_83889783
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Pavel_Ignatiev
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_5
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_83889783
+				cost = 150
+			}
+		}
+	}
+	SOV_83889974 = {
+		name = Felix_Dzierzynski
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_3
+			}
+		}
+		advisor = {
+			traits = { communist_revolutionary }
+			slot = political_advisor
+			idea_token = i_83889974
+			cost = 150
+		}
+	}
+	SOV_83890720 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Valerian_Skobelev
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SOV_generic_marine_infantry
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Valerian_Skobelev
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+		}
+	}
+	SOV_83892981 = {
+		name = Semyon_Budyonny
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_semyon_budyonny
+				small = GFX_portrait_SOV_semyon_budyonny_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer infantry_officer old_guard }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			traits = { grand_fleet_proponent }
+			slot = political_advisor
+			idea_token = i_83892981
+			cost = 150
+		}
+	}
+	SOV_100663559 = {
+		name = Joseph_Dzhugashvili
+		portraits = {
+			civilian = {
+				small = GFX_portrait_SOV_iosif_stalin_small
+			}
+		}
+		advisor = {
+			traits = { prince_of_terror }
+			slot = political_advisor
+			idea_token = i_100663559
+			cost = 150
+		}
+	}
+	SOV_100665449 = {
+		name = Mihail_ecchi_Kalinin
+		portraits = {
+			civilian = {
+				small = GFX_idea_mikhail_kalinin
+			}
+		}
+		advisor = {
+			traits = { communist_revolutionary }
+			slot = political_advisor
+			idea_token = i_100665449
+			cost = 150
+		}
+	}
+	SOV_100670667 = {
+		name = Sergei_Romanov
+		portraits = {
+			civilian = {
+				small = GFX_idea_BUL_boris_iii
+			}
+		}
+		advisor = {
+			traits = { military_theorist }
+			slot = political_advisor
+			idea_token = i_100670667
+			cost = 150
+		}
+	}
+	SOV_100670689 = {
+		name = Viktor_Toll
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Soviet_Generic_navy_2
+				small = GFX_Portrait_Soviet_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = { caustic_personality }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	SOV_100670741 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Step Back" } }
+			name = Nicolas_Yudenich
+			portraits = {
+				army = {
+					large = GFX_Portrait_Soviet_Generic_land_3
+					small = GFX_Portrait_Soviet_Generic_land_3_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer infantry_officer organizer trait_mountaineer }
+				skill = 4
+				attack_skill = 5
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 5
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Step Back" }
+			name = Nicolas_Yudenich
+			portraits = {
+				army = {
+					large = GFX_portrait_DON_Vladimir_Sidorin
+					small = GFX_portrait_DON_Vladimir_Sidorin_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer infantry_officer organizer trait_mountaineer }
+				skill = 4
+				attack_skill = 5
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 5
+			}
+		}
+	}
+	SOV_117442707 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = Boris_ecchi_savinkov
+			portraits = {
+				army = {
+					large = GFX_portrait_SOV_boris_shteifon
+					small = GFX_portrait_SOV_boris_shteifon_small
+				}
+				civilian = {
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer career_officer trait_reckless }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 1
+			}
+			advisor = {
+				traits = { tenacious_negotiator }
+				slot = political_advisor
+				idea_token = i_117442707
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = Boris_ecchi_savinkov
+			portraits = {
+				army = {
+					large = GFX_portrait_bul_georgi_markov
+					small = GFX_portrait_bul_georgi_markov_small
+				}
+				civilian = {
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer career_officer trait_reckless }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 1
+			}
+			advisor = {
+				traits = { tenacious_negotiator }
+				slot = political_advisor
+				idea_token = i_117442707
+				cost = 150
+			}
+		}
+	}
+	SOV_117443112 = {
+		name = Alexander_Konovalov
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_2
+			}
+		}
+		advisor = {
+			traits = { smooth_talking_charmer }
+			slot = political_advisor
+			idea_token = i_117443112
+			cost = 150
+		}
+	}
+	SOV_117443672 = {
+		name = Paul_von_Rennenkampf
+		portraits = {
+			army = {
+				large = GFX_portrait_UKR_mykhailo_omelianovych_pavlenko
+				small = GFX_portrait_UKR_mykhailo_omelianovych_pavlenko_small
+			}
+		}
+		field_marshal = {
+			traits = { armor_officer inflexible_strategist politically_connected trait_reckless unyielding_defender }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	SOV_117444128 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Nikolai_Rerikh
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SOV_generic_marine_infantry
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_117444128
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Nikolai_Rerikh
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_117444128
+				cost = 150
+			}
+		}
+	}
+	SOV_117444320 = {
+		name = Grigory_ecchi_Zinoviev
+		portraits = {
+			civilian = {
+				small = GFX_portrait_SOV_grigory_zinovyev_small
+			}
+		}
+		advisor = {
+			traits = { backroom_windbag }
+			slot = political_advisor
+			idea_token = i_117444320
+			cost = 150
+		}
+	}
+	SOV_117445712 = {
+		name = Alexei_Rykov
+		portraits = {
+			civilian = {
+				small = GFX_idea_SOV_aleksey_rykov
+			}
+		}
+		advisor = {
+			traits = { silent_workhorse }
+			slot = political_advisor
+			idea_token = i_117445712
+			cost = 150
+		}
+	}
+	SOV_117446636 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Step Back" } }
+			name = Grigory_ecchi_Semyonov
+			portraits = {
+				army = {
+					large = GFX_Portrait_Soviet_Generic_land_4
+					small = GFX_Portrait_Soviet_Generic_land_4_small
+				}
+			}
+			corps_commander = {
+				traits = { brilliant_strategist commando harsh_leader trait_mountaineer }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Step Back" }
+			name = Grigory_ecchi_Semyonov
+			portraits = {
+				army = {
+					large = GFX_portrait_SOV_grigory_semyonov
+					small = GFX_portrait_SOV_grigory_semyonov_small
+				}
+			}
+			corps_commander = {
+				traits = { brilliant_strategist commando harsh_leader trait_mountaineer }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 3
+			}
+		}
+	}
+	SOV_117446654 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = Vilgelm_Streltsov
+			portraits = {
+				army = {
+					large = GFX_Portrait_Soviet_Generic_land_1
+					small = GFX_Portrait_Soviet_Generic_land_1_small
+				}
+			}
+			corps_commander = {
+				traits = { organizer }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = Vilgelm_Streltsov
+			portraits = {
+				army = {
+					large = GFX_portrait_bul_nikola_stoychev
+					small = GFX_portrait_bul_nikola_stoychev_small
+				}
+			}
+			corps_commander = {
+				traits = { organizer }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+	}
+	SOV_117446656 = {
+		name = Nikolai_Romanov
+		portraits = {
+			army = {
+				large = GFX_portrait_LIT_karl_gero_von_urach
+				small = GFX_idea_LIT_karl_gero_von_urach
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	SOV_117447539 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Yefim_Lopukhin
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SOV_generic_marine_infantry
+				}
+			}
+			advisor = {
+				traits = { great_war_hero }
+				slot = political_advisor
+				idea_token = i_117447539
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Yefim_Lopukhin
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_13
+				}
+			}
+			advisor = {
+				traits = { great_war_hero }
+				slot = political_advisor
+				idea_token = i_117447539
+				cost = 150
+			}
+		}
+	}
+	SOV_117447641 = {
+		name = Pyotr_ecchi_Krasnov
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_pyotr_krasnov
+				small = GFX_portrait_SOV_pyotr_krasnov_small
+			}
+		}
+		corps_commander = {
+			traits = { harsh_leader organizer trait_mountaineer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	SOV_134225240 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Tikhon_Muravyov-Vilensky
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SOV_generic_marine_infantry
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Tikhon_Muravyov-Vilensky
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_10
+				}
+			}
+		}
+	}
+	SOV_150995830 = {
+		name = Pyotr_Wrangel
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_vasily_flug
+				small = GFX_portrait_SOV_vasily_flug_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer politically_connected trait_cautious }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	SOV_151000983 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Step Back" } }
+			name = ecchi_Nikolai_Ivanovich_ecchi_Bukharin
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_Soviet_Generic_land_5_small
+				}
+			}
+			advisor = {
+				traits = { editor }
+				slot = political_advisor
+				idea_token = i_151000983
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Step Back" }
+			name = ecchi_Nikolai_Ivanovich_ecchi_Bukharin
+			portraits = {
+				civilian = {
+					small = GFX_idea_SOV_nikolay_bukharin
+				}
+			}
+			advisor = {
+				traits = { editor }
+				slot = political_advisor
+				idea_token = i_151000983
+				cost = 150
+			}
+		}
+	}
+	SOV_151002203 = {
+		name = Alexander_Yegorov
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_aleksandr_yegorov
+				small = GFX_portrait_SOV_aleksandr_yegorov_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer infantry_officer inflexible_strategist politically_connected trickster }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		advisor = {
+			traits = { fortification_engineer }
+			slot = political_advisor
+			idea_token = i_151002203
+			cost = 150
+		}
+	}
+	SOV_167772851 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Giorgi_Lepyokhin
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SOV_generic_marine_infantry
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Giorgi_Lepyokhin
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+		}
+	}
+	SOV_167774214 = {
+		name = Fyodor_Rumyantsev
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Soviet_Generic_navy_3
+				small = GFX_Portrait_Soviet_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	SOV_167777168 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = German_Fikelmon
+			portraits = {
+				navy = {
+					large = GFX_portrait_SOV_generic_marine_infantry
+					small = GFX_portrait_SOV_generic_marine_infantry
+				}
+			}
+			navy_leader = {
+				traits = { arctic_water_expert }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = German_Fikelmon
+			portraits = {
+				navy = {
+					large = GFX_portrait_Soviet_generic_navy_4
+					small = GFX_portrait_Soviet_generic_navy_4_small
+				}
+			}
+			navy_leader = {
+				traits = { arctic_water_expert }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+	}
+	SOV_167779885 = {
+		name = Vasily_Bellavin
+		portraits = {
+			civilian = {
+				small = GFX_idea_SOV_patriarch_sergy
+			}
+		}
+		advisor = {
+			traits = { backroom_backstabber }
+			slot = political_advisor
+			idea_token = i_167779885
+			cost = 150
+		}
+	}
+	SOV_184555795 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Battle for the Bosporus" } }
+			name = Pyotr_Gurko
+			portraits = {
+				navy = {
+					large = GFX_portrait_SOV_generic_marine_infantry
+					small = GFX_portrait_SOV_generic_marine_infantry
+				}
+			}
+			navy_leader = {
+				traits = { caustic_personality old_guard_navy }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Battle for the Bosporus" }
+			name = Pyotr_Gurko
+			portraits = {
+				navy = {
+					large = GFX_portrait_bul_atanas_shalapatov
+					small = GFX_portrait_bul_atanas_shalapatov_small
+				}
+			}
+			navy_leader = {
+				traits = { caustic_personality old_guard_navy }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+	}
+	SOV_201333305 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Alexey_Khrapovitsky
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SOV_generic_marine_infantry
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_201333305
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Alexey_Khrapovitsky
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_201333305
+				cost = 150
+			}
+		}
+	}
+	SOV_218106475 = {
+		name = Mihail_Tukhachevsky
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_mikhail_tukhachevsky
+				small = GFX_portrait_SOV_mikhail_tukhachevsky_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer brilliant_strategist career_officer commando engineer_officer guerilla_fighter infantry_officer trickster }
+			skill = 6
+			attack_skill = 6
+			defense_skill = 5
+			planning_skill = 5
+			logistics_skill = 4
+		}
+		advisor = {
+			traits = { inexperienced_imperialist }
+			slot = political_advisor
+			idea_token = i_218106475
+			cost = 150
+		}
+	}
+}

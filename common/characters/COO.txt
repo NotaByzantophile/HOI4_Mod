@@ -1,0 +1,227 @@
+characters = {
+	COO_117443675 = {
+		name = Alauddin_Chaudhury
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_india_male_05
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	COO_33554706 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Alivardi_Mirza
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_33554706
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Alivardi_Mirza
+			portraits = {
+				civilian = {
+					small = GFX_idea_india_generic_operative_male_3
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_33554706
+				cost = 150
+			}
+		}
+	}
+	COO_50331952 = {
+		name = Mansur_Qasim_Ali
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_The_Raj_Army_Generic_small
+			}
+		}
+	}
+	COO_83893129 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Najimuddin_Chaudhury
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_83893129
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Najimuddin_Chaudhury
+			portraits = {
+				civilian = {
+					small = GFX_idea_india_generic_operative_male_2
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_83893129
+				cost = 150
+			}
+		}
+	}
+	COO_100668786 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Alivardi_Sarfaraz
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_100668786
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Alivardi_Sarfaraz
+			portraits = {
+				civilian = {
+					small = GFX_idea_india_generic_operative_male_1
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_100668786
+				cost = 150
+			}
+		}
+	}
+	COO_117448293 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Alivardi_Ali
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Alivardi_Ali
+			portraits = {
+				civilian = {
+					small = GFX_idea_india_generic_operative_male_4
+				}
+			}
+		}
+	}
+	COO_134217746 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Ahmad_Parvin
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_134217746
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Ahmad_Parvin
+			portraits = {
+				civilian = {
+					small = GFX_idea_india_generic_operative_male_5
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_134217746
+				cost = 150
+			}
+		}
+	}
+	COO_167778461 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Mubarak_Bahadur
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_The_Raj_Army_Generic_small
+				}
+			}
+			advisor = {
+				traits = { headstrong }
+				slot = political_advisor
+				idea_token = i_167778461
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Mubarak_Bahadur
+			portraits = {
+				civilian = {
+					small = GFX_idea_india_generic_operative_male_3
+				}
+			}
+			advisor = {
+				traits = { headstrong }
+				slot = political_advisor
+				idea_token = i_167778461
+				cost = 150
+			}
+		}
+	}
+	COO_218104173 = {
+		name = Quli_Tajuddin
+		portraits = {
+			army = {
+				large = GFX_portrait_india_generic_land_4
+				small = GFX_portrait_india_generic_land_4_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 3
+		}
+	}
+	COO_234887330 = {
+		name = Alivardi_Sarkar
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_The_Raj_Army_Generic_small
+			}
+		}
+	}
+}

@@ -1,0 +1,148 @@
+characters = {
+	ELS_100668647 = {
+		name = Ponciano_Teran
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_South_America_Generic_3
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {  }
+		}
+	}
+	ELS_67115227 = {
+		name = Jesus_Zelaya
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_67115227
+			cost = 150
+		}
+	}
+	ELS_83892158 = {
+		name = Prospero_2_Fernandez
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { smooth_talking_charmer }
+			slot = political_advisor
+			idea_token = i_83892158
+			cost = 150
+		}
+	}
+	ELS_100663416 = {
+		name = Jose_Francisco_Barrios
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+	}
+	ELS_117440582 = {
+		name = Tomas_Morazan
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_4
+				small = GFX_Portrait_South_America_Generic_land_4_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	ELS_134218899 = {
+		name = Andres_Aguilar
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { genial_anti_revolutionary }
+			slot = political_advisor
+			idea_token = i_134218899
+			cost = 150
+		}
+	}
+	ELS_150996267 = {
+		name = Rafael_2_Menendez
+		portraits = {
+			army = {
+				large = GFX_portrait_BRA_mascarenhas_de_morais
+				small = GFX_portrait_BRA_mascarenhas_de_morais_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer ranger trait_reckless }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	ELS_167772903 = {
+		name = Basilio_Martinez_2
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { socialite_connections }
+			slot = political_advisor
+			idea_token = i_167772903
+			cost = 150
+		}
+	}
+	ELS_167774406 = {
+		name = Santiago_Esquivel
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { technocrat }
+			slot = political_advisor
+			idea_token = i_167774406
+			cost = 150
+		}
+	}
+	ELS_167779618 = {
+		name = Jesus_Jimenez
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+	}
+	ELS_234886779 = {
+		name = Eugenio_2_Barrios
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { conservative_grandee }
+			slot = political_advisor
+			idea_token = i_234886779
+			cost = 150
+		}
+	}
+}

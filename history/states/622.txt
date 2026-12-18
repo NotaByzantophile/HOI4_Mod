@@ -1,0 +1,25 @@
+state = {
+	id = 622
+	name = "STATE_622"
+	manpower = 1391579
+	resources = {
+		coal = 1
+		steel = 1
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = PRE
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = PRE
+	}
+
+	provinces = {
+		11560 
+	}
+}

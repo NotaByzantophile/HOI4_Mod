@@ -1,0 +1,33 @@
+state = {
+	id = 353
+	name = "STATE_353"
+	manpower = 1696163
+	resources = {
+		tungsten = 11
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = USA
+		victory_points = {
+			4521 3
+		}
+		victory_points = {
+			4607 5
+		}
+		victory_points = {
+			7827 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = USA
+	}
+
+	provinces = {
+		1862 4521 4607 4736 4799 4816 7756 7827 7879 10422 10591 12134 12399 12425 
+	}
+}

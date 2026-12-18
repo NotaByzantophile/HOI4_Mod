@@ -1,0 +1,44 @@
+state = {
+	id = 332
+	name = "STATE_332"
+	manpower = 4196059
+	resources = {
+		chromium = 883
+		coal = 3
+		oil = 3
+		rubber = 57
+		steel = 3
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = PHI
+		victory_points = {
+			7351 3
+		}
+		victory_points = {
+			10252 3
+		}
+		victory_points = {
+			10265 20
+		}
+		victory_points = {
+			12253 2
+		}
+		victory_points = {
+			12279 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			air_base = 5
+		}
+		add_core_of = PHI
+	}
+
+	provinces = {
+		1221 1288 1372 1388 1415 4101 4214 4228 4233 4288 4350 4368 4377 4423 4429 7275 7323 7325 7351 7419 7439 10145 10165 10167 10236 10241 10252 10265 10272 10280 10298 10306 12213 12236 12253 12279 
+	}
+}

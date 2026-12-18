@@ -1,0 +1,42 @@
+state = {
+	id = 482
+	name = "STATE_482"
+	manpower = 3943965
+	resources = {
+		oil = 15
+		steel = 1
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = HOL
+		victory_points = {
+			391 5
+		}
+		victory_points = {
+			3211 2
+		}
+		victory_points = {
+			3314 20
+		}
+		victory_points = {
+			9431 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			dockyard = 1
+			3211 = {
+				naval_base = 5
+			}
+			air_base = 5
+		}
+		add_core_of = HOL
+	}
+
+	provinces = {
+		68 391 480 3211 3314 9431 9498 
+	}
+}

@@ -1,0 +1,42 @@
+bookmarks = {
+	bookmark = {
+		name = GRAND_CAMPAIGN_NAME
+		desc = GRAND_CAMPAIGN_DESC
+		date = 1936.1.1.12
+		picture = GFX_select_date_1936
+		default_country = "---"
+		default = yes
+		ROC= {}
+		USA= {}
+		FRA= {}
+		ENG= {}
+		AST= {}
+		AUS= {}
+		SOV= {}
+		"---"= {
+			history = "OTHER_GRAND_CAMPAIGN_DESC"
+		}
+		PRE = {
+			minor = yes
+		}
+		ITA = {
+			minor = yes
+		}
+		TUR = {
+			minor = yes
+		}
+		JAP = {
+			minor = yes
+		}
+		RAJ = {
+			minor = yes
+		}
+		CAN = {
+			minor = yes
+		}
+		effect = {
+			randomize_weather = 22345 # <-Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+	}
+}

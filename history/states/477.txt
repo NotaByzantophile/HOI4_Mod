@@ -1,0 +1,34 @@
+state = {
+	id = 477
+	name = "STATE_477"
+	manpower = 2158237
+	resources = {
+		oil = 5
+		rubber = 15
+		steel = 2
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = COL
+		victory_points = {
+			10942 1
+		}
+		victory_points = {
+			10970 2
+		}
+		victory_points = {
+			13289 5
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+	}
+
+	provinces = {
+		8149 8213 10942 10970 12869 13289 13290 13291 
+	}
+}

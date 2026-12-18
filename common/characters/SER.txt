@@ -1,0 +1,259 @@
+characters = {
+	SER_151001298 = {
+		name = Petar_PiroC_anac
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_16
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	SER_33554730 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Koca_Maric
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Koca_Maric
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+		}
+	}
+	SER_100670161 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Miroslav_MomiroviC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Miroslav_MomiroviC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+		}
+	}
+	SER_117440711 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Djordje_RistiC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Djordje_RistiC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+		}
+	}
+	SER_117447284 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Milivoje_Brankovic
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Milivoje_Brankovic
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+		}
+	}
+	SER_134221626 = {
+		name = Dejan_Jankovic
+		portraits = {
+			army = {
+				large = GFX_portrait_POL_marian_kukiel
+				small = GFX_portrait_POL_marian_kukiel_small
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer engineer_officer infantry_officer trickster }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	SER_134225145 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Sava_Dobrnjac
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { resistance_banker }
+				slot = political_advisor
+				idea_token = i_134225145
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Sava_Dobrnjac
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+			advisor = {
+				traits = { resistance_banker }
+				slot = political_advisor
+				idea_token = i_134225145
+				cost = 150
+			}
+		}
+	}
+	SER_167776556 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Ilija_Garasanin
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { backroom_backstabber }
+				slot = political_advisor
+				idea_token = i_167776556
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Ilija_Garasanin
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+			advisor = {
+				traits = { backroom_backstabber }
+				slot = political_advisor
+				idea_token = i_167776556
+				cost = 150
+			}
+		}
+	}
+	SER_184549693 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Jevrem_Novak
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Jevrem_Novak
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+		}
+	}
+	SER_184554277 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Lazar_Jovanovic
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_184554277
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Lazar_Jovanovic
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_184554277
+				cost = 150
+			}
+		}
+	}
+	SER_234886050 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Koca_MrdakoviC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_234886050
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Koca_MrdakoviC_
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_13
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_234886050
+				cost = 150
+			}
+		}
+	}
+}

@@ -1,0 +1,31 @@
+state = {
+	id = 504
+	name = "STATE_504"
+	manpower = 1215510
+	resources = {
+		aluminium = 1
+		oil = 38
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = SAU
+		victory_points = {
+			12702 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+			12702 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = SAU
+	}
+
+	provinces = {
+		1955 12702 
+	}
+}

@@ -1,0 +1,30 @@
+state = {
+	id = 700
+	name = "STATE_700"
+	manpower = 111061
+
+	state_category = metropolis
+
+	history = {
+		owner = CHL
+		victory_points = {
+			8187 1
+		}
+		victory_points = {
+			11007 2
+		}
+		victory_points = {
+			12964 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = CHL
+	}
+
+	provinces = {
+		8187 8238 11007 12964 
+	}
+}

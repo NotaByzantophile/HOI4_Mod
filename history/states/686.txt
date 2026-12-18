@@ -1,0 +1,33 @@
+state = {
+	id = 686
+	name = "STATE_686"
+	manpower = 495892
+	resources = {
+		chromium = 10
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = CUB
+		victory_points = {
+			4476 1
+		}
+		victory_points = {
+			7451 1
+		}
+		victory_points = {
+			10374 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+		}
+		add_core_of = CUB
+	}
+
+	provinces = {
+		4476 7451 7546 10374 
+	}
+}

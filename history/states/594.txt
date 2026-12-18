@@ -1,0 +1,44 @@
+state = {
+	id = 594
+	name = "STATE_594"
+	manpower = 375594
+	resources = {
+		coal = 5
+		oil = 2
+		tungsten = 9
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = SPR
+		victory_points = {
+			758 2
+		}
+		victory_points = {
+			6734 1
+		}
+		victory_points = {
+			6764 1
+		}
+		victory_points = {
+			9686 2
+		}
+		victory_points = {
+			11710 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			758 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = SPR
+	}
+
+	provinces = {
+		729 758 3761 6734 6764 6955 9686 9689 11675 11677 11692 11710 11840 
+	}
+}

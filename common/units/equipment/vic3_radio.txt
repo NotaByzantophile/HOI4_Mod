@@ -1,0 +1,55 @@
+# Vic3ToHoI4: radios. Radio I-IV come with the radio techs (configurables/game_rules.txt); battalions only need
+# them after researching Infantry Radios. Each model adds organisation to every battalion equipped with it.
+equipments = {
+	radio_equipment = {
+		year = 1936
+		is_archetype = yes
+		picture = archetype_support_equipment
+		is_buildable = no
+		type = {
+			support
+			infantry
+		}
+		group_by = archetype
+		interface_category = interface_category_land
+
+		reliability = 0.9
+		lend_lease_cost = 1
+		build_cost_ic = 0.5
+	}
+
+	radio_equipment_1 = {
+		year = 1936
+		archetype = radio_equipment
+		priority = 10
+		max_organisation = 3
+		build_cost_ic = 0.5
+	}
+
+	radio_equipment_2 = {
+		year = 1938
+		archetype = radio_equipment
+		parent = radio_equipment_1
+		priority = 10
+		max_organisation = 5
+		build_cost_ic = 0.6
+	}
+
+	radio_equipment_3 = {
+		year = 1941
+		archetype = radio_equipment
+		parent = radio_equipment_2
+		priority = 10
+		max_organisation = 7
+		build_cost_ic = 0.7
+	}
+
+	radio_equipment_4 = {
+		year = 1944
+		archetype = radio_equipment
+		parent = radio_equipment_3
+		priority = 10
+		max_organisation = 9
+		build_cost_ic = 0.8
+	}
+}

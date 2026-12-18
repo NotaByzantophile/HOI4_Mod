@@ -1,0 +1,25 @@
+state = {
+	id = 303
+	name = "STATE_303"
+	manpower = 1675239
+	resources = {
+		coal = 4
+		rubber = 30
+		steel = 1
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = ROC
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 0
+		}
+	}
+
+	provinces = {
+		2176 2206 5180 5224 11017 
+	}
+}

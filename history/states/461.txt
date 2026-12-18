@@ -1,0 +1,34 @@
+state = {
+	id = 461
+	name = "STATE_461"
+	manpower = 2789103
+
+	state_category = megalopolis
+
+	history = {
+		owner = SOV
+		victory_points = {
+			3259 30
+		}
+		victory_points = {
+			3290 3
+		}
+		victory_points = {
+			6414 1
+		}
+		victory_points = {
+			9345 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 0
+			air_base = 5
+		}
+		add_core_of = SOV
+	}
+
+	provinces = {
+		301 344 3259 3290 3358 3391 6283 6380 6414 9278 9345 9378 11282 11362 
+	}
+}

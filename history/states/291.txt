@@ -1,0 +1,39 @@
+state = {
+	id = 291
+	name = "STATE_291"
+	manpower = 3213220
+	resources = {
+		coal = 3
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = FRA
+		victory_points = {
+			595 1
+		}
+		victory_points = {
+			629 5
+		}
+		victory_points = {
+			655 4
+		}
+		victory_points = {
+			6657 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 1
+			6657 = {
+				naval_base = 8
+			}
+		}
+		add_core_of = FRA
+	}
+
+	provinces = {
+		595 629 655 3659 6657 9597 9631 11582 11596 11600 
+	}
+}

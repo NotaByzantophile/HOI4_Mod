@@ -1,0 +1,34 @@
+state = {
+	id = 215
+	name = "STATE_215"
+	manpower = 6358870
+	resources = {
+		coal = 127
+		steel = 72
+	}
+
+	state_category = vic3_industrial_20
+
+	history = {
+		owner = POL
+		victory_points = {
+			402 4
+		}
+		victory_points = {
+			3559 6
+		}
+		victory_points = {
+			6580 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 6
+			arms_factory = 1
+		}
+		add_core_of = POL
+	}
+
+	provinces = {
+		402 524 536 3521 3559 6484 6580 9452 9521 9544 11399 11466 12562 
+	}
+}

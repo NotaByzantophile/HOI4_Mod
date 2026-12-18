@@ -1,0 +1,372 @@
+characters = {
+	AST_16777361 = {
+		name = John_ecchi_Curtin
+		portraits = {
+			civilian = {
+				large = GFX_portrait_AST_john_curtin
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = {  }
+		}
+	}
+	AST_33554640 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = Alf_Cathcart
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = Alf_Cathcart
+			portraits = {
+				civilian = {
+					small = GFX_portrait_ICE_brynjolfur_bjarnason_small
+				}
+			}
+		}
+	}
+	AST_50339212 = {
+		name = Lawrence_McCallum
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Britain_Generic_navy_1
+				small = GFX_Portrait_Britain_Generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = { battleship_adherent gunnery_expert }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 1
+			coordination_skill = 4
+		}
+	}
+	AST_67112831 = {
+		name = Arthur_Mitchell
+		portraits = {
+			army = {
+				large = GFX_Portrait_Britain_Generic_land_3
+				small = GFX_Portrait_Britain_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	AST_83886190 = {
+		name = Watkin_Graham-Montgomery
+		portraits = {
+			civilian = {
+				small = GFX_AST_richard_dixon_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_83886190
+			cost = 150
+		}
+	}
+	AST_100669718 = {
+		name = John_Hatch
+		portraits = {
+			civilian = {
+				small = GFX_NZL_sidney_holland_small
+			}
+		}
+		advisor = {
+			traits = { backroom_windbag }
+			slot = political_advisor
+			idea_token = i_100669718
+			cost = 150
+		}
+	}
+	AST_100670750 = {
+		name = Ronald_Hiscock
+		portraits = {
+			civilian = {
+				small = GFX_idea_ENG_edward_halifax
+			}
+		}
+	}
+	AST_117448129 = {
+		name = Edwin_Yeamans
+		portraits = {
+			army = {
+				large = GFX_Portrait_Europe_Generic_land_1
+				small = GFX_Portrait_Europe_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer organizer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	AST_134223951 = {
+		name = Frederick_Robertson
+		portraits = {
+			civilian = {
+				small = GFX_portrait_HUN_gyorgy_jendrassik_small
+			}
+		}
+		advisor = {
+			traits = { smooth_talking_charmer }
+			slot = political_advisor
+			idea_token = i_134223951
+			cost = 150
+		}
+	}
+	AST_134224657 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Billy_Hughes
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+			advisor = {
+				traits = { fascist_demagogue }
+				slot = political_advisor
+				idea_token = i_134224657
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Billy_Hughes
+			portraits = {
+				civilian = {
+					small = GFX_portrait_AST_billy_hughes_small
+				}
+			}
+			advisor = {
+				traits = { fascist_demagogue }
+				slot = political_advisor
+				idea_token = i_134224657
+				cost = 150
+			}
+		}
+	}
+	AST_134224779 = {
+		name = Charles_Tennyson
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_1
+			}
+		}
+		advisor = {
+			traits = { adventurous_daredevil }
+			slot = political_advisor
+			idea_token = i_134224779
+			cost = 150
+		}
+	}
+	AST_150995600 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Guy_Anderson
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Guy_Anderson
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_10
+				}
+			}
+		}
+	}
+	AST_150999862 = {
+		name = Edmund_Denman
+		portraits = {
+			army = {
+				large = GFX_Portrait_Britain_Generic_land_2
+				small = GFX_Portrait_Britain_Generic_land_2_small
+			}
+		}
+		corps_commander = {
+			traits = { harsh_leader ranger }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	AST_151000850 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Scott_Street
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_palme_dutt
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_151000850
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Scott_Street
+			portraits = {
+				civilian = {
+					small = GFX_idea_generic_political_advisor_europe_4
+				}
+			}
+			advisor = {
+				traits = { popular_figurehead }
+				slot = political_advisor
+				idea_token = i_151000850
+				cost = 150
+			}
+		}
+	}
+	AST_167776956 = {
+		name = Timothy_Norwood
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_4
+			}
+		}
+		advisor = {
+			traits = { popular_figurehead }
+			slot = political_advisor
+			idea_token = i_167776956
+			cost = 150
+		}
+	}
+	AST_167777450 = {
+		name = Bruce_Tennyson
+		portraits = {
+			army = {
+				large = GFX_Portrait_Europe_Generic_land_5
+				small = GFX_Portrait_Europe_Generic_land_5_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer cavalry_officer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	AST_167777854 = {
+		name = Edwin_Street
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_1
+			}
+		}
+		advisor = {
+			traits = { political_dancer }
+			slot = political_advisor
+			idea_token = i_167777854
+			cost = 150
+		}
+	}
+	AST_184553351 = {
+		name = Henry_Baird
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_4
+			}
+		}
+		advisor = {
+			traits = { tenacious_negotiator }
+			slot = political_advisor
+			idea_token = i_184553351
+			cost = 150
+		}
+	}
+	AST_201326879 = {
+		name = Frederick_Forster
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Europe_Generic_navy_1
+				small = GFX_Portrait_Europe_Generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = { caustic_personality chief_engineer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	AST_201329939 = {
+		name = Ray_McLeay
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Europe_Generic_land_4_small
+			}
+		}
+		advisor = {
+			traits = { prince_of_terror }
+			slot = political_advisor
+			idea_token = i_201329939
+			cost = 150
+		}
+	}
+	AST_201332545 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = John_Cowhig
+			portraits = {
+				civilian = {
+					small = GFX_idea_ENG_edward_halifax
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_201332545
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = John_Cowhig
+			portraits = {
+				civilian = {
+					small = GFX_portrait_ICE_gisli_sigurbjornsson_small
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_201332545
+				cost = 150
+			}
+		}
+	}
+}

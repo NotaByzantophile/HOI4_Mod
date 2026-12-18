@@ -1,0 +1,33 @@
+state = {
+	id = 721
+	name = "STATE_721"
+	manpower = 99915
+
+	state_category = metropolis
+
+	history = {
+		owner = GRE
+		victory_points = {
+			6550 1
+		}
+		victory_points = {
+			8435 2
+		}
+		victory_points = {
+			10007 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0
+			arms_factory = 0
+			7003 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = GRE
+	}
+
+	provinces = {
+		6550 7003 8435 10007 
+	}
+}

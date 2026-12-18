@@ -1,0 +1,37 @@
+state = {
+	id = 203
+	name = "STATE_203"
+	manpower = 9508526
+	resources = {
+		steel = 73
+		tungsten = 61
+	}
+
+	state_category = vic3_industrial_20
+
+	history = {
+		owner = SPR
+		victory_points = {
+			931 4
+		}
+		victory_points = {
+			6902 2
+		}
+		victory_points = {
+			11756 2
+		}
+		victory_points = {
+			11851 6
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 5
+			arms_factory = 2
+		}
+		add_core_of = SPR
+	}
+
+	provinces = {
+		809 931 985 3930 6866 6902 6948 6954 9839 9877 9917 9925 11756 11780 11798 11851 13230 
+	}
+}

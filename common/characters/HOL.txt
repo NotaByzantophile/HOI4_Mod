@@ -1,0 +1,393 @@
+characters = {
+	HOL_50331840 = {
+		name = Antoon_van_Keppel
+		portraits = {
+			civilian = {
+				large = GFX_portrait_indonesia_at_van_starkenborgh
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	HOL_50339127 = {
+		name = Joannes_Benedictus_van_Heutsz
+		portraits = {
+			army = {
+				large = GFX_portrait_ger_hans_von_luck
+				small = GFX_portrait_ger_hans_von_luck_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer politically_connected trait_cautious }
+			skill = 3
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	HOL_83886161 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Elias_van_Braam_Houckgeest
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Elias_van_Braam_Houckgeest
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+		}
+	}
+	HOL_83893631 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Abraham_van_Ilpendam
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Abraham_van_Ilpendam
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+		}
+	}
+	HOL_100663325 = {
+		name = Luuk_Janssens
+		portraits = {
+			army = {
+				large = GFX_Portrait_Germany_Generic_land_1
+				small = GFX_Portrait_Germany_Generic_land_1_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { career_officer infantry_officer politically_connected }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			traits = { mobile_warfare_expert }
+			slot = political_advisor
+			idea_token = i_100663325
+			cost = 150
+		}
+	}
+	HOL_117440514 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Dirk_van_Keppel
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_117440514
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Dirk_van_Keppel
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_117440514
+				cost = 150
+			}
+		}
+	}
+	HOL_134222024 = {
+		name = Cornelis_Deijkerhoff
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Germany_Generic_navy_3
+				small = GFX_Portrait_Germany_Generic_navy_3_small
+			}
+			civilian = {
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor = {
+			traits = { silent_workhorse }
+			slot = political_advisor
+			idea_token = i_134222024
+			cost = 150
+		}
+	}
+	HOL_134223592 = {
+		name = Barthout_Cort-Heyligers
+		portraits = {
+			army = {
+				large = GFX_Portrait_Germany_Generic_land_5
+				small = GFX_Portrait_Germany_Generic_land_5_small
+			}
+		}
+		corps_commander = {
+			traits = { engineer_officer fortress_buster }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	HOL_134224137 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Marius_Kater
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Marius_Kater
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+		}
+	}
+	HOL_150996930 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Rafael_Banga
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Rafael_Banga
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_15
+				}
+			}
+		}
+	}
+	HOL_150999272 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Andreas_Netscher
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_150999272
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Andreas_Netscher
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_150999272
+				cost = 150
+			}
+		}
+	}
+	HOL_151001639 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Henri_Winkelman
+			portraits = {
+				army = {
+					large = GFX_portrait_hol_henri_winkelman
+					small = GFX_portrait_hol_henri_winkelman_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer engineer_officer fortress_buster infantry_officer }
+				skill = 4
+				attack_skill = 4
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Henri_Winkelman
+			portraits = {
+				army = {
+					large = GFX_portrait_INS_henri_winkelman
+					small = GFX_portrait_INS_henri_winkelman_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer engineer_officer fortress_buster infantry_officer }
+				skill = 4
+				attack_skill = 4
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+	}
+	HOL_167779916 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Maurits_van_Bronkhorst
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_167779916
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Maurits_van_Bronkhorst
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_10
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_167779916
+				cost = 150
+			}
+		}
+	}
+	HOL_184555953 = {
+		name = Simon_Saltet
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Germany_Generic_navy_2
+				small = GFX_Portrait_Germany_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer cuts_corners }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 1
+		}
+	}
+	HOL_201331117 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Christiaan_van_Marnix
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { backroom_windbag }
+				slot = political_advisor
+				idea_token = i_201331117
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Christiaan_van_Marnix
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+			advisor = {
+				traits = { backroom_windbag }
+				slot = political_advisor
+				idea_token = i_201331117
+				cost = 150
+			}
+		}
+	}
+	HOL_201333789 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Gaspar_Engelvaart
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { socialite_connections }
+				slot = political_advisor
+				idea_token = i_201333789
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Gaspar_Engelvaart
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+			advisor = {
+				traits = { socialite_connections }
+				slot = political_advisor
+				idea_token = i_201333789
+				cost = 150
+			}
+		}
+	}
+}

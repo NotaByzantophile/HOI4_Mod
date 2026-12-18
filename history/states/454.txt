@@ -1,0 +1,38 @@
+state = {
+	id = 454
+	name = "STATE_454"
+	manpower = 1896659
+	resources = {
+		coal = 12
+		rubber = 4
+		steel = 2
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = MEX
+		victory_points = {
+			8236 2
+		}
+		victory_points = {
+			10773 4
+		}
+		victory_points = {
+			12712 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			8236 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = MEX
+	}
+
+	provinces = {
+		8236 10773 12712 
+	}
+}

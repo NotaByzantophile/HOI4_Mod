@@ -1,0 +1,37 @@
+state = {
+	id = 687
+	name = "STATE_687"
+	manpower = 99875
+
+	state_category = megalopolis
+
+	history = {
+		owner = IRE
+		victory_points = {
+			285 1
+		}
+		victory_points = {
+			3342 1
+		}
+		victory_points = {
+			7377 1
+		}
+		victory_points = {
+			11293 15
+		}
+		victory_points = {
+			11303 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 0
+			air_base = 5
+		}
+		add_core_of = IRE
+	}
+
+	provinces = {
+		285 303 369 3342 3359 7377 11293 11303 
+	}
+}

@@ -1,0 +1,41 @@
+state = {
+	id = 474
+	name = "STATE_474"
+	manpower = 994622
+	resources = {
+		aluminium = 5
+		coal = 15
+		tungsten = 3
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = FRA
+		victory_points = {
+			6917 3
+		}
+		victory_points = {
+			9853 4
+		}
+		victory_points = {
+			9898 1
+		}
+		victory_points = {
+			11711 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+			6960 = {
+				naval_base = 2
+			}
+		}
+		add_core_of = FRA
+	}
+
+	provinces = {
+		943 3751 3915 3946 6766 6770 6915 6917 6931 6960 9723 9853 9898 11711 11877 
+	}
+}

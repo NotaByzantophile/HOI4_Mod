@@ -1,0 +1,38 @@
+state = {
+	id = 407
+	name = "STATE_407"
+	manpower = 2287501
+	resources = {
+		coal = 72
+		oil = 7
+		steel = 15
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = PRE
+		victory_points = {
+			279 2
+		}
+		victory_points = {
+			3460 4
+		}
+		victory_points = {
+			3510 3
+		}
+		victory_points = {
+			3532 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+		}
+		add_core_of = PRE
+	}
+
+	provinces = {
+		17 279 388 3283 3381 3460 3510 3532 6462 6558 9532 11232 
+	}
+}

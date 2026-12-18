@@ -1,0 +1,1826 @@
+characters = {
+	AUS_67116640 = {
+		name = Kurt_Eisner
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Thorvald_Stauning
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	AUS_3713 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Klemens_von_Metternich
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { backroom_backstabber }
+				slot = political_advisor
+				idea_token = i_3713
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Klemens_von_Metternich
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_5
+				}
+			}
+			advisor = {
+				traits = { backroom_backstabber }
+				slot = political_advisor
+				idea_token = i_3713
+				cost = 150
+			}
+		}
+	}
+	AUS_16777563 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Wolfgang_Ipfelkofer
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Germany_Generic_navy_1
+					small = GFX_Portrait_Germany_Generic_navy_1_small
+				}
+			}
+			navy_leader = {
+				traits = { craven }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Wolfgang_Ipfelkofer
+			portraits = {
+				navy = {
+					large = GFX_portrait_south_america_generic_navy_22
+					small = GFX_portrait_south_america_generic_navy_22_small
+				}
+			}
+			navy_leader = {
+				traits = { craven }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+	}
+	AUS_16781125 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Leopold_Freiherr_von_Hauer
+			portraits = {
+				army = {
+					large = GFX_Portrait_Germany_Generic_land_5
+					small = GFX_Portrait_Germany_Generic_land_5_small
+				}
+			}
+			field_marshal = {
+				traits = { old_guard }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Leopold_Freiherr_von_Hauer
+			portraits = {
+				army = {
+					large = GFX_portrait_AUS_wilhelm_gebauer
+					small = GFX_portrait_AUS_wilhelm_gebauer_small
+				}
+			}
+			field_marshal = {
+				traits = { old_guard }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+	}
+	AUS_33555383 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Rudolf_ecchi_Walter_Richard_Hess
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { ideological_crusader }
+				slot = political_advisor
+				idea_token = i_33555383
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Rudolf_ecchi_Walter_Richard_Hess
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+			advisor = {
+				traits = { ideological_crusader }
+				slot = political_advisor
+				idea_token = i_33555383
+				cost = 150
+			}
+		}
+	}
+	AUS_33558731 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Karl_Kraus
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { editor }
+				slot = political_advisor
+				idea_token = i_33558731
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Karl_Kraus
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_13
+				}
+			}
+			advisor = {
+				traits = { editor }
+				slot = political_advisor
+				idea_token = i_33558731
+				cost = 150
+			}
+		}
+	}
+	AUS_33561406 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Sandor_Garbai
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { resistance_banker }
+				slot = political_advisor
+				idea_token = i_33561406
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Sandor_Garbai
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+			advisor = {
+				traits = { resistance_banker }
+				slot = political_advisor
+				idea_token = i_33561406
+				cost = 150
+			}
+		}
+	}
+	AUS_33562158 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Tibor_Szamuely
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_33562158
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Tibor_Szamuely
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_10
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_33562158
+				cost = 150
+			}
+		}
+	}
+	AUS_50331837 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Eduard_von_Bohm-Ermolli
+			portraits = {
+				army = {
+					large = GFX_Portrait_Germany_Generic_land_3
+					small = GFX_Portrait_Germany_Generic_land_3_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer inflexible_strategist trait_mountaineer }
+				skill = 4
+				attack_skill = 4
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Eduard_von_Bohm-Ermolli
+			portraits = {
+				army = {
+					large = GFX_portrait_AUS_anton_kienbauer
+					small = GFX_portrait_AUS_anton_kienbauer_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer inflexible_strategist trait_mountaineer }
+				skill = 4
+				attack_skill = 4
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+	}
+	AUS_50331876 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Hermann_ecchi_Goring
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { military_theorist }
+				slot = political_advisor
+				idea_token = i_50331876
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Hermann_ecchi_Goring
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+			advisor = {
+				traits = { military_theorist }
+				slot = political_advisor
+				idea_token = i_50331876
+				cost = 150
+			}
+		}
+	}
+	AUS_50331963 = {
+		name = Nikolaus_von_Nagel_zu_Aichberg
+		portraits = {
+			civilian = {
+				small = GFX_idea_LIT_kazys_grinius
+			}
+		}
+		advisor = {
+			traits = { political_dancer }
+			slot = political_advisor
+			idea_token = i_50331963
+			cost = 150
+		}
+	}
+	AUS_50337781 = {
+		name = Miklos_Horthy
+		portraits = {
+			navy = {
+				large = GFX_Portrait_hungary_miklos_horthy_admiral
+				small = GFX_Portrait_hungary_miklos_horthy_admiral_small
+			}
+			civilian = {
+			}
+		}
+		navy_leader = {
+			traits = { gentlemanly gunnery_expert media_personality }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 1
+			coordination_skill = 6
+		}
+		advisor = {
+			traits = { naval_aviation_pioneer }
+			slot = political_advisor
+			idea_token = i_50337781
+			cost = 150
+		}
+	}
+	AUS_50339245 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Arms Against Tyranny" } }
+			name = Heinrich_Clam_Martinic
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { grand_fleet_proponent }
+				slot = political_advisor
+				idea_token = i_50339245
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Arms Against Tyranny" }
+			name = Heinrich_Clam_Martinic
+			portraits = {
+				civilian = {
+					small = GFX_portrait_DEN_hjalmar_rechnitzer_small
+				}
+			}
+			advisor = {
+				traits = { grand_fleet_proponent }
+				slot = political_advisor
+				idea_token = i_50339245
+				cost = 150
+			}
+		}
+	}
+	AUS_67112331 = {
+		name = Rudolf_Stoger-Steiner_von_Steinstatten
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_kyosti_kallio
+				small = GFX_idea_FIN_kyosti_kallio
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { engineer_officer old_guard trait_mountaineer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 3
+		}
+		advisor = {
+			traits = { mass_assault_expert }
+			slot = political_advisor
+			idea_token = i_67112331
+			cost = 150
+		}
+	}
+	AUS_67113026 = {
+		name = Michael_Hainisch
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_3
+			}
+		}
+		advisor = {
+			traits = { economic_organizer }
+			slot = political_advisor
+			idea_token = i_67113026
+			cost = 150
+		}
+	}
+	AUS_67113169 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Maximilian_von_Baden
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { genial_anti_revolutionary }
+				slot = political_advisor
+				idea_token = i_67113169
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Maximilian_von_Baden
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+			advisor = {
+				traits = { genial_anti_revolutionary }
+				slot = political_advisor
+				idea_token = i_67113169
+				cost = 150
+			}
+		}
+	}
+	AUS_67113387 = {
+		name = SA_ndor_Karner
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_5
+			}
+		}
+	}
+	AUS_67113674 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Archduke_Joseph_Ferdinand_von_Habsburg-Toskana
+			portraits = {
+				army = {
+					large = GFX_europe_generic_land_2
+					small = GFX_europe_generic_land_2_small
+				}
+			}
+			corps_commander = {
+				traits = { brilliant_strategist desert_fox inflexible_strategist old_guard }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Archduke_Joseph_Ferdinand_von_Habsburg-Toskana
+			portraits = {
+				army = {
+					large = GFX_portrait_TOS_joseph_ferdinand_von_habsburg
+					small = GFX_portrait_TOS_joseph_ferdinand_von_habsburg_small
+				}
+			}
+			corps_commander = {
+				traits = { brilliant_strategist desert_fox inflexible_strategist old_guard }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+	}
+	AUS_83886091 = {
+		name = Karl_Renner
+		portraits = {
+			civilian = {
+				small = GFX_idea_europe_generic_2
+			}
+		}
+		advisor = {
+			traits = { propaganda_expert }
+			slot = political_advisor
+			idea_token = i_83886091
+			cost = 150
+		}
+	}
+	AUS_83886236 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Karl_Buresch
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_83886236
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Karl_Buresch
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_12
+				}
+			}
+			advisor = {
+				traits = { political_dancer }
+				slot = political_advisor
+				idea_token = i_83886236
+				cost = 150
+			}
+		}
+	}
+	AUS_83889263 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Istvan_Tisza
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_83889263
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Istvan_Tisza
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_83889263
+				cost = 150
+			}
+		}
+	}
+	AUS_83889998 = {
+		name = Franz_von_Hipper
+		portraits = {
+			navy = {
+				large = GFX_portrait_SWI_georg_von_trapp
+				small = GFX_portrait_SWI_georg_von_trapp_small
+			}
+		}
+		navy_leader = {
+			traits = { seawolf }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 4
+		}
+	}
+	AUS_83890062 = {
+		name = Leonhard_Schaaff
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_erkki_raappana
+				small = GFX_portrait_FIN_erkki_raappana_small
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AUS_83892230 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Karl_Georg_von_Huyn
+			portraits = {
+				army = {
+					large = GFX_Portrait_Germany_Generic_land_4
+					small = GFX_Portrait_Germany_Generic_land_4_small
+				}
+			}
+			corps_commander = {
+				traits = { engineer_officer guerilla_fighter infantry_officer old_guard trait_cautious trickster }
+				skill = 4
+				attack_skill = 1
+				defense_skill = 7
+				planning_skill = 3
+				logistics_skill = 4
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Karl_Georg_von_Huyn
+			portraits = {
+				army = {
+					large = GFX_portrait_AUS_curt_von_jesser
+					small = GFX_portrait_AUS_curt_von_jesser_small
+				}
+			}
+			corps_commander = {
+				traits = { engineer_officer guerilla_fighter infantry_officer old_guard trait_cautious trickster }
+				skill = 4
+				attack_skill = 1
+				defense_skill = 7
+				planning_skill = 3
+				logistics_skill = 4
+			}
+		}
+	}
+	AUS_83892293 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Alois_Schonburg-Hartenstein
+			portraits = {
+				army = {
+					large = GFX_portrait_GER_wilhelm_ritter_von_thoma
+					small = GFX_portrait_GER_wilhelm_ritter_von_thoma_small
+				}
+			}
+			field_marshal = {
+				traits = { harsh_leader logistics_wizard old_guard organizer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Alois_Schonburg-Hartenstein
+			portraits = {
+				army = {
+					large = GFX_portrait_AUS_alois_of_liechtenstein
+					small = GFX_portrait_AUS_alois_of_liechtenstein_small
+				}
+			}
+			field_marshal = {
+				traits = { harsh_leader logistics_wizard old_guard organizer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 3
+			}
+		}
+	}
+	AUS_83892917 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Arthur_Arz_von_Straussenburg
+			portraits = {
+				army = {
+					large = GFX_Portrait_Germany_Generic_land_2
+					small = GFX_Portrait_Germany_Generic_land_2_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer engineer_officer infantry_officer }
+				skill = 4
+				attack_skill = 5
+				defense_skill = 2
+				planning_skill = 5
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Arthur_Arz_von_Straussenburg
+			portraits = {
+				army = {
+					large = GFX_portrait_AUS_theodor_korner
+					small = GFX_portrait_AUS_theodor_korner_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer engineer_officer infantry_officer }
+				skill = 4
+				attack_skill = 5
+				defense_skill = 2
+				planning_skill = 5
+				logistics_skill = 3
+			}
+		}
+	}
+	AUS_83893429 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Leopold_Schoffel
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { backroom_backstabber }
+				slot = political_advisor
+				idea_token = i_83893429
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Leopold_Schoffel
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_7
+				}
+			}
+			advisor = {
+				traits = { backroom_backstabber }
+				slot = political_advisor
+				idea_token = i_83893429
+				cost = 150
+			}
+		}
+	}
+	AUS_100667654 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Laszlo_Bardossy
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_100667654
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Laszlo_Bardossy
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_100667654
+				cost = 150
+			}
+		}
+	}
+	AUS_100668775 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Michael_Mayr
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_war_hero }
+				slot = political_advisor
+				idea_token = i_100668775
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Michael_Mayr
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_6
+				}
+			}
+			advisor = {
+				traits = { great_war_hero }
+				slot = political_advisor
+				idea_token = i_100668775
+				cost = 150
+			}
+		}
+	}
+	AUS_100668943 = {
+		name = Theodor_Helmreich
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_3
+			}
+		}
+		advisor = {
+			traits = { adventurous_daredevil }
+			slot = political_advisor
+			idea_token = i_100668943
+			cost = 150
+		}
+	}
+	AUS_100669055 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Wenzel_von_Wurm
+			portraits = {
+				army = {
+					large = GFX_portrait_ger_hans_von_luck
+					small = GFX_portrait_ger_hans_von_luck_small
+				}
+			}
+			field_marshal = {
+				traits = { engineer_officer trait_mountaineer }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Wenzel_von_Wurm
+			portraits = {
+				army = {
+					large = GFX_portrait_AUS_eduard_barger
+					small = GFX_portrait_AUS_eduard_barger_small
+				}
+			}
+			field_marshal = {
+				traits = { engineer_officer trait_mountaineer }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 3
+			}
+		}
+	}
+	AUS_100669456 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Theodor_Innitzer
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_100669456
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Theodor_Innitzer
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_1
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_100669456
+				cost = 150
+			}
+		}
+	}
+	AUS_100669580 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Siegmund_Neuffer
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_100669580
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Siegmund_Neuffer
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_4
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_100669580
+				cost = 150
+			}
+		}
+	}
+	AUS_117447155 = {
+		name = Max_Levien
+		portraits = {
+			civilian = {
+				small = GFX_idea_CZE_jaroslav_krejci
+			}
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_117447155
+			cost = 150
+		}
+	}
+	AUS_117447548 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Ruth_Fischer
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { tenacious_negotiator }
+				slot = political_advisor
+				idea_token = i_117447548
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Ruth_Fischer
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_13
+				}
+			}
+			advisor = {
+				traits = { tenacious_negotiator }
+				slot = political_advisor
+				idea_token = i_117447548
+				cost = 150
+			}
+		}
+	}
+	AUS_117448031 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Otto_ecchi_Bauer
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_117448031
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Otto_ecchi_Bauer
+			portraits = {
+				civilian = {
+					small = GFX_portrait_AUS_otto_bauer_small
+				}
+			}
+			advisor = {
+				traits = { great_architect }
+				slot = political_advisor
+				idea_token = i_117448031
+				cost = 150
+			}
+		}
+	}
+	AUS_134217787 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Ernst_Rudiger_Starhemberg
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_134217787
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Ernst_Rudiger_Starhemberg
+			portraits = {
+				civilian = {
+					small = GFX_portrait_AUS_ernst_rudiger_starhemberg_small
+				}
+			}
+			advisor = {
+				traits = { smooth_talking_charmer }
+				slot = political_advisor
+				idea_token = i_134217787
+				cost = 150
+			}
+		}
+	}
+	AUS_134218012 = {
+		name = Lothar_LanghA_user
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_aarne_sihvo
+				small = GFX_portrait_FIN_aarne_sihvo_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	AUS_134219458 = {
+		name = Gyula_Peidl
+		portraits = {
+			civilian = {
+				small = GFX_idea_SWE_per_albin_hansson
+			}
+		}
+		advisor = {
+			traits = { popular_figurehead }
+			slot = political_advisor
+			idea_token = i_134219458
+			cost = 150
+		}
+	}
+	AUS_134220262 = {
+		name = Siegmund_Dennig
+		portraits = {
+			navy = {
+				large = GFX_Portrait_yugoslavia_marijan_polic
+				small = GFX_Portrait_yugoslavia_marijan_polic_small
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	AUS_134222075 = {
+		name = Ferdinand_ecchi_Porsche
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_1
+			}
+		}
+		advisor = {
+			traits = { technocrat }
+			slot = political_advisor
+			idea_token = i_134222075
+			cost = 150
+		}
+	}
+	AUS_134222500 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Karl_Kritek
+			portraits = {
+				army = {
+					large = GFX_Portrait_Germany_Generic_land_1
+					small = GFX_Portrait_Germany_Generic_land_1_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer infantry_officer inflexible_strategist }
+				skill = 4
+				attack_skill = 4
+				defense_skill = 5
+				planning_skill = 2
+				logistics_skill = 4
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Karl_Kritek
+			portraits = {
+				army = {
+					large = GFX_portrait_HUN_ferenc_szombathelyi
+					small = GFX_portrait_HUN_ferenc_szombathelyi_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer infantry_officer inflexible_strategist }
+				skill = 4
+				attack_skill = 4
+				defense_skill = 5
+				planning_skill = 2
+				logistics_skill = 4
+			}
+		}
+	}
+	AUS_134223182 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Mihaly_Karolyi
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { fascist_demagogue }
+				slot = political_advisor
+				idea_token = i_134223182
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Mihaly_Karolyi
+			portraits = {
+				civilian = {
+					small = GFX_idea_generic_political_advisor_europe_2
+				}
+			}
+			advisor = {
+				traits = { fascist_demagogue }
+				slot = political_advisor
+				idea_token = i_134223182
+				cost = 150
+			}
+		}
+	}
+	AUS_134223582 = {
+		name = Kurt_Schuschnigg
+		portraits = {
+			civilian = {
+				small = GFX_idea_AUS_kurt_schuschnigg
+			}
+		}
+		advisor = {
+			traits = { ideological_crusader }
+			slot = political_advisor
+			idea_token = i_134223582
+			cost = 150
+		}
+	}
+	AUS_134224952 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Johann_Schober
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_134224952
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Johann_Schober
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_11
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_134224952
+				cost = 150
+			}
+		}
+	}
+	AUS_150994963 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = ecchi_Paul_Joseph_ecchi_Goebbels
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { fascist_demagogue }
+				slot = political_advisor
+				idea_token = i_150994963
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = ecchi_Paul_Joseph_ecchi_Goebbels
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_5
+				}
+			}
+			advisor = {
+				traits = { fascist_demagogue }
+				slot = political_advisor
+				idea_token = i_150994963
+				cost = 150
+			}
+		}
+	}
+	AUS_150995195 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Archduke_Leopold_Salvator_von_Habsburg-Toskana
+			portraits = {
+				army = {
+					large = GFX_Portrait_Germany_Generic_land_5
+					small = GFX_Portrait_Germany_Generic_land_5_small
+				}
+			}
+			corps_commander = {
+				traits = { cavalry_officer old_guard }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Archduke_Leopold_Salvator_von_Habsburg-Toskana
+			portraits = {
+				army = {
+					large = GFX_portrait_HUN_joseph_august_von_habsburg
+					small = GFX_portrait_HUN_joseph_august_von_habsburg_small
+				}
+			}
+			corps_commander = {
+				traits = { cavalry_officer old_guard }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+	}
+	AUS_150997156 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Adolf_ecchi_Hitler
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_150997156
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Adolf_ecchi_Hitler
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_2
+				}
+			}
+			advisor = {
+				traits = { conservative_grandee }
+				slot = political_advisor
+				idea_token = i_150997156
+				cost = 150
+			}
+		}
+	}
+	AUS_150998507 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Wilhelm_Miklas
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_150998507
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Wilhelm_Miklas
+			portraits = {
+				civilian = {
+					small = GFX_idea_generic_political_advisor_europe_4
+				}
+			}
+			advisor = {
+				traits = { liberal_journalist }
+				slot = political_advisor
+				idea_token = i_150998507
+				cost = 150
+			}
+		}
+	}
+	AUS_150998664 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Hermann_Kovess_von_Kovesshaza
+			portraits = {
+				army = {
+					large = GFX_Portrait_Germany_Generic_land_3
+					small = GFX_Portrait_Germany_Generic_land_3_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer engineer_officer guerilla_fighter infantry_officer organizer trickster war_hero }
+				skill = 8
+				attack_skill = 6
+				defense_skill = 8
+				planning_skill = 8
+				logistics_skill = 5
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Hermann_Kovess_von_Kovesshaza
+			portraits = {
+				army = {
+					large = GFX_portrait_HUN_antal_freiherr
+					small = GFX_portrait_HUN_antal_freiherr_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer engineer_officer guerilla_fighter infantry_officer organizer trickster war_hero }
+				skill = 8
+				attack_skill = 6
+				defense_skill = 8
+				planning_skill = 8
+				logistics_skill = 5
+			}
+		}
+	}
+	AUS_150998763 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = ecchi_Richard_Walther_ecchi_Darre
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { democratic_crusader }
+				slot = political_advisor
+				idea_token = i_150998763
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = ecchi_Richard_Walther_ecchi_Darre
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+			advisor = {
+				traits = { democratic_crusader }
+				slot = political_advisor
+				idea_token = i_150998763
+				cost = 150
+			}
+		}
+	}
+	AUS_150999472 = {
+		name = Friedrich_Adler
+		portraits = {
+			civilian = {
+				small = GFX_idea_POL_wladyslaw_gomulka
+			}
+		}
+		advisor = {
+			traits = { ideological_crusader }
+			slot = political_advisor
+			idea_token = i_150999472
+			cost = 150
+		}
+	}
+	AUS_151001601 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Ludwig_von_Zu_Rhein
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Germany_Generic_navy_3
+					small = GFX_Portrait_Germany_Generic_navy_3_small
+				}
+			}
+			navy_leader = {
+				traits = { arctic_water_expert chief_engineer naval_lineage }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 2
+				coordination_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Ludwig_von_Zu_Rhein
+			portraits = {
+				navy = {
+					large = GFX_portrait_AUS_johannes_von_liechtenstein
+					small = GFX_portrait_AUS_johannes_von_liechtenstein_small
+				}
+			}
+			navy_leader = {
+				traits = { arctic_water_expert chief_engineer naval_lineage }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				maneuvering_skill = 2
+				coordination_skill = 2
+			}
+		}
+	}
+	AUS_151001815 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Camillo_Castiglioni
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_151001815
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Camillo_Castiglioni
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+			advisor = {
+				traits = { adventurous_daredevil }
+				slot = political_advisor
+				idea_token = i_151001815
+				cost = 150
+			}
+		}
+	}
+	AUS_151002102 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Elemer_Gorondy-Novak
+			portraits = {
+				army = {
+					large = GFX_Portrait_hungary_ivan_hindy
+					small = GFX_Portrait_hungary_ivan_hindy_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer engineer_officer fortress_buster }
+				skill = 3
+				attack_skill = 5
+				defense_skill = 1
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Elemer_Gorondy-Novak
+			portraits = {
+				army = {
+					large = GFX_portrait_HUN_elemer_gorondy_novak
+					small = GFX_portrait_HUN_elemer_gorondy_novak_small
+				}
+			}
+			corps_commander = {
+				traits = { armor_officer engineer_officer fortress_buster }
+				skill = 3
+				attack_skill = 5
+				defense_skill = 1
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+	}
+	AUS_151002317 = {
+		name = Bela_ecchi_Kun
+		portraits = {
+			civilian = {
+				small = GFX_idea_HUN_bela_kun
+			}
+		}
+		advisor = {
+			traits = { mobile_warfare_expert }
+			slot = political_advisor
+			idea_token = i_151002317
+			cost = 150
+		}
+	}
+	AUS_167774308 = {
+		name = Denes_Berinkey
+		portraits = {
+			civilian = {
+				small = GFX_portrait_POL_stanislaw_mikolajczyk_small
+			}
+		}
+		advisor = {
+			traits = { backroom_backstabber }
+			slot = political_advisor
+			idea_token = i_167774308
+			cost = 150
+		}
+	}
+	AUS_167777205 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Peace For Our Time" } }
+			name = Ignaz_Seipel
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_167777205
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Peace For Our Time" }
+			name = Ignaz_Seipel
+			portraits = {
+				civilian = {
+					small = GFX_portrait_RUT_augustin_voloshyn_small
+				}
+			}
+			advisor = {
+				traits = { anti_communist }
+				slot = political_advisor
+				idea_token = i_167777205
+				cost = 150
+			}
+		}
+	}
+	AUS_167777602 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Edmund_von_Leonrod
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_167777602
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Edmund_von_Leonrod
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_8
+				}
+			}
+			advisor = {
+				traits = { permanent_revolutionary }
+				slot = political_advisor
+				idea_token = i_167777602
+				cost = 150
+			}
+		}
+	}
+	AUS_167779641 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Gerhard_Usselmann
+			portraits = {
+				army = {
+					large = GFX_Portrait_Germany_Generic_land_4
+					small = GFX_Portrait_Germany_Generic_land_4_small
+				}
+			}
+			corps_commander = {
+				traits = { career_officer harsh_leader politically_connected }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 4
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Gerhard_Usselmann
+			portraits = {
+				army = {
+					large = GFX_portrait_AUS_julius_deutsch
+					small = GFX_portrait_AUS_julius_deutsch_small
+				}
+			}
+			corps_commander = {
+				traits = { career_officer harsh_leader politically_connected }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 4
+				logistics_skill = 2
+			}
+		}
+	}
+	AUS_184554178 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Engelbert_Dollfuss
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_184554178
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Engelbert_Dollfuss
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_14
+				}
+			}
+			advisor = {
+				traits = { economic_organizer }
+				slot = political_advisor
+				idea_token = i_184554178
+				cost = 150
+			}
+		}
+	}
+	AUS_184554847 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = Gebhard_Weller
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = Gebhard_Weller
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_10
+				}
+			}
+		}
+	}
+	AUS_184555146 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Gotterdammerung" } }
+			name = Martin_Wittmann
+			portraits = {
+				navy = {
+					large = GFX_Portrait_Germany_Generic_navy_2
+					small = GFX_Portrait_Germany_Generic_navy_2_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Gotterdammerung" }
+			name = Martin_Wittmann
+			portraits = {
+				navy = {
+					large = GFX_portrait_AUS_carl_heinz_birnbacher
+					small = GFX_portrait_AUS_carl_heinz_birnbacher_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+	}
+	AUS_184555464 = {
+		name = Albert_Einstein
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_europe_5
+			}
+		}
+		advisor = {
+			traits = { education_reformer }
+			slot = political_advisor
+			idea_token = i_184555464
+			cost = 150
+		}
+	}
+	AUS_201332761 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "La Resistance" } }
+			name = ecchi_heinrich_ecchi_himmler
+			portraits = {
+				civilian = {
+					small = GFX_idea_unknown
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_201332761
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "La Resistance" }
+			name = ecchi_heinrich_ecchi_himmler
+			portraits = {
+				civilian = {
+					small = GFX_idea_europe_generic_operative_male_9
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_201332761
+				cost = 150
+			}
+		}
+	}
+}

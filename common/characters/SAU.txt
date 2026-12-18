@@ -1,0 +1,133 @@
+characters = {
+	SAU_151000266 = {
+		name = Mustafa_ibn_Ahmad
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Arabia_Generic_3
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			traits = {  }
+		}
+	}
+	SAU_33554626 = {
+		name = Salim_ibn_Mustafa
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { grand_fleet_proponent }
+			slot = political_advisor
+			idea_token = i_33554626
+			cost = 150
+		}
+	}
+	SAU_50331866 = {
+		name = Iskandar_al-Zahir
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_2_small
+			}
+		}
+	}
+	SAU_67108944 = {
+		name = Fuad_al-Jundaid
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_67108944
+			cost = 150
+		}
+	}
+	SAU_83889920 = {
+		name = ecchi_nej_Abdulaziz_al_Saud
+		portraits = {
+			army = {
+				large = GFX_portrait_arabia_generic_land_5
+				small = GFX_portrait_arabia_generic_land_5_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	SAU_100669231 = {
+		name = Muhammad_al-Bashaufar
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Arabia_Generic_navy_3
+				small = GFX_Portrait_Arabia_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer naval_lineage }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	SAU_117442317 = {
+		name = Ahmad_bin_Sumaith
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_2_small
+			}
+		}
+	}
+	SAU_117445485 = {
+		name = Kamil_al-Bashaufar
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_3_small
+			}
+		}
+	}
+	SAU_134223862 = {
+		name = Shukri_ibm_Kamil
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_2_small
+			}
+		}
+	}
+	SAU_150996764 = {
+		name = ecchi_sau_Saud_al_Saud
+		portraits = {
+			army = {
+				large = GFX_Portrait_Arabia_Generic_land_1
+				small = GFX_Portrait_Arabia_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	SAU_167776964 = {
+		name = Khalid_al-Idrisi
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Arabia_Generic_3_small
+			}
+		}
+	}
+}

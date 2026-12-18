@@ -1,0 +1,38 @@
+state = {
+	id = 528
+	name = "STATE_528"
+	manpower = 6514267
+	resources = {
+		coal = 3
+		rubber = 11
+		steel = 1
+	}
+
+	state_category = megalopolis
+
+	history = {
+		owner = AFS
+		victory_points = {
+			7912 4
+		}
+		victory_points = {
+			13243 2
+		}
+		victory_points = {
+			13246 5
+		}
+		victory_points = {
+			13247 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+		add_core_of = AFS
+	}
+
+	provinces = {
+		2009 7912 8019 8062 10734 12856 13243 13244 13245 13246 13247 
+	}
+}

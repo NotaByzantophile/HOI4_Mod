@@ -1,0 +1,68 @@
+# Naval OOB
+units = {
+	fleet = {
+		name = "1. Carrier Group"
+		naval_base = 9998
+		task_force = {
+			name = "1. Carrier Group"
+			location = 9998
+			ship = { name = "Carrier 1" definition = carrier equipment = { ship_hull_carrier_1 = {  amount = 1  owner = JAP  version_name = "1936 Carrier" } } }
+			ship = { name = "Carrier 2" definition = carrier equipment = { ship_hull_carrier_1 = {  amount = 1  owner = JAP  version_name = "1936 Carrier" } } }
+			ship = { name = "Battleship 1" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = JAP  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 2" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = JAP  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 3" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = JAP  version_name = "1936 Battleship" } } }
+			ship = { name = "Battleship 4" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = JAP  version_name = "1936 Battleship" } } }
+			ship = { name = "Light Cruiser 1" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 2" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 3" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 4" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 5" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 6" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 7" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 8" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 9" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 10" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 11" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 12" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 13" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 14" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 15" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 1" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 2" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 3" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 16" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 4" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 5" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 6" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 17" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 7" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 8" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 9" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 18" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 10" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 11" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 12" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 13" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 14" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 15" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 19" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 16" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 17" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "1. Battle Squadron"
+		naval_base = 9998
+		task_force = {
+			name = "1. Battle Squadron"
+			location = 9998
+			ship = { name = "Battleship 5" definition = battleship equipment = { ship_hull_heavy_2 = {  amount = 1  owner = JAP  version_name = "1936 Battleship" } } }
+			ship = { name = "Destroyer 18" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Light Cruiser 20" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {  amount = 1  owner = JAP  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Destroyer 19" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 20" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 21" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+			ship = { name = "Destroyer 22" definition = destroyer equipment = { ship_hull_light_2 = {  amount = 1  owner = JAP  version_name = "1936 Destroyer" } } }
+		}
+	}
+}

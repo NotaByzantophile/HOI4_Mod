@@ -1,0 +1,971 @@
+characters = {
+	ROC_167777942 = {
+		name = Walenty_Niepokolczycki
+		portraits = {
+			civilian = {
+				large = GFX_portrait_POL_walery_slawek
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = {  }
+		}
+	}
+	ROC_16781337 = {
+		name = Chenbing_Sa
+		portraits = {
+			navy = {
+				large = GFX_portrait_se_asia_generic_navy_2
+				small = GFX_portrait_se_asia_generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = { aviation_enthusiast craven }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+	}
+	ROC_50335858 = {
+		name = HM0566_HX069
+		portraits = {
+			navy = {
+				large = GFX_portrait_asia_generic_navy_6
+				small = GFX_portrait_asia_generic_navy_6_small
+			}
+		}
+		navy_leader = {
+			traits = { caustic_personality gunnery_expert }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 1
+			coordination_skill = 4
+		}
+	}
+	ROC_50336341 = {
+		name = ecchi_E_ecchi_Cai
+		portraits = {
+			army = {
+				large = GFX_portrait_MAN_jonjurjab
+				small = GFX_portrait_MAN_jonjurjab_small
+			}
+			civilian = {
+			}
+		}
+		field_marshal = {
+			traits = { armor_officer career_officer charismatic inflexible_strategist offensive_doctrine organizer unyielding_defender }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 3
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_50336341
+			cost = 150
+		}
+	}
+	ROC_50337642 = {
+		name = ecchi_Qichao_Liang
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_asia_3
+			}
+		}
+		advisor = {
+			traits = { democratic_crusader }
+			slot = political_advisor
+			idea_token = i_50337642
+			cost = 150
+		}
+	}
+	ROC_50338624 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = ecchi_Yuesheng_Du
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_Asia_Generic_3_small
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_50338624
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = ecchi_Yuesheng_Du
+			portraits = {
+				civilian = {
+					small = GFX_portrait_CHI_du_yuesheng_small
+				}
+			}
+			advisor = {
+				traits = { prince_of_terror }
+				slot = political_advisor
+				idea_token = i_50338624
+				cost = 150
+			}
+		}
+	}
+	ROC_67113245 = {
+		name = ecchi_VK_Wellington_ecchi_Koo
+		portraits = {
+			civilian = {
+				small = GFX_idea_asia_generic_2
+			}
+		}
+		advisor = {
+			traits = { political_dancer }
+			slot = political_advisor
+			idea_token = i_67113245
+			cost = 150
+		}
+	}
+	ROC_67114679 = {
+		name = ecchi_Yuanpei_ecchi_Cai
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_asia_1
+			}
+		}
+		advisor = {
+			traits = { editor }
+			slot = political_advisor
+			idea_token = i_67114679
+			cost = 150
+		}
+	}
+	ROC_67115592 = {
+		name = ecchi_Yun_2_ecchi_Long_2
+		portraits = {
+			army = {
+				large = GFX_portrait_yun_long_yun
+				small = GFX_portrait_yun_long_yun_small
+			}
+		}
+		field_marshal = {
+			traits = { armor_officer brilliant_strategist logistics_wizard organizer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+		}
+	}
+	ROC_67116607 = {
+		name = HX065_HM1796
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_asia_3
+			}
+		}
+		advisor = {
+			traits = { mobile_warfare_expert }
+			slot = political_advisor
+			idea_token = i_67116607
+			cost = 150
+		}
+	}
+	ROC_83886093 = {
+		name = HM0243_HX097
+		portraits = {
+			army = {
+				large = GFX_Portrait_Asia_Generic_land_3
+				small = GFX_Portrait_Asia_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { engineer_officer fortress_buster organizer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	ROC_83886213 = {
+		name = ecchi_Jingwei_ecchi_Wang_2
+		portraits = {
+			civilian = {
+				small = GFX_idea_CHI_wang_jingwei
+			}
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_83886213
+			cost = 150
+		}
+	}
+	ROC_83886282 = {
+		name = MM362_MX024
+		portraits = {
+			army = {
+				large = GFX_Portrait_Asia_Generic_land_3
+				small = GFX_Portrait_Asia_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = { engineer_officer infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	ROC_100664749 = {
+		name = HX091_HM0947
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+	}
+	ROC_100665411 = {
+		name = HX123_HM2183
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_asia_3
+			}
+		}
+		advisor = {
+			traits = { anti_communist }
+			slot = political_advisor
+			idea_token = i_100665411
+			cost = 150
+		}
+	}
+	ROC_100666091 = {
+		name = ecchi_Xishan_ecchi_Yan
+		portraits = {
+			army = {
+				large = GFX_portrait_yan_xishan
+				small = GFX_portrait_yan_xishan_small
+			}
+		}
+		corps_commander = {
+			traits = { brilliant_strategist infantry_officer inflexible_strategist }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 1
+		}
+	}
+	ROC_100667496 = {
+		name = HX069_HM0373
+		portraits = {
+			army = {
+				large = GFX_Portrait_Asia_Generic_land_4
+				small = GFX_Portrait_Asia_Generic_land_4_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	ROC_100667757 = {
+		name = ecchi_Kai-shek_ecchi_Chiang
+		portraits = {
+			civilian = {
+				small = GFX_idea_CHI_chiang_kai_shek
+			}
+		}
+		advisor = {
+			traits = { prince_of_terror }
+			slot = political_advisor
+			idea_token = i_100667757
+			cost = 150
+		}
+	}
+	ROC_100668012 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = ecchi_Peifu_Wu
+			portraits = {
+				army = {
+					large = GFX_portrait_asia_generic_land_7
+					small = GFX_portrait_asia_generic_land_7_small
+				}
+			}
+			corps_commander = {
+				traits = { infantry_officer inflexible_strategist old_guard organizer }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = ecchi_Peifu_Wu
+			portraits = {
+				army = {
+					large = GFX_portrait_SIC_yang_sen
+					small = GFX_portrait_SIC_yang_sen_small
+				}
+			}
+			corps_commander = {
+				traits = { infantry_officer inflexible_strategist old_guard organizer }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+	}
+	ROC_100668268 = {
+		name = HM0456_HX016
+		portraits = {
+			army = {
+				large = GFX_portrait_asia_generic_land_14
+				small = GFX_portrait_asia_generic_land_14_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	ROC_100668660 = {
+		name = ecchi_Fuxiang_Ma
+		portraits = {
+			army = {
+				large = GFX_portrait_xsm_ma_bufang
+				small = GFX_portrait_xsm_ma_bufang_small
+			}
+		}
+		field_marshal = {
+			traits = { brilliant_strategist infantry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	ROC_100668781 = {
+		name = ecchi_Zuolin_Zhang
+		portraits = {
+			army = {
+				large = GFX_portrait_MAN_yu_zhishan
+				small = GFX_portrait_MAN_yu_zhishan_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer organizer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 1
+		}
+	}
+	ROC_100670486 = {
+		name = Buchan_HX082
+		portraits = {
+			navy = {
+				large = GFX_Portrait_Asia_Generic_navy_3
+				small = GFX_Portrait_Asia_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = { bold media_personality superior_tactician }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 1
+			coordination_skill = 5
+		}
+	}
+	ROC_100670584 = {
+		name = HX002_HM0895
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+	}
+	ROC_117441103 = {
+		name = ecchi_Xing_Huang
+		portraits = {
+			army = {
+				large = GFX_portrait_sheng_shicai
+				small = GFX_portrait_sheng_shicai_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer career_officer infantry_officer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			traits = { resistance_banker }
+			slot = political_advisor
+			idea_token = i_117441103
+			cost = 150
+		}
+	}
+	ROC_117442749 = {
+		name = Shikai_Yuan
+		portraits = {
+			army = {
+				large = GFX_portrait_MEN_altanochir
+				small = GFX_portrait_MEN_altanochir_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer career_officer infantry_officer inflexible_strategist }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 6
+			planning_skill = 3
+			logistics_skill = 4
+		}
+	}
+	ROC_117442870 = {
+		name = HM0121_HM1843
+		portraits = {
+			army = {
+				large = GFX_portrait_asia_generic_land_8
+				small = GFX_portrait_asia_generic_land_8_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			traits = { great_architect }
+			slot = political_advisor
+			idea_token = i_117442870
+			cost = 150
+		}
+	}
+	ROC_117443691 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = ecchi_Yuanhong_ecchi_Li_2
+			portraits = {
+				civilian = {
+					small = GFX_Portrait_Asia_Generic_2_small
+				}
+			}
+			advisor = {
+				traits = { naval_theorist }
+				slot = political_advisor
+				idea_token = i_117443691
+				cost = 150
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = ecchi_Yuanhong_ecchi_Li_2
+			portraits = {
+				civilian = {
+					small = GFX_portrait_SIA_sindh_kamalanavin_small
+				}
+			}
+			advisor = {
+				traits = { naval_theorist }
+				slot = political_advisor
+				idea_token = i_117443691
+				cost = 150
+			}
+		}
+	}
+	ROC_117443710 = {
+		name = HX104_HM0528
+		portraits = {
+			army = {
+				large = GFX_portrait_asia_generic_land_13
+				small = GFX_portrait_asia_generic_land_13_small
+			}
+		}
+		corps_commander = {
+			traits = { engineer_officer organizer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 4
+		}
+	}
+	ROC_117445041 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = ecchi_Yuxiang_Feng
+			portraits = {
+				army = {
+					large = GFX_portrait_asia_generic_land_9
+					small = GFX_portrait_asia_generic_land_9_small
+				}
+			}
+			corps_commander = {
+				traits = { career_officer politically_connected trait_reckless }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 4
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = ecchi_Yuxiang_Feng
+			portraits = {
+				army = {
+					large = GFX_portrait_CHI_feng_yuxiang
+					small = GFX_portrait_CHI_feng_yuxiang_small
+				}
+			}
+			corps_commander = {
+				traits = { career_officer politically_connected trait_reckless }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 4
+				logistics_skill = 2
+			}
+		}
+	}
+	ROC_117445794 = {
+		name = Biguang_Cheng
+		portraits = {
+			navy = {
+				large = GFX_portrait_se_asia_generic_navy_3
+				small = GFX_portrait_se_asia_generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = { battleship_adherent chief_engineer superior_tactician }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+	}
+	ROC_117446162 = {
+		name = ecchi_Dazhao_Li
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { communist_revolutionary }
+			slot = political_advisor
+			idea_token = i_117446162
+			cost = 150
+		}
+	}
+	ROC_117446675 = {
+		name = ecchi_Xun_3_ecchi_Lu_2
+		portraits = {
+			civilian = {
+				small = GFX_portrait_RNG_sun_dianying_small
+			}
+		}
+		advisor = {
+			traits = { editor }
+			slot = political_advisor
+			idea_token = i_117446675
+			cost = 150
+		}
+	}
+	ROC_117447288 = {
+		name = HX171_HM1897
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { prince_of_terror }
+			slot = political_advisor
+			idea_token = i_117447288
+			cost = 150
+		}
+	}
+	ROC_117447793 = {
+		name = HX145_HM2145
+		portraits = {
+			army = {
+				large = GFX_portrait_asia_generic_land_12
+				small = GFX_portrait_asia_generic_land_12_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer infantry_officer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	ROC_134217964 = {
+		name = ecchi_enlai_HX181
+		portraits = {
+			civilian = {
+				small = GFX_idea_PRC_zhou_enlai
+			}
+		}
+		advisor = {
+			traits = { backroom_backstabber }
+			slot = political_advisor
+			idea_token = i_134217964
+			cost = 150
+		}
+	}
+	ROC_134222343 = {
+		name = HX152_HM1181
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { propaganda_expert }
+			slot = political_advisor
+			idea_token = i_134222343
+			cost = 150
+		}
+	}
+	ROC_134223747 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "Thunder at Our Gates" } }
+			name = Xigui_HX029
+			portraits = {
+				navy = {
+					large = GFX_portrait_asia_generic_navy_10
+					small = GFX_portrait_asia_generic_navy_10_small
+				}
+			}
+			navy_leader = {
+				traits = { craven }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 3
+				maneuvering_skill = 2
+				coordination_skill = 2
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "Thunder at Our Gates" }
+			name = Xigui_HX029
+			portraits = {
+				navy = {
+					large = GFX_portrait_SIA_luang_subhachalasai
+					small = GFX_portrait_SIA_luang_subhachalasai_small
+				}
+			}
+			navy_leader = {
+				traits = { craven }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 3
+				maneuvering_skill = 2
+				coordination_skill = 2
+			}
+		}
+	}
+	ROC_150995008 = {
+		name = Guanxiong_HX082
+		portraits = {
+			navy = {
+				large = GFX_portrait_se_asia_generic_navy_1
+				small = GFX_portrait_se_asia_generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = { bold chief_engineer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	ROC_150995799 = {
+		name = HX052_HM2143
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+	}
+	ROC_150996676 = {
+		name = HX086_HM1724
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { genial_anti_revolutionary }
+			slot = political_advisor
+			idea_token = i_150996676
+			cost = 150
+		}
+	}
+	ROC_150998481 = {
+		name = ecchi_Xun_2_Zhang
+		portraits = {
+			army = {
+				large = GFX_Portrait_Asia_Generic_land_4
+				small = GFX_Portrait_Asia_Generic_land_4_small
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer inflexible_strategist trait_reckless }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	ROC_150998591 = {
+		name = HM1285_HX134
+		portraits = {
+			army = {
+				large = GFX_portrait_asia_generic_land_13
+				small = GFX_portrait_asia_generic_land_13_small
+			}
+		}
+		corps_commander = {
+			traits = { trait_mountaineer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	ROC_151000027 = {
+		name = ecchi_Jiaoren_ecchi_Song_99
+		portraits = {
+			civilian = {
+				small = GFX_portrait_MAN_zhang_jinghui_civilian_small
+			}
+		}
+		advisor = {
+			traits = { propaganda_expert }
+			slot = political_advisor
+			idea_token = i_151000027
+			cost = 150
+		}
+	}
+	ROC_151000075 = {
+		name = HX147_HM2080
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { backroom_windbag }
+			slot = political_advisor
+			idea_token = i_151000075
+			cost = 150
+		}
+	}
+	ROC_151001219 = {
+		name = ecchi_Jiongming_Chen
+		portraits = {
+			civilian = {
+				small = GFX_portrait_MEN_yondonwangchug_small
+			}
+		}
+		advisor = {
+			traits = { great_war_hero }
+			slot = political_advisor
+			idea_token = i_151001219
+			cost = 150
+		}
+	}
+	ROC_151001827 = {
+		name = ecchi_Zedong_Mao
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { grand_battle_plan_expert }
+			slot = political_advisor
+			idea_token = i_151001827
+			cost = 150
+		}
+	}
+	ROC_151002274 = {
+		name = HM1368_HX067
+		portraits = {
+			navy = {
+				large = GFX_portrait_asia_generic_navy_7
+				small = GFX_portrait_asia_generic_navy_7_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	ROC_167776854 = {
+		name = ecchi_Qirui_ecchi_Duan
+		portraits = {
+			civilian = {
+				small = GFX_portrait_MEN_jodbajab_small
+			}
+		}
+		advisor = {
+			traits = { military_theorist }
+			slot = political_advisor
+			idea_token = i_167776854
+			cost = 150
+		}
+	}
+	ROC_167778507 = {
+		name = ecchi_De_Zhu
+		portraits = {
+			army = {
+				large = GFX_portrait_prc_zhu_de
+				small = GFX_idea_PRC_zhu_de
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer engineer_officer guerilla_fighter inflexible_strategist organizer trickster }
+			skill = 6
+			attack_skill = 4
+			defense_skill = 5
+			planning_skill = 5
+			logistics_skill = 5
+		}
+	}
+	ROC_184554198 = {
+		name = HX171_HM1142
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_3_small
+			}
+		}
+	}
+	ROC_184554634 = {
+		name = ecchi_eshaoqi_HX082
+		portraits = {
+			civilian = {
+				small = GFX_idea_PRC_liu_shaoqi
+			}
+		}
+		advisor = {
+			traits = { ideological_crusader }
+			slot = political_advisor
+			idea_token = i_184554634
+			cost = 150
+		}
+	}
+	ROC_201329228 = {
+		instance = {
+			allowed = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			name = HX094_HM0238
+			portraits = {
+				navy = {
+					large = GFX_portrait_asia_generic_navy_9
+					small = GFX_portrait_asia_generic_navy_9_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+		instance = {
+			allowed = { has_dlc = "No Compromise, No Surrender" }
+			name = HX094_HM0238
+			portraits = {
+				navy = {
+					large = GFX_portrait_CHI_chen_shaokuan
+					small = GFX_portrait_CHI_chen_shaokuan_small
+				}
+			}
+			navy_leader = {
+				traits = {  }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+			}
+		}
+	}
+	ROC_234884062 = {
+		name = HX126_HM1478
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Asia_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { ideological_crusader }
+			slot = political_advisor
+			idea_token = i_234884062
+			cost = 150
+		}
+	}
+	ROC_234886451 = {
+		name = ecchi_Shih_2_Hu
+		portraits = {
+			civilian = {
+				small = GFX_idea_generic_political_advisor_asia_1
+			}
+		}
+		advisor = {
+			traits = { democratic_crusader }
+			slot = political_advisor
+			idea_token = i_234886451
+			cost = 150
+		}
+	}
+}

@@ -1,0 +1,45 @@
+state = {
+	id = 247
+	name = "STATE_247"
+	manpower = 4677883
+	resources = {
+		coal = 124
+		oil = 26
+		steel = 87
+	}
+
+	state_category = vic3_industrial_15
+
+	history = {
+		owner = ENG
+		victory_points = {
+			3150 1
+		}
+		victory_points = {
+			3273 5
+		}
+		victory_points = {
+			9392 7
+		}
+		victory_points = {
+			11136 2
+		}
+		victory_points = {
+			11218 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 1
+			200 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = ENG
+	}
+
+	provinces = {
+		159 200 3150 3273 6300 6320 6350 6395 9237 9314 9350 9383 9392 11136 11207 11218 11378 
+	}
+}

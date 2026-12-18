@@ -1,0 +1,28 @@
+# Naval OOB
+units = {
+	fleet = {
+		name = "1. Escort Group"
+		naval_base = 4543
+		task_force = {
+			name = "1. Escort Group"
+			location = 4543
+			ship = { name = "Light Cruiser 1" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {  amount = 1  owner = NZL  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Light Cruiser 2" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {  amount = 1  owner = NZL  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Destroyer 1" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = NZL  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 2" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = NZL  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 3" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = NZL  version_name = "Early Destroyer" } } }
+			ship = { name = "Light Cruiser 3" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {  amount = 1  owner = NZL  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Destroyer 4" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = NZL  version_name = "Early Destroyer" } } }
+			ship = { name = "Destroyer 5" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = NZL  version_name = "Early Destroyer" } } }
+		}
+	}
+	fleet = {
+		name = "2. Escort Group"
+		naval_base = 4543
+		task_force = {
+			name = "2. Escort Group"
+			location = 4543
+			ship = { name = "Destroyer 6" definition = destroyer equipment = { ship_hull_light_1 = {  amount = 1  owner = NZL  version_name = "Early Destroyer" } } }
+		}
+	}
+}

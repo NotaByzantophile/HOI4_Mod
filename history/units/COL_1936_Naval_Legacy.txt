@@ -1,0 +1,14 @@
+# Naval non-MTG OOB
+units = {
+	fleet = {
+		name = "1. Escort Group"
+		naval_base = 13087
+		task_force = {
+			name = "1. Escort Group"
+			location = 13087
+			ship = { name = "Light Cruiser 1" definition = light_cruiser equipment = { light_cruiser_2 = {  amount = 1  owner = COL  version_name = "1936 Light Cruiser" } } }
+			ship = { name = "Light Cruiser 2" definition = light_cruiser equipment = { light_cruiser_1 = {  amount = 1  owner = COL  version_name = "Early Light Cruiser" } } }
+			ship = { name = "Light Cruiser 3" definition = light_cruiser equipment = { light_cruiser_1 = {  amount = 1  owner = COL  version_name = "Early Light Cruiser" } } }
+		}
+	}
+}

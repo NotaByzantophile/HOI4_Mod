@@ -1,0 +1,11 @@
+# The leader of a country the scenario releases (drafts/trees/governments.md; traits from drafts/political_advisers). Written by hand.
+characters = {
+	SIB_lu_jingshan = {
+		name = SIB_lu_jingshan
+		portraits = { civilian = { large = GFX_portrait_CHI_carsun_chang small = GFX_portrait_CHI_carsun_chang_small } }
+		country_leader = {
+			ideology = liberalism
+			traits = { SOV_trait_mining_towns_council SOV_trait_pit_engineer }
+		}
+	}
+}

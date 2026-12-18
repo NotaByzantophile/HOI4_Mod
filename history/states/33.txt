@@ -1,0 +1,39 @@
+state = {
+	id = 33
+	name = "STATE_33"
+	manpower = 36257874
+	resources = {
+		coal = 29
+		oil = 11
+		steel = 615
+	}
+
+	state_category = vic3_industrial_80
+
+	history = {
+		owner = USA
+		victory_points = {
+			6710 12
+		}
+		victory_points = {
+			7420 3
+		}
+		victory_points = {
+			9684 6
+		}
+		victory_points = {
+			10599 5
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 48
+			arms_factory = 18
+			air_base = 4
+		}
+		add_core_of = USA
+	}
+
+	provinces = {
+		691 695 709 751 3766 4854 5205 6710 6769 6782 7420 9684 9724 9746 9747 10233 10303 10599 11641 11656 11669 11685 11714 11731 
+	}
+}

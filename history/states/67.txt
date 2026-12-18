@@ -1,0 +1,25 @@
+state = {
+	id = 67
+	name = "STATE_67"
+	manpower = 266264
+	resources = {
+		coal = 9
+	}
+
+	state_category = metropolis
+
+	history = {
+		owner = ROC
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 0
+			arms_factory = 0
+			air_base = 1
+		}
+		add_core_of = ROC
+	}
+
+	provinces = {
+		10559 
+	}
+}

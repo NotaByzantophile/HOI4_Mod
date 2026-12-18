@@ -1,0 +1,359 @@
+characters = {
+	BRA_67108996 = {
+		name = OrI_genes_Pereira_de_Barros
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_South_America_Generic_2
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = {  }
+		}
+	}
+	BRA_50331738 = {
+		name = Delfim_de_Castro
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_3
+				small = GFX_Portrait_South_America_Generic_land_3_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	BRA_50331801 = {
+		name = Luis_2_Saldanha_da_Gama
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { political_dancer }
+			slot = political_advisor
+			idea_token = i_50331801
+			cost = 150
+		}
+	}
+	BRA_67109034 = {
+		name = Francisco_de_Paula_Labatut
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { genial_anti_revolutionary }
+			slot = political_advisor
+			idea_token = i_67109034
+			cost = 150
+		}
+	}
+	BRA_67113499 = {
+		name = Nereu_Cabral_da_Silva
+		portraits = {
+			army = {
+				large = GFX_portrait_south_america_generic_land_9
+				small = GFX_portrait_south_america_generic_land_9_small
+			}
+		}
+		corps_commander = {
+			traits = { commando engineer_officer harsh_leader organizer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	BRA_83891447 = {
+		name = Paulo_de_Braganca
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { liberal_journalist }
+			slot = political_advisor
+			idea_token = i_83891447
+			cost = 150
+		}
+	}
+	BRA_83893698 = {
+		name = Gaspar_Maurity
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_83893698
+			cost = 150
+		}
+	}
+	BRA_100663430 = {
+		name = Getulio_Vargas
+		portraits = {
+			civilian = {
+				small = GFX_idea_BRA_getulio_vargas
+			}
+		}
+		advisor = {
+			traits = { economic_organizer }
+			slot = political_advisor
+			idea_token = i_100663430
+			cost = 150
+		}
+	}
+	BRA_100670489 = {
+		name = Francisco_Escobar
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { conservative_grandee }
+			slot = political_advisor
+			idea_token = i_100670489
+			cost = 150
+		}
+	}
+	BRA_117443686 = {
+		name = Vital_de_Beaurepaire-Rohan
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_2
+				small = GFX_Portrait_South_America_Generic_land_2_small
+			}
+		}
+		corps_commander = {
+			traits = { inflexible_strategist trait_mountaineer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	BRA_117444575 = {
+		name = ecchi_luis_filipe_Braganca_Sachsen_Coburg_Gotha
+		portraits = {
+			army = {
+				large = GFX_Portrait_Europe_Generic_land_2
+				small = GFX_Portrait_Europe_Generic_land_2_small
+			}
+		}
+		corps_commander = {
+			traits = { inflexible_strategist }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	BRA_117448118 = {
+		name = Euclides_da_Cunha
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { editor }
+			slot = political_advisor
+			idea_token = i_117448118
+			cost = 150
+		}
+	}
+	BRA_134225338 = {
+		name = Astrojildo_Pereira
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { fascist_demagogue }
+			slot = political_advisor
+			idea_token = i_134225338
+			cost = 150
+		}
+	}
+	BRA_134225406 = {
+		name = Gaspar_Tavares
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { popular_figurehead }
+			slot = political_advisor
+			idea_token = i_134225406
+			cost = 150
+		}
+	}
+	BRA_151000922 = {
+		name = Aurelio_2_Osorio_2
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { conservative_grandee }
+			slot = political_advisor
+			idea_token = i_151000922
+			cost = 150
+		}
+	}
+	BRA_167772687 = {
+		name = Gastao_da_Camara
+		portraits = {
+			army = {
+				large = GFX_portrait_south_america_generic_land_7
+				small = GFX_portrait_south_america_generic_land_7_small
+			}
+		}
+		field_marshal = {
+			traits = { infantry_officer ranger }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+		}
+	}
+	BRA_167776238 = {
+		name = Francisco_de_Paula_de_Aguiar
+		portraits = {
+			navy = {
+				large = GFX_Portrait_South_America_Generic_navy_3
+				small = GFX_Portrait_South_America_Generic_navy_3_small
+			}
+		}
+		navy_leader = {
+			traits = { caustic_personality }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	BRA_184554308 = {
+		name = Fabio_2_de_Carvalho
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+	}
+	BRA_184556767 = {
+		name = Henrique_Rondon
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+		advisor = {
+			traits = { headstrong }
+			slot = political_advisor
+			idea_token = i_184556767
+			cost = 150
+		}
+	}
+	BRA_201329607 = {
+		name = Antonio_3_de_Carvalho
+		portraits = {
+			navy = {
+				large = GFX_Portrait_South_America_Generic_navy_2
+				small = GFX_Portrait_South_America_Generic_navy_2_small
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	BRA_201329995 = {
+		name = Mario_2_de_Braganca
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_5
+				small = GFX_Portrait_South_America_Generic_land_5_small
+			}
+			civilian = {
+			}
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			traits = { grand_fleet_proponent }
+			slot = political_advisor
+			idea_token = i_201329995
+			cost = 150
+		}
+	}
+	BRA_201330001 = {
+		name = Celso_de_Beaurepaire-Rohan
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_2_small
+			}
+		}
+		advisor = {
+			traits = { backroom_windbag }
+			slot = political_advisor
+			idea_token = i_201330001
+			cost = 150
+		}
+	}
+	BRA_234887884 = {
+		name = Francisco_de_Paula_de_Castro
+		portraits = {
+			army = {
+				large = GFX_Portrait_South_America_Generic_land_1
+				small = GFX_Portrait_South_America_Generic_land_1_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	BRA_268440723 = {
+		name = Urbano_de_Braganca
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_South_America_Generic_3_small
+			}
+		}
+	}
+}
