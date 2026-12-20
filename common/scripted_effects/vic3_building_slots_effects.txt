@@ -4,6 +4,8 @@
 # slots to bring its free room back to at least half its factories. The game only exposes free slots through the
 # free_building_slots trigger, so they are measured as a power of two (the largest 2^n they reach); a top-up
 # therefore leaves between half and all of the state's factory count free.
+# Only slots that can be built on count as free: slots still locked behind the industry technologies (each
+# +20% building slots) do not, so a state whose open slots are full is topped up even while it has locked ones.
 # NDefines.NBuildings.MAX_SHARED_SLOTS (common/defines/01_vic3_industry_scale.lua) is the hard cap on a state's
 # shared slots; the top-up never pushes a state past it.
 # Called on a state scope, a few times a year (common/on_actions/vic3_building_slots_on_actions.txt).
@@ -21,47 +23,47 @@ vic3_top_up_building_slots = {
 		# Free shared slots, rounded down to a power of two (0 when the state is full).
 		set_temp_variable = { vic3_free = 0 }
 		if = {
-			limit = { free_building_slots = { building = industrial_complex size > 1023 include_locked = yes } }
+			limit = { free_building_slots = { building = industrial_complex size > 1023 } }
 			set_temp_variable = { vic3_free = 1024 }
 		}
 		else_if = {
-			limit = { free_building_slots = { building = industrial_complex size > 511 include_locked = yes } }
+			limit = { free_building_slots = { building = industrial_complex size > 511 } }
 			set_temp_variable = { vic3_free = 512 }
 		}
 		else_if = {
-			limit = { free_building_slots = { building = industrial_complex size > 255 include_locked = yes } }
+			limit = { free_building_slots = { building = industrial_complex size > 255 } }
 			set_temp_variable = { vic3_free = 256 }
 		}
 		else_if = {
-			limit = { free_building_slots = { building = industrial_complex size > 127 include_locked = yes } }
+			limit = { free_building_slots = { building = industrial_complex size > 127 } }
 			set_temp_variable = { vic3_free = 128 }
 		}
 		else_if = {
-			limit = { free_building_slots = { building = industrial_complex size > 63 include_locked = yes } }
+			limit = { free_building_slots = { building = industrial_complex size > 63 } }
 			set_temp_variable = { vic3_free = 64 }
 		}
 		else_if = {
-			limit = { free_building_slots = { building = industrial_complex size > 31 include_locked = yes } }
+			limit = { free_building_slots = { building = industrial_complex size > 31 } }
 			set_temp_variable = { vic3_free = 32 }
 		}
 		else_if = {
-			limit = { free_building_slots = { building = industrial_complex size > 15 include_locked = yes } }
+			limit = { free_building_slots = { building = industrial_complex size > 15 } }
 			set_temp_variable = { vic3_free = 16 }
 		}
 		else_if = {
-			limit = { free_building_slots = { building = industrial_complex size > 7 include_locked = yes } }
+			limit = { free_building_slots = { building = industrial_complex size > 7 } }
 			set_temp_variable = { vic3_free = 8 }
 		}
 		else_if = {
-			limit = { free_building_slots = { building = industrial_complex size > 3 include_locked = yes } }
+			limit = { free_building_slots = { building = industrial_complex size > 3 } }
 			set_temp_variable = { vic3_free = 4 }
 		}
 		else_if = {
-			limit = { free_building_slots = { building = industrial_complex size > 1 include_locked = yes } }
+			limit = { free_building_slots = { building = industrial_complex size > 1 } }
 			set_temp_variable = { vic3_free = 2 }
 		}
 		else_if = {
-			limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } }
+			limit = { free_building_slots = { building = industrial_complex size > 0 } }
 			set_temp_variable = { vic3_free = 1 }
 		}
 
